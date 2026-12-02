@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.260
+Your AI team just got two DGX Sparks and a few Jetsons. Rancher manages them next to every other cluster, GPUs included.
+
+00:00:08.260 --> 00:00:16.600
+The NVIDIA devices form one RKE2 cluster of five Arm64 nodes, managed in Rancher like any other cluster.
+
+00:00:16.600 --> 00:00:25.750
+Five nodes: two DGX Sparks, two Jetson AGX Orins and a Jetson Orin Nano. The Jetsons run the control plane.
+
+00:00:25.750 --> 00:00:32.040
+Select the kubectl shell button to check which nodes carry a GPU.
+
+00:00:32.040 --> 00:00:39.430
+List every node with its GPU product label and the GPUs it offers to the scheduler.
+
+00:00:39.430 --> 00:00:49.760
+Each Spark advertises its GB10 Blackwell GPU, and the AGX Orins their integrated GPU. The Orin Nano offers none.
+
+00:00:49.760 --> 00:00:57.000
+Running pods show where each model is served. One large model spans both Sparks, a head and a worker.
+
+00:00:57.000 --> 00:01:02.070
+A vision-language model runs on Jetson AGX Orin two, close to the cameras.
+
+00:01:02.070 --> 00:01:06.350
+Select the node name to open the Jetson that serves the vision model.
+
+00:01:06.350 --> 00:01:11.610
+Select Conditions to see the node health that Rancher tracks for every device.
+
+00:01:11.610 --> 00:01:19.010
+Health, events and resource use for every Spark and Jetson sit in one place, under Rancher access control.
+
+00:01:19.010 --> 00:01:26.311
+Sparks and Jetsons are first-class citizens in Rancher. Next, you see how one model is served across both Sparks.

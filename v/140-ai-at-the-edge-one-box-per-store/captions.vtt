@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.010
+Two hundred stores, each with a few cameras and no IT staff. Here is how one small AI box per store, managed centrally, turns those feeds into action.
+
+00:00:10.010 --> 00:00:15.120
+Stores lose sales to long queues and empty shelves, and lose stock at self-checkout.
+
+00:00:15.120 --> 00:00:20.850
+Video is heavy and private, so the analysis runs in the store, not in the cloud.
+
+00:00:20.850 --> 00:00:30.000
+One box per store: an AMD Ryzen AI Max running SLES, or an NVIDIA DGX Spark. Jetsons can sit next to cameras.
+
+00:00:30.000 --> 00:00:36.460
+Each box runs K3s with the camera analytics, a vision model and a private assistant for staff.
+
+00:00:36.460 --> 00:00:43.020
+Rancher registers every box. Fleet delivers apps by label: store, region and accelerator type.
+
+00:00:43.020 --> 00:00:49.370
+Observability compares GPUs across stores. Security keeps camera video inside the store network.
+
+00:00:49.370 --> 00:00:55.160
+Stores keep working offline, receive model updates in waves, and get patched centrally.
+
+00:00:55.160 --> 00:01:01.930
+The next videos build this, from registering the first box to asking a camera what happened.
+
+00:01:01.930 --> 00:01:06.812
+That is the design. Next, you register the first store box in Rancher.

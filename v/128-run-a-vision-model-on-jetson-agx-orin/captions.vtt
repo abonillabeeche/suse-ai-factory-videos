@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.010
+A store shelf, a camera and a Jetson: ask what is on the shelf and get an answer without sending the image anywhere.
+
+00:00:07.010 --> 00:00:14.160
+A seven-billion-parameter vision-language model runs on this Jetson AGX Orin, agx-orin-2.
+
+00:00:14.160 --> 00:00:17.610
+Select the pod to see what it asks the cluster for.
+
+00:00:17.610 --> 00:00:22.150
+Select Show Configuration to open the pod specification.
+
+00:00:22.150 --> 00:00:28.100
+Select Resources to see the CPU, memory and GPU the model server requests.
+
+00:00:28.100 --> 00:00:35.270
+It requests one NVIDIA GPU, the Orin's integrated GPU, scheduled through Kubernetes like any other GPU.
+
+00:00:35.270 --> 00:00:42.040
+A NodePort service exposes the OpenAI API, so apps send images and text the same way they send prompts.
+
+00:00:42.040 --> 00:00:47.710
+This small web app talks to the Jetson. Select the aisle camera snapshot to load the shelf photo.
+
+00:00:47.710 --> 00:00:51.230
+Ask which products are out of stock on this shelf.
+
+00:00:51.230 --> 00:00:57.210
+The model answers in seconds, on the device next to the camera, and the image never leaves the store.
+
+00:00:57.210 --> 00:01:02.560
+Select the rack camera snapshot to ask the same model something different.
+
+00:01:02.560 --> 00:01:05.880
+Ask which server shows a red status light.
+
+00:01:05.880 --> 00:01:11.970
+Same model, different question. It reads the status lights on a server rack and names the server.
+
+00:01:11.970 --> 00:01:18.420
+Rancher shows how much CPU and memory the Jetson uses, so you know the device has headroom.
+
+00:01:18.420 --> 00:01:26.183
+Vision AI runs at the edge and stays under central management. The Edge AI track builds a full store on this idea.

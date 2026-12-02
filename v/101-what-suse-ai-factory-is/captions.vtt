@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.370
+Where does an AI workload actually run, and who keeps it patched, observed and secure? Here is how AI Factory answers that, layer by layer.
+
+00:00:09.370 --> 00:00:15.600
+AI projects stall between prototype and production because GPUs, models and apps live in different silos.
+
+00:00:15.600 --> 00:00:23.400
+At the bottom sits a supported Linux and Kubernetes, on x86 or Arm, in the data center or at the edge.
+
+00:00:23.400 --> 00:00:29.550
+Rancher manages every cluster from one place and uses Fleet to deliver the same configuration everywhere.
+
+00:00:29.550 --> 00:00:37.860
+The Application Collection supplies signed, curated AI apps such as vLLM, Ollama, Open WebUI and Milvus.
+
+00:00:37.860 --> 00:00:44.730
+AI Factory adds an app catalog and blueprints: tested bundles you install on a GPU cluster in one step.
+
+00:00:44.730 --> 00:00:51.390
+Observability watches GPUs, models and tokens. Security learns normal behaviour and blocks anything new.
+
+00:00:51.390 --> 00:00:59.790
+The NVIDIA edition adds NIM microservices, NeMo and NVIDIA blueprints from NGC, supported through one vendor.
+
+00:00:59.790 --> 00:01:06.950
+The same platform also uses AI to run itself: Liz and MCP servers help operators troubleshoot and change things safely.
+
+00:01:06.950 --> 00:01:13.960
+The next videos build this stack for real, from a GPU cluster to an agent that operates it.
+
+00:01:13.960 --> 00:01:20.387
+That is the map. Next, you connect AI Factory in Rancher to its app sources.
