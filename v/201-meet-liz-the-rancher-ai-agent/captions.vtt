@@ -1,28 +1,28 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.940
-Which cluster is closest to running out of memory? Ask Liz, the AI agent built into SUSE Rancher, and get the answer from your live clusters.
+00:00:00.000 --> 00:00:08.340
+Which cluster is closest to running out of memory? Ask Liz, the AI agent built into Rancher, and get the answer from your live clusters.
 
-00:00:08.940 --> 00:00:15.530
+00:00:08.340 --> 00:00:14.930
 Liz lives in the Rancher header, next to every page. Select Ask Liz to open it beside the cluster list.
 
-00:00:15.530 --> 00:00:22.830
+00:00:14.930 --> 00:00:22.230
 Behind Liz, specialist agents cover Rancher, Fleet, provisioning and virtualization. You can pick one, or let Liz choose.
 
-00:00:22.830 --> 00:00:30.960
+00:00:22.230 --> 00:00:30.360
 Ask a capacity question about two clusters in plain words, the way you would ask a colleague.
 
-00:00:30.960 --> 00:00:36.790
+00:00:30.360 --> 00:00:36.190
 Liz queries both live clusters through Rancher's tools, then answers with the memory numbers for each.
 
-00:00:36.790 --> 00:00:43.610
+00:00:36.190 --> 00:00:43.010
 Follow up on one cluster. Liz keeps the context and drills down to the nodes.
 
-00:00:43.610 --> 00:00:48.070
+00:00:43.010 --> 00:00:47.470
 The answer lists each node of harvester-ai with its CPU and memory usage.
 
-00:00:48.070 --> 00:00:56.540
+00:00:47.470 --> 00:00:55.940
 Each answer is labelled with how Liz chose the agent, here by adaptive selection, with no manual routing.
 
-00:00:56.540 --> 00:01:03.716
+00:00:55.940 --> 00:01:03.116
 Liz turns Rancher questions into answers in seconds. Next, see how Liz runs on a model you host yourself.
