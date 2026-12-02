@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.890
+Give a virtual machine a whole NVIDIA GPU on SUSE Virtualization: enable passthrough on the device, attach it to the VM, and check it from inside the guest.
+
+00:00:09.890 --> 00:00:16.480
+PCI Devices lists every device on each host. Filter for the NVIDIA A2 data-center GPU.
+
+00:00:16.480 --> 00:00:22.950
+Each of the three Ampere Altra hosts has one A2. Passthrough is already enabled on two of them.
+
+00:00:22.950 --> 00:00:27.460
+Select the A2 on host ampere-1, the one that is still Disabled,
+
+00:00:27.460 --> 00:00:31.650
+then open Actions and select Enable Passthrough.
+
+00:00:33.720 --> 00:00:40.890
+Confirm with Enable. Resource pooling stays on, so identical A2s on different hosts share one resource name.
+
+00:00:40.890 --> 00:00:47.860
+The A2 on ampere-1 now shows Enabled. It is reserved for virtual machines and the host no longer uses it.
+
+00:00:47.860 --> 00:00:56.540
+Here is demo-gpu-vm, a SLES 16.1 guest with the NVIDIA driver in its image. Open its action menu
+
+00:00:56.540 --> 00:01:00.150
+and select Edit Config to change its hardware.
+
+00:01:00.150 --> 00:01:06.190
+Select the PCI Devices tab. Only devices with passthrough enabled are offered here.
+
+00:01:06.190 --> 00:01:11.690
+Select the A2 on ampere-1, the GPU you just enabled.
+
+00:01:13.370 --> 00:01:18.370
+The form lists ampere-1 as the compatible host, so the virtual machine will run there.
+
+00:01:18.370 --> 00:01:21.360
+Select Save to keep the new device.
+
+00:01:21.360 --> 00:01:28.350
+A PCI device is attached at boot, so select Save and Restart.
+
+00:01:28.350 --> 00:01:34.580
+The virtual machine restarted on ampere-1 and is running again, now with the physical GPU attached.
+
+00:01:34.580 --> 00:01:39.810
+To check from inside the guest, open the console in WebVNC.
+
+00:01:42.560 --> 00:01:46.620
+Log in as the sles user, with the password that cloud-init set.
+
+00:01:49.220 --> 00:01:54.870
+Run nvidia-smi, the NVIDIA management tool, inside the guest.
+
+00:01:54.870 --> 00:02:05.450
+The guest sees the NVIDIA A2 with all fifteen gigabytes of usable memory. The virtual machine owns the whole GPU.
+
+00:02:05.450 --> 00:02:14.501
+The A2 now belongs to one virtual machine, with nothing shared. Next, Rancher builds a GPU Kubernetes cluster on these hosts.
