@@ -3,29 +3,32 @@ WEBVTT
 00:00:00.000 --> 00:00:08.130
 A truck waits at the gate while a dock door sits empty. Vision AI at the site sees both, and the people on shift can act.
 
-00:00:08.130 --> 00:00:15.590
-Yards lose time in four places: slow check-in at the gate, long dwell at the dock, idle trucks, and cargo theft during loading.
+00:00:08.130 --> 00:00:13.480
+A truck pulls in, and the dock already knows its plate. The dwell timer starts as it docks.
 
-00:00:15.590 --> 00:00:24.230
+00:00:13.480 --> 00:00:21.360
+Yards lose time in four places: slow check-in at the gate, long dwell at the dock, idle trucks, and unwatched loading zones.
+
+00:00:21.360 --> 00:00:29.760
 Industry reporting puts manual gate check-in at three to ten minutes per truck. Automated vision gates log it in under twenty seconds.
 
-00:00:24.230 --> 00:00:31.850
+00:00:29.760 --> 00:00:37.280
 Cameras you already have feed one AI box at the site. It reads plates, times every dock door, and spots idle trucks.
 
-00:00:31.850 --> 00:00:37.310
-When someone unexpected enters the trailer zone during loading, the site team gets an alert right away.
+00:00:37.280 --> 00:00:43.300
+When people step into a loading zone with no loading booked, the event is flagged for review right away.
 
-00:00:37.310 --> 00:00:43.940
+00:00:43.300 --> 00:00:49.970
 In this lab, a Jetson runs NVIDIA DeepStream on every frame of two camera streams, at full speed, beside the cameras.
 
-00:00:43.940 --> 00:00:50.880
+00:00:49.970 --> 00:00:56.970
 Rancher and Fleet roll the same app out to every depot. Observability shows each site, and sites keep working offline.
 
-00:00:50.880 --> 00:00:58.040
+00:00:56.970 --> 00:01:04.130
 Multiply trucks per day by minutes saved. Two hundred trucks and five minutes is about sixteen hours of gate time a day.
 
-00:00:58.040 --> 00:01:05.950
-Next comes a working demo: plates read at the gate, dwell timed at each door, and an alert in the trailer zone.
+00:01:04.130 --> 00:01:12.530
+Next comes the working demo: plates read at the dock, dwell timed at each door, and loading zones flagged for review.
 
-00:01:05.950 --> 00:01:10.874
-That is the opportunity. Next, watch a working yard demo.
+00:01:12.530 --> 00:01:17.180
+That is the opportunity. Next, watch the dock demo at work.
