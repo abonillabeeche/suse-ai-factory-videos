@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.130
+Why run AI on your own infrastructure instead of renting it by the token? Four use cases, the value they create, and an honest way to weigh the cost.
+
+00:00:10.130 --> 00:00:16.200
+Private AI pays off when data must stay inside, costs must be predictable, and answers are needed where work happens.
+
+00:00:16.200 --> 00:00:23.980
+Four use cases show it: coding assistants, insight at the edge, secure inference, and faster operations.
+
+00:00:23.980 --> 00:00:31.050
+Run your own coding service. Developers get an assistant, the code never leaves the company, and capacity costs the same each month.
+
+00:00:31.050 --> 00:00:37.260
+In this lab, a coding agent on our own GPUs fixed a failing Go test in forty-six seconds.
+
+00:00:37.260 --> 00:00:45.170
+In stores, vision models watch queues, shelves and self-checkout, so staff act right away, and no video leaves the site.
+
+00:00:45.170 --> 00:00:50.170
+On a Jetson in this lab, short answers about an image come back in under three seconds.
+
+00:00:50.170 --> 00:00:58.080
+Secure inference keeps private data in your jurisdiction, behind access control, guardrails and prompt-injection monitoring.
+
+00:00:58.080 --> 00:01:06.910
+It also speeds up the business: Liz and MCP agents help run operations, blueprints shorten time to value, and shared GPUs stay busy.
+
+00:01:06.910 --> 00:01:12.860
+Two DGX Sparks serving one large model handled about seventy-five million tokens here in four weeks.
+
+00:01:12.860 --> 00:01:21.730
+For cost, use your own figures. Per-token spend grows with every request, while owned capacity is a fixed monthly cost.
+
+00:01:21.730 --> 00:01:30.480
+This example assumes two hundred developers and two dollars per million tokens. Past break-even, more usage adds little extra cost.
+
+00:01:30.480 --> 00:01:40.210
+The learning path starts with the platform, then builds GPU clusters, models, edge sites, security and operations.
+
+00:01:40.210 --> 00:01:44.979
+That is the case. Next, see the building blocks of AI Factory.
