@@ -1,43 +1,43 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.630
-Picking AI software usually means trawling registries and READMEs. The SUSE AI Factory catalog puts curated AI apps and NVIDIA charts on one page.
+00:00:00.000 --> 00:00:10.680
+Picking AI software usually means trawling registries and READMEs. The AI Factory catalog puts curated AI apps and NVIDIA charts on one page.
 
-00:00:11.630 --> 00:00:18.570
+00:00:10.680 --> 00:00:17.690
 The Apps page lists every AI component AI Factory can install, from model servers to vector databases.
 
-00:00:18.570 --> 00:00:26.400
-Filter by library. The SUSE AI library comes from the Application Collection, with signed images and SBOMs.
+00:00:17.690 --> 00:00:23.830
+Filter by library. The first library comes from the Application Collection, with signed images and SBOMs.
 
-00:00:28.050 --> 00:00:35.640
+00:00:25.520 --> 00:00:33.110
 Search for vLLM. Two entries appear, the single server and the production stack with LMCache routing.
 
-00:00:35.640 --> 00:00:43.730
+00:00:33.110 --> 00:00:41.240
 Select vLLM to open its install wizard, with basic information, target cluster, configuration and review.
 
-00:00:43.730 --> 00:00:50.000
+00:00:41.240 --> 00:00:47.510
 The versions come straight from the Application Collection chart repository. Nothing installs until you finish the wizard.
 
-00:00:50.000 --> 00:00:54.510
+00:00:47.510 --> 00:00:52.030
 Select Cancel to return to the catalog without installing anything.
 
-00:00:54.510 --> 00:01:00.540
+00:00:52.030 --> 00:00:58.060
 Milvus, the vector database for retrieval, sits in the same catalog with the same pull credentials.
 
-00:01:00.540 --> 00:01:07.530
+00:00:58.060 --> 00:01:05.050
 Switch to the NVIDIA library, with NIM microservices, NeMo, Riva, and the GPU and Network Operators from NGC.
 
-00:01:09.160 --> 00:01:17.080
+00:01:06.730 --> 00:01:14.640
 NVIDIA NIM for LLMs serves large language models as optimized microservices, ready to install like any other app.
 
-00:01:17.080 --> 00:01:23.660
+00:01:14.640 --> 00:01:21.230
 Infrastructure pieces live here too. The GPU Operator is the first thing a new GPU cluster gets.
 
-00:01:23.660 --> 00:01:28.250
+00:01:21.230 --> 00:01:25.810
 It installs through the same wizard, onto any cluster that Rancher manages.
 
-00:01:29.880 --> 00:01:37.860
+00:01:27.480 --> 00:01:35.450
 One catalog, two libraries, and the same install wizard for every app on any managed cluster.
 
-00:01:37.860 --> 00:01:44.528
+00:01:35.450 --> 00:01:42.121
 You know where every AI building block lives. Next, you tour the dashboard that tracks what is installed where.

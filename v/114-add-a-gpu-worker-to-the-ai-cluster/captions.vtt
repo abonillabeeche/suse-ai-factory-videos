@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.450
+The data science team needs more GPU capacity. Add a second GPU worker to demo-ai from Rancher, without touching the hosts.
+
+00:00:08.450 --> 00:00:14.570
+demo-ai has a control plane node and one GPU worker, which owns one of the three A2s.
+
+00:00:14.570 --> 00:00:17.290
+Open the cluster's action menu,
+
+00:00:17.290 --> 00:00:21.290
+and select Edit Config to change its machine pools.
+
+00:00:21.290 --> 00:00:28.260
+Add a machine pool. Each pool here has its own fixed address, so more capacity means another pool.
+
+00:00:28.260 --> 00:00:32.330
+Name it gpu2. It gets the Worker role only.
+
+00:00:32.330 --> 00:00:36.210
+Size it like the first GPU worker, with eight CPUs,
+
+00:00:36.210 --> 00:00:38.780
+thirty-two gigabytes of memory,
+
+00:00:38.780 --> 00:00:40.850
+and an eighty gigabyte disk.
+
+00:00:42.540 --> 00:00:45.530
+Under PCI Devices, add a row,
+
+00:00:45.530 --> 00:00:51.350
+and select the NVIDIA A2. Two of the three are still free, on the other Ampere hosts.
+
+00:00:51.350 --> 00:00:59.640
+Give the new worker its own address in the network data.
+
+00:00:59.640 --> 00:01:06.540
+Select Save. Rancher keeps the existing nodes and creates one new virtual machine.
+
+00:01:06.540 --> 00:01:12.280
+The new machine is Running next to the first two. Nothing else in the cluster changed.
+
+00:01:12.280 --> 00:01:18.850
+On altra-ai, the two GPU workers run on different Ampere hosts, because each host has only one A2.
+
+00:01:18.850 --> 00:01:23.700
+Open the kubectl shell on demo-ai.
+
+00:01:23.700 --> 00:01:32.540
+List the nodes with their schedulable GPUs and the GPU model.
+
+00:01:32.540 --> 00:01:43.460
+Without any extra step, the GPU Operator set up the new node. demo-ai now schedules two A2s.
+
+00:01:43.460 --> 00:01:51.574
+Scaling GPU capacity is one edit in Rancher. Next, you burn in every GPU in the cluster before handing it to users.

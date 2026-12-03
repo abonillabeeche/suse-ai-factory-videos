@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.880
+A new SLES 16.1 virtual machine, sized and networked the way you asked, from one sentence to Liz and one confirmation.
+
+00:00:08.880 --> 00:00:15.010
+This is harvester-ai inside Rancher. Filtered for demo-liz, the virtual machine list is still empty.
+
+00:00:15.010 --> 00:00:20.530
+Select Ask Liz in the header to open the chat panel.
+
+00:00:20.530 --> 00:00:27.710
+Select the Virtualization agent. Its tools list images and networks and create virtual machines.
+
+00:00:29.390 --> 00:00:37.380
+First ask which SLES images and VM networks exist, so the request uses real names.
+
+00:00:37.380 --> 00:00:42.490
+The Virtualization agent lists the SLES images and the networks on that cluster.
+
+00:00:42.490 --> 00:00:47.950
+Open the chat menu and start a new chat for the request, so the agent begins with a clean context.
+
+00:00:53.660 --> 00:01:04.840
+Describe the virtual machine, with its name, two CPUs, four gigabytes of memory, a disk, the image and the network.
+
+00:01:04.840 --> 00:01:11.510
+Creating a VM changes the cluster, so Liz stops and shows what it will apply. Nothing happens until you confirm.
+
+00:01:11.510 --> 00:01:17.130
+Everything matches the request. Select Confirm to let Liz create the virtual machine.
+
+00:01:17.130 --> 00:01:24.760
+Liz applies the plan. Close the chat and check the result in the virtual machine list of the cluster.
+
+00:01:24.760 --> 00:01:31.080
+The list now shows demo-liz-sles, created by Liz exactly as described. It is Running.
+
+00:01:31.080 --> 00:01:34.450
+Open the virtual machine to see its details.
+
+00:01:34.450 --> 00:01:43.920
+The details confirm two CPUs, four gigabytes of memory, the SLES 16.1 disk and the demo-overlay network.
+
+00:01:43.920 --> 00:01:52.079
+Virtual machines by conversation, with a human in the loop. Next, Liz finds and installs an app from the Application Collection.

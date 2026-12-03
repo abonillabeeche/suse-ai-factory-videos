@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.760
+One sixteen-gigabyte GPU, four small workloads, and only one can start. Time-slicing lets all four share the card.
+
+00:00:08.760 --> 00:00:14.590
+On demo-ai, open Import YAML to deploy a small GPU workload.
+
+00:00:14.590 --> 00:00:20.980
+The Deployment runs four replicas of a GPU load generator, and each replica asks for one GPU.
+
+00:00:20.980 --> 00:00:25.050
+Select Import. The worker has only one GPU to give.
+
+00:00:28.290 --> 00:00:34.190
+One pod runs. The other three stay Pending, because the only GPU is already taken.
+
+00:00:34.190 --> 00:00:36.940
+Open a Pending pod to see why.
+
+00:00:36.940 --> 00:00:42.850
+The scheduler reports insufficient nvidia.com/gpu. Every node is out of GPUs.
+
+00:00:42.850 --> 00:00:45.720
+Now open Import YAML again,
+
+00:00:45.720 --> 00:00:52.100
+and add a time-slicing ConfigMap in the gpu-operator namespace that splits each GPU into four slices.
+
+00:00:52.100 --> 00:00:55.920
+Select Import to create the ConfigMap.
+
+00:00:57.560 --> 00:01:03.790
+Open the kubectl shell to tell the GPU Operator's device plugin to use that config.
+
+00:01:03.790 --> 00:01:13.230
+Patch the cluster policy with the ConfigMap name and the default entry, any.
+
+00:01:13.230 --> 00:01:23.400
+The device plugin restarted. The worker now advertises four GPUs, labelled as a shared A2, and all four pods run.
+
+00:01:23.400 --> 00:01:28.980
+All four pods run on the same worker, which still has one physical A2.
+
+00:01:28.980 --> 00:01:47.020
+Ask nvidia-smi on the worker which processes use the GPU, and read each pod's throughput.
+
+00:01:47.020 --> 00:01:57.670
+Four processes share one A2 in turns, each at about a quarter of the throughput. Memory is not isolated.
+
+00:01:57.670 --> 00:02:05.138
+One A2 now serves four pods. Next, you add a second GPU worker when the cluster needs more capacity.
