@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.460
+Monday morning, a fleet of stores, one question: which ones are offline or behind on updates? Ask Liz instead of checking every store.
+
+00:00:09.460 --> 00:00:15.570
+A new release of the store analytics app was just committed. The repository is not ready on every store.
+
+00:00:15.570 --> 00:00:19.500
+Select Ask Liz in the header to open the chat panel.
+
+00:00:19.500 --> 00:00:25.760
+Select the Continuous Delivery agent, which reads Fleet clusters, repositories and bundles.
+
+00:00:27.400 --> 00:00:34.660
+Ask which store clusters are disconnected right now.
+
+00:00:34.660 --> 00:00:39.650
+Liz checks the cluster connection status and names the store cluster that is disconnected.
+
+00:00:39.650 --> 00:00:47.220
+Ask which stores are not ready for the latest store analytics release, and why.
+
+00:00:47.220 --> 00:00:52.960
+Liz reads the repository status and lists the store clusters that are not ready for the new release.
+
+00:00:52.960 --> 00:00:57.500
+The Fleet cluster list shows the same two stores behind the rest of the fleet.
+
+00:00:57.500 --> 00:01:01.010
+Store zero two zero two has lost its connection.
+
+00:01:01.010 --> 00:01:06.900
+Store zero two zero three is connected, but its new release is not ready.
+
+00:01:06.900 --> 00:01:13.205
+Fleet-wide triage in one conversation. Next, Liz plans a model rollout to the stores.

@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.920
+What happens to in-store AI when the internet goes down? Nothing visible. It keeps running, and catches up when the link returns.
+
+00:00:07.920 --> 00:00:12.420
+Store 0202 is connected to Rancher and runs its analytics app.
+
+00:00:12.420 --> 00:00:18.610
+Now the store loses its WAN link. Only the store's local network still works.
+
+00:00:18.610 --> 00:00:23.960
+A few minutes later, Rancher shows the store as unavailable. Headquarters can no longer reach it.
+
+00:00:23.960 --> 00:00:30.970
+In the store, the analytics app keeps counting people and analysing frames from the checkout camera, as if nothing happened.
+
+00:00:30.970 --> 00:00:39.000
+At headquarters, an update is pushed to Git while the store is offline. The default model becomes version two.
+
+00:00:39.000 --> 00:00:47.170
+Store 0203, which is online, already runs version two. Store 0202 cannot fetch the change, so it stays on version one.
+
+00:00:47.170 --> 00:00:52.560
+The WAN link comes back, so the store can reach Rancher and Git again.
+
+00:00:52.560 --> 00:00:55.340
+The store reconnects to Rancher by itself.
+
+00:00:55.340 --> 00:01:03.350
+Its Fleet agent pulls the pending update, and store 0202 now runs version two, without anyone touching it.
+
+00:01:03.350 --> 00:01:10.632
+Stores ride out bad links and reconcile on their own. Next, a new model goes to a few stores first.

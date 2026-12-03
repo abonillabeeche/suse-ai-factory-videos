@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.020
+A store's analytics stopped, and nobody noticed for a day. One fleet view of every edge GPU and camera fixes that.
+
+00:00:09.020 --> 00:00:13.250
+Set the interval to the last fifteen minutes to see what is happening now.
+
+00:00:26.290 --> 00:00:33.560
+One dashboard covers every store. Three store apps report, with their live camera streams and the people they count.
+
+00:00:33.560 --> 00:00:41.840
+GPU utilisation lists the edge accelerators, the DGX Spark GB10 GPUs and the Jetson Orin camera nodes.
+
+00:00:41.840 --> 00:00:48.830
+The detector frame rate shows each store analysing its camera feed at a steady rate.
+
+00:00:48.830 --> 00:00:51.480
+Later, refresh the dashboard.
+
+00:01:01.530 --> 00:01:05.400
+A few minutes later, one camera stream is missing from the count.
+
+00:01:05.400 --> 00:01:10.860
+One store's detector frame rate fell to zero. The app is running, but it has no video to process.
+
+00:01:10.860 --> 00:01:14.140
+Scroll down to the camera panel to see which store it is.
+
+00:01:16.120 --> 00:01:22.580
+The camera panel shows the store, 0203. Its stream dropped to zero.
+
+00:01:39.850 --> 00:01:44.010
+Once the camera is back, store 0203's stream returns to one.
+
+00:01:44.010 --> 00:01:50.970
+GPU temperature stays in its normal range across the boxes, so the hardware was never the problem.
+
+00:01:50.970 --> 00:01:59.407
+Every store GPU and camera in one view, so a silent failure shows up in minutes. Next, a store keeps running offline.
