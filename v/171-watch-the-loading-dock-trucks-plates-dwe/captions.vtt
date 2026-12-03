@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.210
+Every minute a truck waits at the dock costs money, and an empty loading zone should stay empty. The edge box watches both, right at the warehouse.
+
+00:00:09.210 --> 00:00:14.910
+A truck has pulled up to dock one. A detector on the box finds the truck and reads its demo plate.
+
+00:00:14.910 --> 00:00:19.300
+The dock board checks the plate against today's schedule and starts the dwell timer.
+
+00:00:19.300 --> 00:00:24.160
+The truck at dock two has stood there longer than the five-minute demo limit, so it's flagged idle too long.
+
+00:00:24.160 --> 00:00:31.640
+Trucks that left keep their arrival, departure and dwell time. One plate wasn't on today's schedule.
+
+00:00:31.640 --> 00:00:37.710
+Inside, the camera watches the loading zone at doors five and six, where no loading is booked right now.
+
+00:00:37.710 --> 00:00:42.690
+People in the zone without a booking create a review item with a snapshot for a supervisor to check.
+
+00:00:42.690 --> 00:00:49.060
+Click Shift report, and a private language model in the lab summarises the events.
+
+00:00:49.060 --> 00:00:54.530
+It lists the trucks at the docks, dwell times, plates off the schedule and the review items.
+
+00:00:54.530 --> 00:01:01.100
+Detection, plate reading and the rules all run on the box's Radeon GPU, with nothing sent to the cloud but the numbers.
+
+00:01:01.100 --> 00:01:08.520
+In Rancher, Fleet delivers the dock app to the warehouse box, and its bundle is active on one cluster.
+
+00:01:08.520 --> 00:01:12.710
+In Observability, the site's dashboard shows the last fifteen minutes.
+
+00:01:22.490 --> 00:01:26.540
+This tile counts the trucks over the idle limit right now.
+
+00:01:26.540 --> 00:01:32.230
+Dwell time per dock climbs while a truck waits. The red line marks the five-minute demo limit.
+
+00:01:32.230 --> 00:01:38.250
+And people in the loading zone show when the review items came in.
+
+00:01:38.250 --> 00:01:50.973
+Plates, dwell time and loading-zone reviews, computed at the site. Footage credits: Pexels, Gustavo Fring, with demo plates; NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic.
