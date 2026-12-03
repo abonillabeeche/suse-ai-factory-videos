@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.470
+Your teams run chatbots and inference endpoints on GPU clusters. The AI Factory dashboard shows all of it, and its health, from one place.
+
+00:00:10.470 --> 00:00:16.430
+Overview counts the AI workloads on every managed cluster, how many are running or have issues, and the active blueprints.
+
+00:00:16.430 --> 00:00:24.230
+Recent Workloads lists each install with its cluster. The RAG chatbot and the inference endpoint run on demo-ai.
+
+00:00:24.230 --> 00:00:29.660
+A banner flags chart repositories that need attention, here a disabled one, with a link to Settings.
+
+00:00:29.660 --> 00:00:33.070
+Open Blueprints to see what you can install.
+
+00:00:33.070 --> 00:00:40.910
+Blueprints are tested bundles of charts, such as this chatbot with vLLM, the Milvus vector database and Open WebUI.
+
+00:00:40.910 --> 00:00:44.510
+Open Workloads to see what is installed where.
+
+00:00:44.510 --> 00:00:51.940
+Each row is one install on one cluster, with its state, source chart or blueprint, delivery method and version.
+
+00:00:51.940 --> 00:00:54.930
+Select Manage on demo-rag.
+
+00:00:54.930 --> 00:01:00.720
+The install wizard opens again with the saved name and namespace, ready for a change or an upgrade.
+
+00:01:04.900 --> 00:01:10.060
+The configuration step shows the values of each component, ready to edit before you apply a change.
+
+00:01:10.060 --> 00:01:14.010
+Select Cancel, since nothing needs to change today.
+
+00:01:14.010 --> 00:01:22.810
+Settings keeps the registry and Git connections that every install uses. Credentials stay in Kubernetes secrets.
+
+00:01:22.810 --> 00:01:31.353
+Overview, Blueprints, Workloads and Settings give you the whole AI estate at a glance. Next, you browse the AI app catalog.
