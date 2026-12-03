@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.460
+Keep camera video inside the store. Let the security layer learn the analytics app, then block anything it does not need.
+
+00:00:07.460 --> 00:00:13.880
+The store cluster runs NeuVector. Open it from Rancher, with Rancher single sign-on.
+
+00:00:15.530 --> 00:00:19.590
+Open the groups. NeuVector creates one for each workload it sees.
+
+00:00:21.240 --> 00:00:26.140
+The analytics app is in Discover mode, for both network and processes.
+
+00:00:28.190 --> 00:00:34.530
+While it ran, NeuVector learned the app's connections as rules. Name lookups, and video from the camera server.
+
+00:00:36.580 --> 00:00:40.370
+It also learned which programs run inside the container.
+
+00:00:40.370 --> 00:00:42.960
+Now switch the app to Protect.
+
+00:00:44.590 --> 00:00:47.540
+Protect for network rules and for processes.
+
+00:00:52.150 --> 00:00:56.410
+The analytics app now runs in Protect mode.
+
+00:00:56.410 --> 00:01:00.650
+Now act like an attacker inside the analytics container.
+
+00:01:00.650 --> 00:01:18.430
+The app's own Python tries an unexpected outbound connection, to a server outside the store cluster.
+
+00:01:18.430 --> 00:01:22.100
+The connection fails, and the command ends with an error.
+
+00:01:22.100 --> 00:01:32.160
+Then it tries to start curl, a program the app never ran.
+
+00:01:32.160 --> 00:01:36.540
+curl is not in the learned process list, so it is not allowed to start.
+
+00:01:42.190 --> 00:01:48.090
+Both attempts are logged as security events. The blocked process, with its container and group,
+
+00:01:48.090 --> 00:01:53.200
+and the denied outbound connection, with its destination.
+
+00:01:53.200 --> 00:02:01.245
+Store video stays in the store, and AI pods run only what they should. Next, you cut the store's WAN and watch it keep working.
