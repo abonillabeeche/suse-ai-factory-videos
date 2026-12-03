@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.800
+Before a GPU cluster goes to users, load every GPU at once and compare the numbers. One Kubernetes Job does it.
+
+00:00:07.800 --> 00:00:13.460
+On demo-ai, open the kubectl shell to check what the cluster offers.
+
+00:00:13.460 --> 00:00:22.450
+List the nodes with their architecture, schedulable GPUs and GPU model.
+
+00:00:22.450 --> 00:00:28.830
+Three Arm64 workers, each with one NVIDIA A2 on its own Ampere host.
+
+00:00:28.830 --> 00:00:33.060
+Open Import YAML to create the burn-in Job.
+
+00:00:33.060 --> 00:00:39.650
+Three pods run the DCGM load generator for four minutes. Anti-affinity keeps any two off the same node.
+
+00:00:39.650 --> 00:00:42.590
+Select Import to start the Job.
+
+00:00:45.830 --> 00:00:52.720
+The scheduler placed one pod on each GPU worker.
+
+00:00:52.720 --> 00:01:11.600
+For every pod, print its node, the measured throughput, and nvidia-smi's utilization, power and temperature.
+
+00:01:11.600 --> 00:01:22.470
+All three A2s deliver about the same throughput at full load and their power limit. No card stands out.
+
+00:01:22.470 --> 00:01:29.450
+Four minutes later, the Job reports three of three completions. Every GPU passed under load.
+
+00:01:29.450 --> 00:01:36.900
+Run the same Job after maintenance or a driver update to catch a weak card early.
+
+00:01:36.900 --> 00:01:44.718
+All three GPUs are proven under load. Next, you connect GPU nodes with RDMA networking.
