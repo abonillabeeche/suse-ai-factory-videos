@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.880
+Know which AI images are vulnerable before they reach production. Scan model-serving images and map the findings to running workloads.
+
+00:00:08.880 --> 00:00:15.480
+The vulnerability scanner watches the registries your AI images come from, Application Collection and NVIDIA's NGC.
+
+00:00:15.480 --> 00:00:23.070
+Select the Application Collection registry. It lists the Ollama and Open WebUI images, two model-serving apps.
+
+00:00:23.070 --> 00:00:30.140
+Select Start scan to scan both images again with the latest vulnerability data.
+
+00:00:30.140 --> 00:00:37.080
+The scanner builds a software bill of materials for each image and matches every package against vulnerability data.
+
+00:00:37.080 --> 00:00:44.660
+Each image shows its critical, high, medium and low findings, its registry, and whether a running workload uses it.
+
+00:00:44.660 --> 00:00:49.020
+Select the Open WebUI image to see what was found.
+
+00:00:49.020 --> 00:00:55.090
+The most severe findings come first. Here, two critical ones sit in one Python package, Chroma D B.
+
+00:00:55.090 --> 00:01:01.180
+The table lists each affected package and version, and whether a fixed version exists.
+
+00:01:01.180 --> 00:01:09.960
+For the GPU Operator image, select the Workloads tab. It answers the operator's real question, which running workloads use it.
+
+00:01:09.960 --> 00:01:15.850
+These GPU Operator workloads in the cluster run the image, so they inherit its findings.
+
+00:01:15.850 --> 00:01:23.080
+VEX hubs from Rancher and Aqua Security mark findings that do not apply, so the list stays actionable.
+
+00:01:23.080 --> 00:01:30.961
+You know which AI images need attention and where they run. Later, Liz answers the same question in plain language.

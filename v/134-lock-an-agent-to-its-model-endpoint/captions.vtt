@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.410
+Let an AI agent talk to its model and nothing else. Security learns its connections, turns them into rules and blocks everything outside them.
+
+00:00:11.490 --> 00:00:15.420
+In Security, open Policy, then Groups.
+
+00:00:15.420 --> 00:00:20.290
+Filter the groups by the openshell namespace, where the agent's sandbox runs.
+
+00:00:20.290 --> 00:00:26.550
+Every connection the agent makes leaves its sandbox through the OpenShell supervisor. Select that group.
+
+00:00:26.550 --> 00:00:30.300
+Select Network Rules to see the connections Security allows.
+
+00:00:30.300 --> 00:00:36.810
+Discover mode learned the supervisor's connections, and one rule allows the model gateway on port 4000.
+
+00:00:38.860 --> 00:00:45.770
+Select Switch Mode and set the network mode to Protect. Only connections in these rules are allowed now.
+
+00:00:50.670 --> 00:00:56.130
+Normal work still runs. The agent reaches its model and answers.
+
+00:00:56.130 --> 00:01:03.300
+Now a prompt tells the agent to upload the log file to an outside website. The upload fails, and the file is never sent.
+
+00:01:05.350 --> 00:01:09.260
+Under Notifications, select Security Events to see what happened.
+
+00:01:09.260 --> 00:01:17.710
+Security denied the connection from the sandbox supervisor to httpbin dot org, and logged where the agent tried to go.
+
+00:01:17.710 --> 00:01:25.531
+The agent reaches its model and nothing else. Next, you combine the sandbox and Security into two independent layers.

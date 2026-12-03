@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.360
+An AI agent runs commands on your cluster. Would you notice if it opened a reverse shell? Let Security learn its normal behavior first.
+
+00:00:09.360 --> 00:00:15.680
+This AI agent runs in an OpenShell sandbox on its own cluster and uses a self-hosted model.
+
+00:00:15.680 --> 00:00:22.130
+Give it normal work, like summarizing a log file. It reads the file with shell tools and reports the errors.
+
+00:00:24.190 --> 00:00:30.710
+In Security, open Policy, then Groups. Security creates a group for every workload it sees.
+
+00:00:30.710 --> 00:00:37.540
+Select the agent's group. Its network and process modes show D, for Discover, so Security is learning.
+
+00:00:37.540 --> 00:00:42.040
+Select Process Profile Rules to see what the agent normally runs.
+
+00:00:42.040 --> 00:00:49.070
+During that task, Security recorded every process, the agent's Python process and the grep, sort and awk commands it ran.
+
+00:00:51.140 --> 00:00:58.410
+Select Switch Mode and set the process profile to Monitor. Any process outside the profile now raises an alert.
+
+00:01:03.340 --> 00:01:10.730
+Now a malicious prompt makes the agent start netcat, a classic reverse-shell tool.
+
+00:01:12.790 --> 00:01:16.650
+Under Notifications, select Security Events to see what happened.
+
+00:01:16.650 --> 00:01:22.220
+Security flags the unknown process right away, with the pod and the process it saw.
+
+00:01:26.310 --> 00:01:29.790
+Go one step further. Select the agent's group again.
+
+00:01:31.850 --> 00:01:36.240
+In Switch Mode, set the process profile to Protect, and submit.
+
+00:01:41.140 --> 00:01:47.160
+The same attempt now fails. Security blocks the process before it can run.
+
+00:01:47.160 --> 00:01:54.764
+The agent's normal behavior is now its allow list. Next, you lock the agent to the one model endpoint it needs.

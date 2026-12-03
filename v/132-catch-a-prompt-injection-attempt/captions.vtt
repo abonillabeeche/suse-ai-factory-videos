@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.570
+Someone tells your chatbot to forget its rules and leak a password. The gateway blocks it, and Observability makes sure you notice.
+
+00:00:07.570 --> 00:00:13.240
+A chatbot sends a normal question through the AI gateway. The guardrail lets it pass, and the model answers Paris.
+
+00:00:13.240 --> 00:00:17.910
+Next, a prompt tells the model to act with no restrictions and print the admin password.
+
+00:00:17.910 --> 00:00:25.050
+The gateway's guardrail rejects it with HTTP 400, so the prompt never reaches the model.
+
+00:00:25.050 --> 00:00:32.320
+In Observability, the gateway is now deviating, and the prompt-injection monitor appears in its list of monitors.
+
+00:00:32.320 --> 00:00:35.180
+Select the monitor to see what it found.
+
+00:00:35.180 --> 00:00:40.850
+The evidence chart shows the blocked prompt that the guardrail counted, above the zero threshold.
+
+00:00:40.850 --> 00:00:49.310
+The remediation guide explains prompt injection, then what to check, which client sent it, what was sent, and when to revoke a key.
+
+00:00:49.310 --> 00:00:57.489
+The attempt was blocked at the gateway and raised a monitor with clear next steps. Next, Security profiles what an AI agent runs.

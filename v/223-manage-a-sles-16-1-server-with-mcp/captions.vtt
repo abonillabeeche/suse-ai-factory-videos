@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.490
+A web service on a SLES 16.1 server is down. Ask the built-in agent why, and let it fix the problem under polkit rules, with a snapshot first.
+
+00:00:10.490 --> 00:00:19.190
+This server runs SLES 16.1 with kit, an agent host, and MCP servers for systemd, snapper and registration.
+
+00:00:19.190 --> 00:00:26.300
+Kit starts the servers for each session. Systemd and snapper run as the admin user, not as root.
+
+00:00:26.300 --> 00:00:30.030
+The store's price board service, demo-web, failed to start.
+
+00:00:30.030 --> 00:00:34.730
+Ask the agent why demo-web is down, and tell it not to change anything yet.
+
+00:00:34.730 --> 00:00:41.480
+Through the systemd server, it reads the journal. Nginx cannot bind port 8080, because the address is in use.
+
+00:00:41.480 --> 00:00:46.760
+It reads the unit files and finds an old test server, demo-legacy, listening on the same port.
+
+00:00:46.760 --> 00:00:51.100
+The agent explains the cause and proposes a plan, starting with a snapshot.
+
+00:00:51.100 --> 00:00:55.960
+After the go-ahead, the snapper server takes a snapshot, so the change can be rolled back.
+
+00:00:55.960 --> 00:01:03.350
+Then it stops and disables demo-legacy, and restarts demo-web. Polkit allows these two units for this user.
+
+00:01:03.350 --> 00:01:07.490
+The summary lists the snapshot number and each change it made.
+
+00:01:07.490 --> 00:01:12.130
+This polkit rule limits what the admin, and so the agent, may change on the server.
+
+00:01:12.130 --> 00:01:17.630
+Asked to restart sshd as well, the agent is refused by polkit, and it reports the denial.
+
+00:01:17.630 --> 00:01:23.690
+A registration question goes to the registration server. The system is registered, with Package Hub active.
+
+00:01:23.690 --> 00:01:28.670
+The log shows each polkit decision, with the user, the action and the unit.
+
+00:01:28.670 --> 00:01:32.660
+Snapper lists the snapshots the agent took, under the admin user.
+
+00:01:32.660 --> 00:01:37.980
+demo-web is active again, and the price board answers on port 8080.
+
+00:01:37.980 --> 00:01:46.732
+Plain-language administration, with polkit, snapshots and an audit trail built in. Next, the agent searches the product documentation.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.930
+What if the agent's own sandbox has a gap? Add Security as a second, independent layer, and see what each one stops.
+
+00:00:07.930 --> 00:00:14.710
+Layer one is the agent sandbox. Layer two is Security, enforced by the platform, outside the agent's control.
+
+00:00:14.710 --> 00:00:21.250
+The sandbox policy lists the files the agent may read and the one host it may call, the model gateway.
+
+00:00:21.250 --> 00:00:25.830
+Reading a password file outside the policy fails with permission denied.
+
+00:00:25.830 --> 00:00:29.760
+A download from a host outside the policy cannot connect either.
+
+00:00:29.760 --> 00:00:35.440
+Every network decision lands in an audit log, allowed calls to the gateway and the denied connection.
+
+00:00:35.440 --> 00:00:41.780
+The policy advisor drafts a rule from the denial and waits for a human to approve or reject it.
+
+00:00:41.780 --> 00:00:46.720
+Now a gap. Someone widens the policy, so curl may reach an outside website.
+
+00:00:46.720 --> 00:00:53.390
+A prompt asks the agent to upload the log file there. The sandbox allows it, but the upload still fails.
+
+00:00:55.490 --> 00:00:59.660
+Under Notifications, select Security Events to see why.
+
+00:00:59.660 --> 00:01:05.190
+Security blocked the connection, because its network rules allow only the model gateway.
+
+00:01:05.190 --> 00:01:11.180
+Unknown processes are stopped the same way. Netcat is not in the agent's profile, so it never runs.
+
+00:01:11.180 --> 00:01:19.440
+The sandbox holds the agent's intent, and Security enforces it. Two independent layers leave two audit trails.
+
+00:01:19.440 --> 00:01:26.389
+Two layers mean one mistake is not a breach. Next, you scan AI images for vulnerabilities.
