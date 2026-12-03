@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.890
+Why wait for a GPU cluster to try an idea? Run a model on your laptop with Rancher Desktop, then ship the same chart to a GPU cluster.
+
+00:00:08.890 --> 00:00:15.160
+Rancher Desktop runs a one-node Kubernetes cluster on the laptop, here on an Arm64 Mac.
+
+00:00:15.160 --> 00:00:20.840
+The values for the laptop are short. They name a pull secret and a half-billion-parameter Qwen model.
+
+00:00:20.840 --> 00:00:27.000
+Helm installs Ollama from the Application Collection, the same signed chart and image used in production.
+
+00:00:27.000 --> 00:00:30.510
+Moments later, the Ollama pod is running.
+
+00:00:30.510 --> 00:00:36.610
+Ask the model a question. It is small and runs on the CPU, fine for trying prompts and wiring up an app.
+
+00:00:36.610 --> 00:00:44.760
+For the GPU cluster, only the values change, one GPU, the seven billion parameter model and a volume for its weights.
+
+00:00:44.760 --> 00:00:49.280
+In AI Factory, find the same Ollama chart in the catalog.
+
+00:00:49.280 --> 00:00:52.330
+Click its tile to open the install wizard.
+
+00:00:52.330 --> 00:00:55.600
+Keep the same release name, demo-ollama,
+
+00:00:55.600 --> 00:00:57.940
+and the same namespace.
+
+00:00:59.940 --> 00:01:02.500
+Clear the preselected cluster,
+
+00:01:02.500 --> 00:01:05.730
+and click demo-ai, the GPU cluster.
+
+00:01:07.820 --> 00:01:13.720
+Paste the production values. AI Factory adds the pull secret on the target cluster by itself.
+
+00:01:15.760 --> 00:01:20.350
+Click Install. Fleet delivers the chart to demo-ai.
+
+00:01:23.640 --> 00:01:27.510
+On demo-ai, open the kubectl shell.
+
+00:01:27.510 --> 00:01:37.140
+Ask the larger model the same question, then check where it runs.
+
+00:01:37.140 --> 00:01:44.510
+The same chart now serves the seven billion parameter model, one hundred percent on the GPU.
+
+00:01:44.510 --> 00:01:53.745
+Prototype on the laptop, then ship the same chart to the GPU cluster. Next, you watch GPU and model metrics in Observability.
