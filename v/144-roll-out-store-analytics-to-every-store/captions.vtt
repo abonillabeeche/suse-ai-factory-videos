@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.960
+Updating an app in every store by hand does not scale. Point Fleet at one Git repository, and every store gets the right build for its hardware.
+
+00:00:08.960 --> 00:00:15.800
+Each store cluster carries labels for its store number, region and accelerator. These three stores are CPU-only.
+
+00:00:15.800 --> 00:00:21.810
+The Git repository holds one Helm chart, the camera simulator and the detector, plus a Fleet file.
+
+00:00:21.810 --> 00:00:28.870
+The Fleet file reads each cluster's labels. An amd store gets the Radeon GPU build, every other store the CPU build.
+
+00:00:28.870 --> 00:00:33.340
+In Continuous Delivery, create an app bundle from Git named demo-store-analytics.
+
+00:00:35.420 --> 00:00:40.140
+Enter the repository URL, the main branch and the store-analytics path.
+
+00:00:47.130 --> 00:00:51.410
+Select manually selected clusters, then add a cluster selector.
+
+00:00:53.470 --> 00:00:59.510
+Match the accel label against amd and none, so the app lands on every store box and nowhere else.
+
+00:01:01.160 --> 00:01:04.460
+The preview lists exactly the three store clusters.
+
+00:01:10.530 --> 00:01:17.060
+The repository is private, so select the read-only deploy key secret for Git authentication.
+
+00:01:17.060 --> 00:01:22.370
+Select Enable self-healing, so Fleet corrects any change made by hand in a store.
+
+00:01:22.370 --> 00:01:30.080
+Select Create. Fleet renders one bundle per store, and each store's agent pulls its own.
+
+00:01:30.080 --> 00:01:34.030
+A few minutes later, all three stores report the app ready.
+
+00:01:34.030 --> 00:01:41.250
+In store 0201, the app counts people in the checkout camera feed with the CPU build of the detector.
+
+00:01:41.250 --> 00:01:49.160
+Someone deleted the app on store 0201 by hand. Fleet restored it right away, as the age of the deployment shows.
+
+00:01:49.160 --> 00:01:56.440
+One repository, every store, the right build for each box. Next, a private assistant answers store staff.
