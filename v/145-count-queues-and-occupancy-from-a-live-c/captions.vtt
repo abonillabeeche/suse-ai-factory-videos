@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.130
+Open a new lane before the line gets long. The store box counts people at each checkout from a live camera, right in the store.
+
+00:00:08.130 --> 00:00:13.050
+The store box reads the checkout camera and draws a queue zone on the floor in front of the till.
+
+00:00:13.050 --> 00:00:20.130
+A detector on the box's Radeon GPU counts the people in view and the people in the queue zone, several times a second.
+
+00:00:20.130 --> 00:00:26.040
+The other cameras count the shoppers in the aisles and at the entrance, which together give the store's occupancy.
+
+00:00:26.040 --> 00:00:30.260
+All of it runs on the store box itself.
+
+00:00:30.260 --> 00:00:34.870
+In Observability, the store's dashboard shows the last fifteen minutes.
+
+00:00:44.770 --> 00:00:48.940
+The tile shows how many people stand in checkout three's queue zone right now.
+
+00:00:48.940 --> 00:00:55.880
+Queue length over time shows when the line builds. The red line marks the limit of three people, when a manager opens another lane.
+
+00:00:55.880 --> 00:01:00.770
+The same feeds give occupancy per camera, useful for staffing and safety limits.
+
+00:01:00.770 --> 00:01:07.640
+And the Radeon GPU on the box shows the work it does, with nothing sent to the cloud but these numbers.
+
+00:01:07.640 --> 00:01:20.719
+Live queue numbers, computed in the store. Camera footage credit: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic. Next, you ask a vision agent what happened at a checkout.

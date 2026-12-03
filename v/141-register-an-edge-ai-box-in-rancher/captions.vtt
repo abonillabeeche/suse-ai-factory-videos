@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.330
+Bring a new store's AI box under central management. Create the cluster entry in Rancher, run one command on the box, and label it.
+
+00:00:08.330 --> 00:00:12.600
+This store box runs SLES 16.1 with an updated kernel,
+
+00:00:12.600 --> 00:00:16.090
+and a single-node K3s cluster.
+
+00:00:16.090 --> 00:00:22.670
+In Rancher, choose Import Existing and the generic option, which works for any Kubernetes distribution.
+
+00:00:22.670 --> 00:00:25.220
+Name the cluster after the store,
+
+00:00:26.870 --> 00:00:31.800
+and add labels for the store number, the region, the accelerator type and the rollout ring.
+
+00:00:50.170 --> 00:00:54.270
+Select Create to add the cluster entry.
+
+00:00:54.270 --> 00:00:59.470
+Rancher generates a registration command for this cluster. Its token is hidden here.
+
+00:00:59.470 --> 00:01:06.450
+Run it once on the box. It installs the Rancher agent, which connects outbound to Rancher.
+
+00:01:06.450 --> 00:01:09.970
+A few minutes later, the store shows Active in Rancher.
+
+00:01:12.490 --> 00:01:15.140
+Open the store cluster's nodes.
+
+00:01:17.140 --> 00:01:28.090
+Rancher shows the node, its operating system and its capacity, 32 cores and about 125 gibibytes of memory, with no SSH needed from here on.
+
+00:01:28.090 --> 00:01:37.890
+Its labels group it with the other stores, so Fleet can target apps at every store, one region, or one box. Fleet has already rolled the store app out to it.
+
+00:01:37.890 --> 00:01:44.866
+Store 0042 is now managed centrally. Next, a DGX Spark becomes another store's AI server.

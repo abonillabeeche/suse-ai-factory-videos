@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.850
+A new employee needs the returns policy at seven in the morning, with no manager around. The store box answers, without the internet.
+
+00:00:07.850 --> 00:00:13.630
+Each store box runs a private assistant with an open model of one hundred twenty billion parameters.
+
+00:00:13.630 --> 00:00:16.780
+It answers from the store's own procedure documents.
+
+00:00:16.780 --> 00:00:19.790
+An employee asks about the returns policy.
+
+00:00:21.780 --> 00:00:25.560
+The answer follows the store's own returns policy,
+
+00:00:25.560 --> 00:00:28.310
+and names the document it came from.
+
+00:00:28.310 --> 00:00:30.910
+Another question, about the freezer alarm.
+
+00:00:33.010 --> 00:00:37.140
+Clear steps from the cold-chain procedure, in seconds.
+
+00:00:37.140 --> 00:00:41.630
+In Rancher, the model server is a normal workload on the store cluster.
+
+00:00:41.630 --> 00:00:48.280
+It requests the box's Radeon GPU, which shares the box's memory, so a model this size fits.
+
+00:00:48.280 --> 00:00:56.700
+A network policy allows traffic only inside the assistant's namespace, so questions and documents never leave the box.
+
+00:00:56.700 --> 00:01:03.482
+Staff get answers on site, privately. Next, you lock down what AI workloads at the edge are allowed to do.

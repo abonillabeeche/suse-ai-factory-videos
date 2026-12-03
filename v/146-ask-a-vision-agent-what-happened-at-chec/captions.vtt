@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.970
+What happened at checkout one between two and two-thirteen? Ask the store's vision agent and get a timeline instead of scrubbing through video.
+
+00:00:06.970 --> 00:00:12.900
+The store box runs a vision agent with an open vision model, next to the store's own camera recordings.
+
+00:00:12.900 --> 00:00:17.530
+The manager asks in plain words about one checkout and a time window.
+
+00:00:19.940 --> 00:00:26.390
+The agent samples frames from that camera's recording and asks the vision model to describe each one.
+
+00:00:26.390 --> 00:00:30.850
+It builds a timeline, frame by frame, with the time of each one.
+
+00:00:30.850 --> 00:00:34.580
+Then it sums up what happened at the checkout and cites the times.
+
+00:00:34.580 --> 00:00:41.100
+Some entries are flagged for review, here a person in emergency gear. Select one to see the frame.
+
+00:00:41.100 --> 00:00:47.020
+A person checks the frame. The agent describes what is visible and does not guess anyone's intent.
+
+00:00:47.020 --> 00:00:53.250
+Ask a follow-up. The agent keeps the context and looks closer at the frames after the first flagged moment.
+
+00:00:56.100 --> 00:01:01.270
+It reports what it saw, with the frame times, so a person can verify.
+
+00:01:01.270 --> 00:01:08.040
+In Rancher, the vision model and the agent are two workloads on the store cluster, using the box's Radeon GPU.
+
+00:01:08.040 --> 00:01:15.000
+A network policy keeps traffic inside the namespace, so video and questions never leave the box.
+
+00:01:15.000 --> 00:01:28.271
+Footage becomes answers inside the store, and people make the decisions. Footage credit: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic.
