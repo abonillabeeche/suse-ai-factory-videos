@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.840
+How do pods on two GPU nodes talk at RDMA speed? Install the NVIDIA Network Operator from AI Factory and give pods direct access to ConnectX-7.
+
+00:00:10.840 --> 00:00:16.860
+On the DGX Spark cluster, open the kubectl shell and list what each node offers.
+
+00:00:16.860 --> 00:00:29.150
+Show each GPU node with its GPU model, its ConnectX adapter, and any RDMA resource.
+
+00:00:29.150 --> 00:00:36.920
+Both Sparks have a GB10 GPU and a ConnectX-7 adapter, but pods cannot request RDMA yet.
+
+00:00:36.920 --> 00:00:41.830
+In AI Factory, search the app catalog for the NVIDIA Network Operator.
+
+00:00:41.830 --> 00:00:45.240
+Select its tile to open the install wizard.
+
+00:00:45.240 --> 00:00:49.550
+Keep the latest version and install it into the nvidia-network-operator namespace.
+
+00:00:51.590 --> 00:00:56.140
+AI Factory deploys the chart with Fleet. Clear the preselected cluster,
+
+00:00:56.140 --> 00:00:59.760
+and select the DGX Spark cluster as the only target.
+
+00:01:01.880 --> 00:01:07.520
+Replace the defaults with a short override. The operating system already has the ConnectX driver.
+
+00:01:07.520 --> 00:01:13.140
+Node feature discovery already runs with the GPU Operator, so the operator reuses its node labels.
+
+00:01:15.180 --> 00:01:20.580
+Review the chart, the target cluster and the values, then select Install.
+
+00:01:20.580 --> 00:01:26.820
+AI Factory schedules the deployment on the Spark cluster. Select Done.
+
+00:01:26.820 --> 00:01:32.570
+The operator is configured with one NicClusterPolicy. Open Import YAML,
+
+00:01:32.570 --> 00:01:39.440
+and paste a policy that runs the RDMA device plugin on both Sparks, on the linked ConnectX-7 port.
+
+00:01:39.440 --> 00:01:42.110
+Select Import to create it.
+
+00:01:44.100 --> 00:01:49.270
+The NicClusterPolicy reports ready once the device plugin runs on both Sparks.
+
+00:01:51.590 --> 00:02:03.960
+Run the same node query again.
+
+00:02:03.960 --> 00:02:11.420
+Each Spark now offers sixty-three RDMA device slots that pods request like a GPU.
+
+00:02:11.420 --> 00:02:18.450
+Now test it. Import two pods, one on each Spark, that each request one RDMA slot.
+
+00:02:24.150 --> 00:02:37.680
+List the two pods with their nodes, then run a ten-second RDMA write test from the client to the server.
+
+00:02:37.680 --> 00:02:46.390
+Each pod runs on its own Spark, and the client writes to the server at over one hundred gigabits per second.
+
+00:02:46.390 --> 00:02:55.947
+Pods now exchange data over RDMA, set up entirely from Rancher. The same operator prepares larger GPU clusters for multi-node training and inference.

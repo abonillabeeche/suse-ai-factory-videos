@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.990
+Deploy an NVIDIA NIM microservice on a DGX Spark straight from the AI Factory catalog, then query it like any OpenAI endpoint.
+
+00:00:08.990 --> 00:00:14.340
+In the AI Factory catalog, search the NVIDIA library for NIM for LLMs.
+
+00:00:14.340 --> 00:00:17.730
+Select it to open the install wizard.
+
+00:00:17.730 --> 00:00:21.710
+Keep the latest chart version and install it into the demo namespace.
+
+00:00:23.700 --> 00:00:26.250
+Clear the preselected cluster,
+
+00:00:26.250 --> 00:00:29.870
+and select the DGX Spark cluster as the only target.
+
+00:00:31.990 --> 00:00:39.850
+Replace the defaults. Pick the DGX Spark build of the Llama 3.1 8B NIM, with one GPU on Spark one.
+
+00:00:39.850 --> 00:00:46.840
+The model cache is a volume on the Spark. AI Factory adds the NGC pull secret and API key for you.
+
+00:00:48.880 --> 00:00:53.420
+Review the chart, the target and the values, then select Install.
+
+00:00:53.420 --> 00:00:58.900
+Fleet delivers the NIM to the Spark cluster. Select Done.
+
+00:00:58.900 --> 00:01:03.000
+The NIM pod runs on Spark one, with the GPU and the cached model.
+
+00:01:03.000 --> 00:01:06.110
+Open the kubectl shell,
+
+00:01:06.110 --> 00:01:15.860
+and read the NIM log for the profile it picked and for the API address.
+
+00:01:15.860 --> 00:01:24.590
+It picked the profile for the GB10, the vLLM engine at FP8 on one GPU, and the API listens on port eight thousand.
+
+00:01:24.590 --> 00:01:31.010
+From a client pod, list the models on the standard OpenAI API.
+
+00:01:31.010 --> 00:01:45.890
+Then send a chat completion, with the same request format as every other model on your platform.
+
+00:01:45.890 --> 00:01:54.050
+The NIM answers the question and reports token usage, exactly like any other OpenAI endpoint.
+
+00:01:54.050 --> 00:02:02.877
+The NIM runs next to your open models and is managed the same way. Next, NVIDIA's retrieval and research blueprints.
