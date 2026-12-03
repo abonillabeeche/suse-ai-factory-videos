@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.670
+Let Liz propose changes and keep the final say. Ask for two edits, read the proposal, reject it, then approve a smaller one.
+
+00:00:08.670 --> 00:00:15.020
+On harvester-ai, filter the deployments for demo-web, a small web front end with two replicas.
+
+00:00:15.020 --> 00:00:19.930
+Select Ask Liz in the header to open the assistant next to the deployment list.
+
+00:00:19.930 --> 00:00:30.470
+Ask Liz for two changes in one request, more replicas and a new label.
+
+00:00:30.470 --> 00:00:37.210
+Before anything happens, Liz shows the exact change it wants to make, here replicas set to four, and waits.
+
+00:00:37.210 --> 00:00:43.070
+Suppose four replicas is too many today. Select Cancel to reject the request.
+
+00:00:43.070 --> 00:00:50.950
+Ask for the label only, and keep two replicas. Liz drafts a smaller change.
+
+00:00:50.950 --> 00:00:56.390
+This time the proposal only adds the label. The replica count stays as it is.
+
+00:00:56.390 --> 00:01:01.450
+This one is right, so select Confirm and let Liz apply it.
+
+00:01:01.450 --> 00:01:04.910
+Open demo-web to check the result in the cluster.
+
+00:01:04.910 --> 00:01:11.000
+The deployment carries the new label tier frontend and still runs two replicas, exactly as approved.
+
+00:01:11.000 --> 00:01:15.550
+In the Rancher audit trail, search for demo-web to find the change that Liz made.
+
+00:01:15.550 --> 00:01:21.900
+The change is recorded under your user, like any change you make yourself.
+
+00:01:21.900 --> 00:01:29.772
+Liz drafts, you decide, and the audit trail shows who approved what. Next, you ask Liz to create a cluster.

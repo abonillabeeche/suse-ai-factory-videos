@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+An app keeps crashing after a deploy, and the engineer on call is new. Ask Liz why, then follow its diagnosis all the way to the fix.
+
+00:00:10.210 --> 00:00:16.600
+On harvester-ai, filter the pods for the demo shop. The API pod keeps crashing and restarting.
+
+00:00:16.600 --> 00:00:22.780
+demo-shop-api is in CrashLoopBackOff and keeps restarting, while the database pod below it runs fine.
+
+00:00:22.780 --> 00:00:28.100
+Select Ask Liz in the header to open the assistant next to the page.
+
+00:00:28.100 --> 00:00:44.380
+Ask Liz why demo-shop-api is crashing, and name the namespace and the cluster.
+
+00:00:44.380 --> 00:00:50.990
+Liz inspects the pod, reads its log, and lists the Services. Each button opens a resource it looked at.
+
+00:00:50.990 --> 00:00:58.920
+It finds the cause. DB_HOST points at demo-shop-db, a Service that does not exist in the namespace.
+
+00:00:58.920 --> 00:01:04.630
+The database runs behind demo-shop-postgres, so Liz suggests pointing DB_HOST at that Service.
+
+00:01:04.630 --> 00:01:11.100
+Applying the fix is a separate task, so open the chat menu and start a new chat with a clean context.
+
+00:01:13.150 --> 00:01:26.370
+Ask Liz to apply the fix. Changes to the cluster always come as a plan that you approve.
+
+00:01:26.370 --> 00:01:31.790
+Liz shows the change it wants to make to the deployment. Nothing happens until you confirm.
+
+00:01:31.790 --> 00:01:39.400
+The change is right, so select Confirm and let Liz update the deployment.
+
+00:01:39.400 --> 00:01:44.630
+Close Liz and check the result where it matters, in the pod list of the cluster.
+
+00:01:44.630 --> 00:01:53.460
+A new demo-shop-api pod starts and stays Running. The problem is solved in one conversation.
+
+00:01:53.460 --> 00:02:01.597
+Liz read the evidence, found the cause, and fixed it with your approval. Next, a closer look at how Liz plans changes.
