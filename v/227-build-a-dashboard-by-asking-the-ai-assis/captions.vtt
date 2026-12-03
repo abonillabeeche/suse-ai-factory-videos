@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.760
+Need a dashboard but not the queries behind it? Describe it to Observability's AI Assistant, and it builds one from live metrics.
+
+00:00:08.760 --> 00:00:13.900
+From the sock-shop namespace, select the AI Assistant icon in the top bar.
+
+00:00:13.900 --> 00:00:22.870
+Describe the dashboard. Three panels per service, request rate, error percentage and latency, and the metrics to use.
+
+00:00:22.870 --> 00:00:28.320
+Between tool calls it explains each step, such as checking that the queries return live data.
+
+00:00:28.320 --> 00:00:33.790
+Its answer confirms the dashboard is created, and lists each panel with the query behind it.
+
+00:00:33.790 --> 00:00:38.080
+Select Close to put the assistant away. The dashboard is already saved.
+
+00:00:38.080 --> 00:00:42.790
+To open the dashboard, select the main menu in the top left corner.
+
+00:00:42.790 --> 00:00:48.260
+Select Dashboards. The new dashboard is listed under My dashboards.
+
+00:00:48.260 --> 00:00:52.890
+Select Sock Shop HTTP overview to open it.
+
+00:00:52.890 --> 00:00:58.410
+Request rate shows one line per service. The ingress and the front-end carry the most traffic.
+
+00:00:58.410 --> 00:01:03.880
+The error panel shows catalogue errors climbing, with front-end and ingress errors in the same window.
+
+00:01:03.880 --> 00:01:09.820
+Latency rises in the same window. The catalogue service is the slowest, at a few seconds.
+
+00:01:09.820 --> 00:01:17.712
+A working dashboard from one request, ready to share or refine. Next, the capstone brings all of these pieces together.
