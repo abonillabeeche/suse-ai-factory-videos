@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.400
+Hundreds of store boxes, each a few patches behind. Upgrade Kubernetes from Rancher and patch the operating system from Multi-Linux Manager, one wave at a time.
+
+00:00:11.400 --> 00:00:21.660
+Three store clusters run K3s. The first wave, stores 0201 and 0203, already runs the new release; store 0202 is one minor version behind.
+
+00:00:21.660 --> 00:00:27.740
+Store 0202 is the second wave. Open its action menu to edit the cluster configuration.
+
+00:00:27.740 --> 00:00:32.520
+Select Edit Config to open the store's settings in Rancher.
+
+00:00:32.520 --> 00:00:37.430
+Select the new K3s release, the same one the first wave already runs.
+
+00:00:37.430 --> 00:00:44.510
+Save. Rancher drives the upgrade on the box itself, one node at a time.
+
+00:00:44.510 --> 00:00:49.120
+The store upgrades in place and comes back Active on the new Kubernetes version.
+
+00:00:49.120 --> 00:00:53.990
+In Multi-Linux Manager, the same store boxes are grouped by rollout wave.
+
+00:00:53.990 --> 00:00:57.100
+Select the second wave to see what it needs.
+
+00:00:57.100 --> 00:01:01.280
+Select the Patches tab to list the patches relevant to this group.
+
+00:01:01.280 --> 00:01:07.050
+Eleven security patches are pending, including glibc, util-linux and the Linux kernel.
+
+00:01:07.050 --> 00:01:11.750
+Select Work With Group to act on every box in this wave at once.
+
+00:01:11.750 --> 00:01:16.460
+Open the Patches tab of the System Set Manager for the selected boxes.
+
+00:01:16.460 --> 00:01:20.290
+Select All to include every relevant patch for the wave.
+
+00:01:20.290 --> 00:01:24.110
+Then select Apply Patches to review them before scheduling.
+
+00:01:24.110 --> 00:01:30.580
+The patches run as soon as possible. Select Confirm to schedule them for the wave.
+
+00:01:30.580 --> 00:01:36.050
+The patch action shows as completed, with the result reported back by the store box.
+
+00:01:36.050 --> 00:01:42.760
+The second wave now has no relevant patches, and the next wave follows the same way.
+
+00:01:42.760 --> 00:01:51.337
+Kubernetes and operating system updates, in waves, from two consoles you already run. Next, a Jetson runs video analytics next to the camera.

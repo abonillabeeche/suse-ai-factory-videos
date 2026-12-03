@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.980
+How does a model answer questions about your own runbooks without sending them anywhere? Deploy the RAG blueprint and find out.
+
+00:00:07.980 --> 00:00:15.160
+This blueprint combines vLLM, the Milvus vector database and Open WebUI, with an MCP bridge for tools.
+
+00:00:15.160 --> 00:00:18.410
+Select Install to start the wizard.
+
+00:00:18.410 --> 00:00:21.910
+Name it demo-rag, and give it a namespace of its own.
+
+00:00:25.550 --> 00:00:28.100
+Clear the preselected cluster,
+
+00:00:28.100 --> 00:00:33.970
+and select demo-ai. Its A2 GPU runs the Phi-3 mini model.
+
+00:00:36.130 --> 00:00:42.850
+The vLLM component keeps its defaults, Phi-3 mini on one GPU, so leave it untouched.
+
+00:00:42.850 --> 00:00:45.650
+Open the Open WebUI component.
+
+00:00:45.650 --> 00:00:51.990
+Expose the chat on a load-balanced address from DHCP. One replica needs no Redis for its sessions.
+
+00:00:54.030 --> 00:01:00.210
+The review lists four components, all going to the demo-rag namespace on demo-ai.
+
+00:01:00.210 --> 00:01:04.920
+Select Install. Fleet delivers the four charts to the cluster.
+
+00:01:09.820 --> 00:01:17.150
+In Workloads, demo-rag is running on demo-ai, with the model, the vector database and the chat interface up.
+
+00:01:17.150 --> 00:01:21.620
+Open the chat on its load-balanced address and sign in as the administrator.
+
+00:01:26.990 --> 00:01:31.520
+Open the Workspace, where models, prompts and knowledge live.
+
+00:01:31.520 --> 00:01:35.270
+Under Knowledge, a collection called demo-runbooks is ready.
+
+00:01:35.270 --> 00:01:38.480
+Open it to see what it holds.
+
+00:01:38.480 --> 00:01:44.350
+Three of the team's runbooks were uploaded through the API, then chunked, embedded and stored in Milvus.
+
+00:01:44.350 --> 00:01:48.170
+Start a new chat with the Phi-3 mini model.
+
+00:01:48.170 --> 00:01:51.560
+Type a hash sign to attach knowledge,
+
+00:01:51.560 --> 00:01:54.670
+and select the demo-runbooks collection.
+
+00:01:54.670 --> 00:02:00.950
+Then ask how to restore a virtual machine from a backup without touching the original one.
+
+00:02:00.950 --> 00:02:06.770
+The answer follows the runbook's preferred procedure, restore to a new virtual machine, step by step.
+
+00:02:06.770 --> 00:02:11.950
+It names the runbook it used and lists the retrieved sources, so anyone can check the answer.
+
+00:02:11.950 --> 00:02:18.610
+Now ask something the runbooks don't cover, the name of this week's storage on-call engineer.
+
+00:02:18.610 --> 00:02:25.650
+The assistant says the provided documents don't include it, instead of guessing a name.
+
+00:02:25.650 --> 00:02:33.101
+Your runbooks now answer questions privately, with sources. Next, you roll an AI app out to several clusters with Fleet.

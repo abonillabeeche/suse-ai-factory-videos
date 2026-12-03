@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.680
+A DGX Spark in the back office becomes store zero one zero seven's AI server, managed with the same labels as every other store.
+
+00:00:09.680 --> 00:00:15.100
+This cluster runs on DGX Spark and Jetson devices and is already registered in Rancher.
+
+00:00:15.100 --> 00:00:22.400
+The CPU-only store clusters sit in the same list, each labelled with its store number, region and accelerator.
+
+00:00:22.400 --> 00:00:27.400
+Open the Spark cluster. It carries the same store labels as the other stores.
+
+00:00:27.400 --> 00:00:33.260
+Store number zero one zero seven, region east, and accelerator nvidia instead of none.
+
+00:00:33.260 --> 00:00:39.110
+The Spark node brings a Blackwell GPU and over a hundred gigabytes of unified memory for large models.
+
+00:00:39.110 --> 00:00:46.130
+The GPU Operator keeps the driver stack and device plugin running on the devices, managed like any app.
+
+00:00:46.130 --> 00:00:54.220
+Fleet sees the Spark with its store labels, next to the CPU-only stores, ready for rollouts that select by label.
+
+00:00:54.220 --> 00:01:01.262
+NVIDIA and CPU-only stores, one management model. Next, edge workloads get the GPU.
