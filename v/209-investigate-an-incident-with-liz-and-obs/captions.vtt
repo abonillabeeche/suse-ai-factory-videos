@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.540
+A shopping cart service keeps restarting. Give Liz an Observability agent, and let it read health and events to find out why.
+
+00:00:08.540 --> 00:00:14.570
+On harvester-ai, filter the pods for demo-cart, the shopping cart service.
+
+00:00:14.570 --> 00:00:18.550
+Its pod is not ready and has restarted many times.
+
+00:00:18.550 --> 00:00:22.300
+Select Ask Liz in the header to open the assistant.
+
+00:00:22.300 --> 00:00:29.810
+Select the Observability agent. It reads topology, health, events and metrics through the Observability MCP server.
+
+00:00:31.450 --> 00:00:42.230
+Ask why demo-cart keeps restarting, and ask the agent to check its pod's health and recent events.
+
+00:00:42.230 --> 00:00:48.780
+The agent answers with evidence from Observability, such as the pod's health, its restarts and its events.
+
+00:00:48.780 --> 00:00:54.540
+The root cause is memory. The cart container goes over its limit, is OOMKilled, and restarts.
+
+00:00:54.540 --> 00:01:00.970
+It recommends raising the container's memory limit. It changes nothing on its own.
+
+00:01:00.970 --> 00:01:09.075
+Live Observability data, read by Liz, with the evidence behind the answer. Next, ask Observability from any agent.
