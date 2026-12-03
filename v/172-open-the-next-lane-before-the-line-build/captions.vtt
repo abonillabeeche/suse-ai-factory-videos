@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.570
+What if a manager knew a line was building before the first shopper gave up? Stores can win back that minute.
+
+00:00:06.570 --> 00:00:12.640
+Checkout lines build in minutes. By the time someone notices, shoppers have left their baskets and walked out.
+
+00:00:12.640 --> 00:00:21.360
+According to NVIDIA partner stories, store analytics cut queue times by twenty-eight percent and raised customer satisfaction by a third.
+
+00:00:21.360 --> 00:00:28.360
+A camera over each checkout feeds the store box, which counts the people in the queue zone several times a second.
+
+00:00:28.360 --> 00:00:33.790
+When the count passes the limit, the store sends a colleague to open the next lane, before the line builds.
+
+00:00:33.790 --> 00:00:41.140
+In this lab, one store box with an AMD Radeon GPU counts people in each queue zone, live, from three cameras.
+
+00:00:41.140 --> 00:00:47.310
+Observability charts each queue against a three-person limit, and one dashboard covers every store.
+
+00:00:47.310 --> 00:00:54.740
+Use your own numbers. Keeping two baskets a day at thirty-five dollars is about twenty-five thousand dollars per store each year.
+
+00:00:54.740 --> 00:01:03.570
+The edge videos build it step by step: queue counting, a dashboard for every store, and stores that keep working offline.
+
+00:01:03.570 --> 00:01:08.953
+Start with one store box. Next, private assistants for every employee.

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.610
+Can a bank, a hospital or an agency use generative AI without its data leaving its control? Yes, when the models run on its own infrastructure.
+
+00:00:10.610 --> 00:00:17.730
+Banks, hospitals and agencies hold the data AI needs most, and strict rules keep that data inside.
+
+00:00:17.730 --> 00:00:26.670
+According to NVIDIA customer stories, a global bank improved fraud detection accuracy by twenty percent, with models on its own systems.
+
+00:00:26.670 --> 00:00:33.710
+An intensive-care assistant on local hardware saved five hundred fifty hours per bed each year, without relying on the cloud.
+
+00:00:33.710 --> 00:00:41.630
+Every layer stays under your control: your GPUs, a gateway with keys and guardrails, runtime security, and an audit trail.
+
+00:00:41.630 --> 00:00:48.470
+In this lab, the gateway blocked a prompt-injection attempt before it reached the model, and Observability raised an alert.
+
+00:00:48.470 --> 00:00:54.700
+Every request is counted per app and model, so usage, cost and access can be audited.
+
+00:00:54.700 --> 00:01:02.170
+That turns AI from a compliance question into an approved service, with data, keys and models in your jurisdiction.
+
+00:01:02.170 --> 00:01:12.250
+To build it, follow the learning path: the platform, GPU clusters, models, security, and agents that operate it.
+
+00:01:12.250 --> 00:01:17.363
+Your data, your rules. Start with the building blocks of AI Factory.

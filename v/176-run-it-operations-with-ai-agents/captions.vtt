@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.450
+Two in the morning, and an app keeps crashing. Instead of a war room, one conversation finds the cause and proposes the fix.
+
+00:00:08.450 --> 00:00:15.280
+Incidents pull people across dashboards, logs and tickets. Most of the time goes to finding the cause, not fixing it.
+
+00:00:15.280 --> 00:00:22.920
+According to NVIDIA partner stories, AI agents cut the time to summarize and review complex cases by fifty-five percent.
+
+00:00:22.920 --> 00:00:31.260
+Liz works inside Rancher. With the Observability agent, it reads topology, events, metrics and logs, and explains what broke.
+
+00:00:31.260 --> 00:00:36.420
+Changes always come as a plan, and nothing happens until a person confirms it.
+
+00:00:36.420 --> 00:00:43.530
+In this lab, Liz traced a restarting cart service to its memory limit, using health and events from Observability.
+
+00:00:43.530 --> 00:00:50.960
+In another case, it found a wrong database address and proposed the fix. After approval, the app was running again.
+
+00:00:50.960 --> 00:00:58.590
+Measure time to root cause and time to resolve. Every step Liz takes is visible, and every change is approved.
+
+00:00:58.590 --> 00:01:07.540
+The Liz videos build it: meet Liz, troubleshoot a crashing app, investigate with Observability, and review plans first.
+
+00:01:07.540 --> 00:01:12.965
+Fewer war rooms, faster fixes. Next, private AI for regulated data.

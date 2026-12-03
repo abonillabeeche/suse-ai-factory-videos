@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.170
+A defect caught at the line costs cents. One found by a customer can cost a recall. Vision AI moves the catch upstream.
+
+00:00:08.170 --> 00:00:14.490
+Manual and rule-based inspection miss subtle defects, slow the line, and tire inspectors over a long shift.
+
+00:00:14.490 --> 00:00:24.260
+According to NVIDIA customer stories, vision inspection raised defect detection accuracy by up to twenty percent, and line speed by twenty percent.
+
+00:00:24.260 --> 00:00:32.170
+A camera at each station feeds a Jetson beside the line. It checks every part and flags failures with a reason.
+
+00:00:32.170 --> 00:00:39.000
+This lab has no factory line, but it runs the same parts. A Jetson model names the one server with a red light.
+
+00:00:39.000 --> 00:00:43.640
+Short answers come back in under three seconds, on the device next to the camera.
+
+00:00:43.640 --> 00:00:50.670
+DeepStream checks every frame of two streams at full speed on one Jetson. Rancher rolls out models line by line.
+
+00:00:50.670 --> 00:00:58.470
+Prove it on one line first. Track escapes, false rejects, scrap and line speed before and after, then scale what works.
+
+00:00:58.470 --> 00:01:09.170
+The edge videos build it: a vision model on Jetson, DeepStream, canary rollouts, and one dashboard for every edge GPU.
+
+00:01:09.170 --> 00:01:14.213
+Start with one station. Next, IT operations with AI agents.

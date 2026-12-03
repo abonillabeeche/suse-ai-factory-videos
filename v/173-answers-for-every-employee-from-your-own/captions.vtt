@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.850
+Every company has the answer somewhere, in a binder or a wiki. A private assistant finds it in seconds, without sending a word outside.
+
+00:00:07.850 --> 00:00:15.630
+Employees lose time hunting through manuals and intranets, and public chatbots can't see private documents. Nor should they.
+
+00:00:15.630 --> 00:00:24.090
+According to NVIDIA customer stories, a clinic assistant on a small local device cut answer time from five minutes to two seconds.
+
+00:00:24.090 --> 00:00:30.480
+Retrieval finds the right passage in your documents, and an open model on your own GPU writes the answer.
+
+00:00:30.480 --> 00:00:37.670
+In this lab, a store assistant answers a returns question from the store's own policy, and names the document it used.
+
+00:00:37.670 --> 00:00:45.630
+It runs a one-hundred-twenty-billion-parameter open model on a single AMD store box, and gives freezer-alarm steps from the cold-chain procedure.
+
+00:00:45.630 --> 00:00:53.230
+For headquarters, the AI Factory RAG blueprint installs the model server, the vector database and the chat in one wizard.
+
+00:00:53.230 --> 00:00:59.300
+Measure time to answer, tickets avoided and onboarding time, while documents and questions stay inside your network.
+
+00:00:59.300 --> 00:01:08.350
+The learning path builds it: a store assistant, the RAG blueprint, one gateway for many models, and usage per app.
+
+00:01:08.350 --> 00:01:13.672
+Bring your documents and keep your data. Next, a private coding assistant.
