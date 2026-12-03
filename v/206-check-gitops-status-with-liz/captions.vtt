@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.750
+Which of your GitOps deployments are broken right now, and why? Ask Liz instead of clicking through every bundle.
+
+00:00:07.750 --> 00:00:15.320
+This Git repository deploys two apps to two clusters, harvester-ai and far-edge. It reports Not Ready.
+
+00:00:15.320 --> 00:00:19.230
+Select Ask Liz in the header to open the chat panel.
+
+00:00:19.230 --> 00:00:26.230
+Select the Continuous Delivery agent. Its tools read Git repositories, bundles and their deployments.
+
+00:00:27.860 --> 00:00:35.120
+Ask which Git repositories in the workspace are not ready, on which clusters, and why.
+
+00:00:35.120 --> 00:00:43.620
+Liz checks every repository. In demo-gitops, one Deployment, win-webserver, fails on both clusters while everything else is ready.
+
+00:00:43.620 --> 00:00:50.080
+The win-webserver app is built for Windows nodes, and both clusters run Linux only. Close the chat to fix the targeting.
+
+00:00:50.080 --> 00:00:54.910
+Open the actions menu of demo-gitops and select Edit Config.
+
+00:00:56.900 --> 00:01:02.580
+Select Repository details. Each path in the repository becomes one bundle.
+
+00:01:02.580 --> 00:01:08.050
+Remove the multi-cluster windows-helm path, so these Linux clusters no longer receive the Windows app.
+
+00:01:08.050 --> 00:01:11.480
+Go to the last step and select Save.
+
+00:01:14.490 --> 00:01:21.210
+Fleet removes the Windows bundle, and demo-gitops turns ready on both clusters.
+
+00:01:21.210 --> 00:01:29.777
+GitOps status in one question, a targeted fix, and every bundle ready again. Next, Liz creates virtual machines.
