@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.060
+Which app burns the most tokens, and which model is slowest for it? The AI gateway's metrics in Observability answer both.
+
+00:00:10.060 --> 00:00:17.040
+Every app reaches the self-hosted models through the LiteLLM gateway, listed here as a model proxy.
+
+00:00:17.040 --> 00:00:21.830
+Set the time range to the last hour, while several apps were busy.
+
+00:00:23.590 --> 00:00:29.950
+The top row sums up the last hour, input and output tokens, requests, and an estimated cost from the gateway.
+
+00:00:29.950 --> 00:00:37.400
+Each app sends its name with every request, so the gateway counts tokens per app, like the chat assistant or the coding agent.
+
+00:00:37.400 --> 00:00:42.830
+Split by model, the tokens show that the large GLM model writes most of the output.
+
+00:00:42.830 --> 00:00:50.480
+Request latency per model shows the trade-off. The large GLM model writes longer answers, so it takes longer than the small Qwen model.
+
+00:00:50.480 --> 00:00:53.790
+Scroll down to the cost panels at the bottom of the dashboard.
+
+00:00:55.750 --> 00:01:04.100
+Internal rates set on each gateway route turn tokens into an estimated cost per app, the basis for chargeback.
+
+00:01:04.100 --> 00:01:13.741
+Tokens, latency and cost are visible per model and per app. Next, you catch a prompt-injection attempt as it happens.

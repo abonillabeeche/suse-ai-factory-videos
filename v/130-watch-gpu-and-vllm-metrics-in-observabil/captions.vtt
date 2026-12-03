@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.900
+Latency doubles and users complain. Is it the GPU, the model server or the gateway? Observability's AI views answer that in a few clicks.
+
+00:00:10.900 --> 00:00:20.130
+The AI StackPack finds the AI stack on the DGX Spark cluster, the vLLM engine, its models and the LiteLLM gateway.
+
+00:00:20.130 --> 00:00:24.840
+Click Topology to see how the pieces connect.
+
+00:00:24.840 --> 00:00:31.750
+The gateway and the vLLM server sit in front of the three models they serve, each with its own health state.
+
+00:00:31.750 --> 00:00:40.370
+The GPU Nodes view lists both DGX Spark nodes, with their GB10 GPU, driver, temperature and power.
+
+00:00:40.370 --> 00:00:48.220
+The vLLM component adds model serving metrics, end-to-end latency, time to first token and time per output token.
+
+00:00:48.220 --> 00:00:55.960
+A curated dashboard puts it on one screen, busiest GPU, tokens per second, requests in flight and GPU power.
+
+00:00:55.960 --> 00:01:01.310
+Utilization jumps to over ninety percent while the model generates, and temperature follows it.
+
+00:01:01.310 --> 00:01:06.330
+Tokens per second, split by model, show which model is using the GPU.
+
+00:01:06.330 --> 00:01:09.300
+Scroll down to the scheduler and latency panels.
+
+00:01:11.290 --> 00:01:18.010
+When load arrives, running requests and the key value cache climb together, and time to first token follows.
+
+00:01:18.010 --> 00:01:24.190
+The LiteLLM gateway shows the requests it routes to each model, so you see where traffic comes from.
+
+00:01:24.190 --> 00:01:32.270
+Built-in monitors turn these signals into health states, such as high end-to-end latency or a slow first token for a model.
+
+00:01:32.270 --> 00:01:41.141
+GPU, model server and gateway metrics now tell one story. Next, you track tokens, latency and cost per model and per app.
