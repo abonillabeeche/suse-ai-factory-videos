@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.100
+Give Liz a new skill. Write an AIAgentConfig that points at an MCP server, sets its approvals, and teaches it your domain, then ask it a question.
+
+00:00:10.100 --> 00:00:17.370
+Each Liz agent is an AIAgentConfig. Rancher, Continuous Delivery, provisioning and virtualization agents are already here.
+
+00:00:17.370 --> 00:00:22.200
+Select Create from YAML to add a new agent for virtual machine migrations.
+
+00:00:22.200 --> 00:00:28.730
+Paste the manifest of the new agent, demo-vm-migration, with its own name and description.
+
+00:00:28.730 --> 00:00:33.970
+It names the MCP server to use and authenticates with the user's own Rancher permissions.
+
+00:00:33.970 --> 00:00:38.320
+Tools that change resources need the user's approval before Liz runs them.
+
+00:00:38.320 --> 00:00:44.180
+The description tells Liz when to route here, and the system prompt holds the migration expertise.
+
+00:00:44.180 --> 00:00:49.210
+Select Create to save the agent. Liz picks it up for new chats.
+
+00:00:49.210 --> 00:00:53.790
+Open the new agent, VM Migration Assistant. It reports Ready.
+
+00:00:53.790 --> 00:00:57.950
+Select Ask Liz to open the chat and try the new agent.
+
+00:00:57.950 --> 00:01:04.210
+The agent list already includes VM Migration Assistant. Select it for this question.
+
+00:01:05.900 --> 00:01:16.830
+Ask how to prepare a Windows VM before migrating it from vSphere, and which steps usually take the longest.
+
+00:01:16.830 --> 00:01:23.410
+The new agent answers with migration advice for this VM and this cluster, written from the expertise in its prompt.
+
+00:01:23.410 --> 00:01:32.800
+It closes with a capacity check on the target cluster and clear next steps, such as a clean guest shutdown.
+
+00:01:32.800 --> 00:01:40.168
+Any team can extend Liz with its own tools and expertise. The edge videos use this to ask store cameras questions.
