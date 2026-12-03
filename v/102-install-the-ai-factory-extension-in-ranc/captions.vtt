@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.900
+A plain Rancher becomes an AI platform in a few minutes. Install the AI Factory operator, then connect the Application Collection.
+
+00:00:08.900 --> 00:00:13.480
+This Rancher has only the standard chart repositories, and no AI tooling yet.
+
+00:00:13.480 --> 00:00:16.750
+Select Create to add a repository.
+
+00:00:16.750 --> 00:00:21.450
+The AI Factory charts live in an OCI registry, so select the OCI type.
+
+00:00:21.450 --> 00:00:25.230
+Name it ai-factory, after the product,
+
+00:00:25.230 --> 00:00:27.820
+and enter the address of the operator chart.
+
+00:00:27.820 --> 00:00:31.180
+Select Create to add it to Rancher.
+
+00:00:31.180 --> 00:00:35.150
+Rancher reads the registry, and the repository becomes active.
+
+00:00:35.150 --> 00:00:38.140
+In Charts, filter for aif.
+
+00:00:38.140 --> 00:00:41.140
+Select the aif-operator card.
+
+00:00:41.140 --> 00:00:46.520
+Version 2.4.0 is the current release. Select Install.
+
+00:00:46.520 --> 00:00:48.750
+Open the namespace list,
+
+00:00:48.750 --> 00:00:51.700
+and choose to create a new namespace.
+
+00:00:51.700 --> 00:00:54.800
+Call the new namespace aif-operator,
+
+00:00:54.800 --> 00:00:57.070
+and give the release the same name.
+
+00:00:59.150 --> 00:01:05.410
+The defaults already enable the AI Factory extension for the Rancher interface, so no values need to change.
+
+00:01:05.410 --> 00:01:10.060
+Select Install to deploy the chart.
+
+00:01:10.060 --> 00:01:15.910
+Helm deploys the operator. The operator then installs the extension into Rancher by itself.
+
+00:01:15.910 --> 00:01:22.210
+Under Extensions, the AI Factory extension shows as installed, version 2.4.0.
+
+00:01:22.210 --> 00:01:25.410
+It also adds AI Factory to the main menu.
+
+00:01:25.410 --> 00:01:28.720
+Open AI Factory from there.
+
+00:01:28.720 --> 00:01:33.990
+Open Settings. Each chart source takes its credentials from a Kubernetes secret.
+
+00:01:33.990 --> 00:01:40.530
+A secret named appco, in the operator's namespace, already holds the Application Collection user and token.
+
+00:01:40.530 --> 00:01:45.080
+Select it for the user name. Its username key is picked automatically.
+
+00:01:45.080 --> 00:01:48.100
+Select the same secret for the access token,
+
+00:01:49.710 --> 00:01:52.000
+with its token key.
+
+00:01:53.610 --> 00:01:57.260
+Select Test to check the registry before saving.
+
+00:01:57.260 --> 00:02:03.120
+The registry responds, and the sample Ollama chart is readable with these credentials.
+
+00:02:03.120 --> 00:02:11.790
+Select Apply to save. The NVIDIA library and other registries connect the same way, each with its own secret.
+
+00:02:11.790 --> 00:02:14.660
+In Apps, search for Ollama.
+
+00:02:14.660 --> 00:02:23.310
+The Ollama tile no longer asks for a repository. It is ready to install on any managed cluster.
+
+00:02:23.310 --> 00:02:31.148
+AI Factory is installed and connected to the Application Collection. Next, you browse the AI app catalog.
