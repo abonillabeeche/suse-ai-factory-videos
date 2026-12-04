@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.360
+Actualizar una aplicación en cada tienda a mano no escala. Apunta Fleet a un repositorio de Git, y cada tienda recibe la versión correcta para su hardware.
+
+00:00:11.360 --> 00:00:20.750
+Cada clúster de tienda lleva etiquetas con su número de tienda, región y acelerador. Estas tres tiendas son solo de CPU.
+
+00:00:20.750 --> 00:00:30.120
+El repositorio de Git contiene un chart de Helm, el simulador de cámaras y el detector, además de un archivo de Fleet.
+
+00:00:30.120 --> 00:00:41.450
+El archivo de Fleet lee las etiquetas de cada clúster. Una tienda amd recibe la versión para GPU Radeon, y todas las demás la versión de CPU.
+
+00:00:41.450 --> 00:00:48.960
+En Continuous Delivery, crea un app bundle desde Git llamado demo-store-analytics.
+
+00:00:51.050 --> 00:00:57.280
+Ingresa la URL del repositorio, la rama main y la ruta store-analytics.
+
+00:01:04.270 --> 00:01:10.250
+Selecciona manually selected clusters y luego agrega un selector de clústeres.
+
+00:01:12.310 --> 00:01:21.660
+Haz coincidir la etiqueta accel con amd y none, para que la aplicación llegue a cada equipo de tienda y a ningún otro lugar.
+
+00:01:23.310 --> 00:01:28.290
+La vista previa lista exactamente los tres clústeres de tiendas.
+
+00:01:34.360 --> 00:01:42.700
+El repositorio es privado, así que selecciona el secret de deploy key de solo lectura para la autenticación de Git.
+
+00:01:42.700 --> 00:01:50.080
+Selecciona Enable self-healing, para que Fleet corrija cualquier cambio hecho a mano en una tienda.
+
+00:01:50.080 --> 00:01:59.460
+Selecciona Create. Fleet genera un bundle por tienda, y el agente de cada tienda descarga el suyo.
+
+00:01:59.460 --> 00:02:05.010
+Pocos minutos después, las tres tiendas reportan la aplicación lista.
+
+00:02:05.010 --> 00:02:15.270
+En la tienda 0201, la aplicación cuenta personas en la señal de la cámara de caja con la versión de CPU del detector.
+
+00:02:15.270 --> 00:02:26.740
+Alguien borró la aplicación en la tienda 0201 a mano. Fleet la restauró de inmediato, como muestra la antigüedad del deployment.
+
+00:02:26.740 --> 00:02:37.295
+Un repositorio, todas las tiendas, la versión correcta para cada equipo. A continuación, un asistente privado responde al personal de la tienda.

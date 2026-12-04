@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.850
+Un empleado nuevo necesita la política de devoluciones a las siete de la mañana, sin ningún gerente cerca. La caja de la tienda responde, sin internet.
+
+00:00:11.850 --> 00:00:19.470
+Cada caja de la tienda ejecuta un asistente privado con un modelo abierto de ciento veinte mil millones de parámetros.
+
+00:00:19.470 --> 00:00:24.370
+Responde con los documentos de procedimiento de la propia tienda.
+
+00:00:24.370 --> 00:00:28.790
+Un empleado pregunta sobre la política de devoluciones.
+
+00:00:30.770 --> 00:00:36.040
+La respuesta sigue la política de devoluciones de la propia tienda,
+
+00:00:36.040 --> 00:00:39.140
+y nombra el documento del que proviene.
+
+00:00:39.140 --> 00:00:43.320
+Otra pregunta, sobre la alarma del congelador.
+
+00:00:45.420 --> 00:00:50.580
+Pasos claros del procedimiento de cadena de frío, en segundos.
+
+00:00:50.580 --> 00:00:57.350
+En Rancher, el servidor del modelo es una carga de trabajo normal en el clúster de la tienda.
+
+00:00:57.350 --> 00:01:05.640
+Solicita la GPU Radeon de la caja, que comparte la memoria de la caja, para que quepa un modelo de este tamaño.
+
+00:01:05.640 --> 00:01:17.340
+Una política de red permite el tráfico solo dentro del namespace del asistente, así que las preguntas y los documentos nunca salen de la caja.
+
+00:01:17.340 --> 00:01:28.438
+El personal obtiene respuestas en el sitio, de forma privada. A continuación, restringes lo que las cargas de trabajo de IA en el borde pueden hacer.

@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.720
+Un agente de IA ejecuta comandos en tu clúster. ¿Notarías si abre una shell inversa? Primero deja que Security aprenda su comportamiento normal.
+
+00:00:11.720 --> 00:00:19.950
+Este agente de IA se ejecuta en un sandbox de OpenShell en su propio clúster y usa un modelo autohospedado.
+
+00:00:19.950 --> 00:00:29.200
+Dale trabajo normal, como resumir un archivo de registro. Lee el archivo con herramientas de shell y reporta los errores.
+
+00:00:31.270 --> 00:00:39.780
+En Security, abre Policy y luego Groups. Security crea un grupo para cada carga de trabajo que ve.
+
+00:00:39.780 --> 00:00:49.720
+Selecciona el grupo del agente. Sus modos de red y de procesos muestran D, de Discover, así que Security está aprendiendo.
+
+00:00:49.720 --> 00:00:55.940
+Selecciona Process Profile Rules para ver lo que el agente ejecuta normalmente.
+
+00:00:55.940 --> 00:01:06.090
+Durante esa tarea, Security registró cada proceso, el proceso de Python del agente y los comandos grep, sort y awk que ejecutó.
+
+00:01:08.160 --> 00:01:16.860
+Selecciona Switch Mode y establece el perfil de procesos en Monitor. Cualquier proceso fuera del perfil ahora genera una alerta.
+
+00:01:21.790 --> 00:01:30.370
+Ahora un prompt malicioso hace que el agente inicie netcat, una herramienta clásica de shell inversa.
+
+00:01:32.440 --> 00:01:38.890
+En Notifications, selecciona Security Events para ver qué ocurrió.
+
+00:01:38.890 --> 00:01:45.660
+Security marca el proceso desconocido de inmediato, con el pod y el proceso que vio.
+
+00:01:49.740 --> 00:01:54.360
+Ve un paso más allá. Selecciona de nuevo el grupo del agente.
+
+00:01:56.420 --> 00:02:01.640
+En Switch Mode, establece el perfil de procesos en Protect y envía.
+
+00:02:06.540 --> 00:02:15.430
+El mismo intento ahora falla. Security bloquea el proceso antes de que pueda ejecutarse.
+
+00:02:15.430 --> 00:02:26.572
+El comportamiento normal del agente ahora es su lista de permitidos. A continuación, restringes el agente al único endpoint de modelo que necesita.

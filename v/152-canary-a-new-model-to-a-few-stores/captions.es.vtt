@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.190
+Envía un modelo de detección más nuevo primero a una tienda piloto, verifícalo y luego despliégalo a todas partes, todo a través de Git, con un rollback de un solo comando.
+
+00:00:12.190 --> 00:00:22.080
+Cada clúster de tienda lleva una etiqueta de ring. La tienda 0201 es el ring canary; las demás tiendas son el ring principal.
+
+00:00:22.080 --> 00:00:30.980
+En el repositorio de Fleet, la regla del ring canary ahora establece la versión dos del modelo. Haz commit y push del cambio.
+
+00:00:30.980 --> 00:00:40.840
+El commit llega a Git. Fleet lo recoge en su siguiente sondeo, sin enviar ningún comando a ninguna tienda.
+
+00:00:40.840 --> 00:00:50.590
+La aplicación de analítica de la tienda piloto ahora ejecuta la versión dos, el detector RT-DETRv2 más nuevo, en la misma cámara.
+
+00:00:50.590 --> 00:00:58.190
+Sigue contando personas a su frame rate habitual, así que el nuevo modelo cabe en este equipo.
+
+00:00:58.190 --> 00:01:04.520
+Una tienda del ring principal todavía ejecuta la versión uno. Solo cambió el canary.
+
+00:01:04.520 --> 00:01:13.740
+Promuévelo. Establece la versión dos como predeterminada para todas las tiendas, y luego haz commit y push.
+
+00:01:13.740 --> 00:01:22.920
+Fleet despliega el nuevo modelo en las tiendas restantes. Esta tienda del ring principal ahora también ejecuta la versión dos.
+
+00:01:22.920 --> 00:01:32.860
+Si algo sale mal, revierte los dos commits y haz push. Fleet aplica el revert como cualquier otro commit.
+
+00:01:32.860 --> 00:01:42.480
+Pocos minutos después, la tienda piloto vuelve a la versión uno, el detector RT-DETR con el que empezó.
+
+00:01:42.480 --> 00:01:54.739
+Las actualizaciones de modelo se vuelven escalonadas, verificadas y reversibles. A continuación, proteges las cargas de trabajo de IA en el equipo de la tienda.

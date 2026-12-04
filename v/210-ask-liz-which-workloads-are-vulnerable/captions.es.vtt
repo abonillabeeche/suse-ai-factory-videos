@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.190
+¿Qué workloads en ejecución tienen las vulnerabilidades más graves? Pregúntale a Liz y deja que un agente de escaneo lea los resultados por ti.
+
+00:00:11.190 --> 00:00:19.170
+En demo-ai, el vulnerability scanner ya escaneó estas imágenes, incluidas las del GPU Operator.
+
+00:00:19.170 --> 00:00:24.560
+Selecciona Ask Liz en el encabezado para abrir el asistente.
+
+00:00:24.560 --> 00:00:33.630
+Selecciona el agente Vulnerability Scanner. Lee los resultados del escaneo a través del servidor MCP del scanner.
+
+00:00:35.320 --> 00:00:45.570
+Pregunta qué workloads del GPU Operator tienen más vulnerabilidades de severidad alta.
+
+00:00:45.570 --> 00:00:51.890
+El agente lista los workloads con sus conteos de vulnerabilidades por severidad.
+
+00:00:51.890 --> 00:01:01.460
+Pregunta qué hallazgos de severidad alta en el validator tienen una corrección disponible, y en qué paquetes.
+
+00:01:01.460 --> 00:01:10.040
+Lista los CVE de severidad alta con sus paquetes y marca cuáles se pueden corregir.
+
+00:01:10.040 --> 00:01:21.148
+Triage de vulnerabilidades por pregunta, directamente desde los resultados del escaneo. A continuación, construyes tu propio agente de Liz.

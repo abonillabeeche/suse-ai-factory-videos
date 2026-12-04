@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.920
+Una GPU de dieciséis gigabytes, cuatro cargas de trabajo pequeñas, y solo una puede iniciar. El time-slicing permite que las cuatro compartan la tarjeta.
+
+00:00:12.920 --> 00:00:19.910
+En demo-ai, abre Import YAML para desplegar una carga de trabajo de GPU pequeña.
+
+00:00:19.910 --> 00:00:27.290
+El Deployment ejecuta cuatro réplicas de un generador de carga de GPU, y cada réplica pide una GPU.
+
+00:00:27.290 --> 00:00:33.230
+Selecciona Import. El worker solo tiene una GPU que dar.
+
+00:00:36.470 --> 00:00:44.490
+Un pod se ejecuta. Los otros tres quedan en Pending, porque la única GPU ya está ocupada.
+
+00:00:44.490 --> 00:00:48.380
+Abre un pod en Pending para ver por qué.
+
+00:00:48.380 --> 00:00:57.640
+El scheduler reporta insufficient nvidia.com/gpu. Todos los nodos se quedaron sin GPU.
+
+00:00:57.640 --> 00:01:01.590
+Ahora abre Import YAML de nuevo,
+
+00:01:01.590 --> 00:01:11.050
+y agrega un ConfigMap de time-slicing en el namespace gpu-operator que divida cada GPU en cuatro partes.
+
+00:01:11.050 --> 00:01:15.580
+Selecciona Import para crear el ConfigMap.
+
+00:01:17.210 --> 00:01:26.140
+Abre el shell de kubectl para indicar al device plugin del GPU Operator que use esa configuración.
+
+00:01:26.140 --> 00:01:35.600
+Aplica un patch al cluster policy con el nombre del ConfigMap y la entrada por defecto, any.
+
+00:01:35.600 --> 00:01:46.230
+El device plugin se reinició. El worker ahora anuncia cuatro GPU, etiquetadas como una A2 compartida, y los cuatro pods se ejecutan.
+
+00:01:46.230 --> 00:01:53.770
+Los cuatro pods se ejecutan en el mismo worker, que sigue teniendo una sola A2 física.
+
+00:01:53.770 --> 00:02:11.800
+Consulta nvidia-smi en el worker para ver qué procesos usan la GPU, y lee el rendimiento de cada pod.
+
+00:02:11.800 --> 00:02:23.890
+Cuatro procesos comparten una A2 por turnos, cada uno con aproximadamente un cuarto del rendimiento. La memoria no está aislada.
+
+00:02:23.890 --> 00:02:35.186
+Una A2 ahora sirve a cuatro pods. A continuación, agregas un segundo worker con GPU cuando el clúster necesite más capacidad.

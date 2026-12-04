@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.430
+Despliega un microservicio NVIDIA NIM en un DGX Spark directamente desde el catálogo de AI Factory, y luego consúltalo como cualquier endpoint de OpenAI.
+
+00:00:14.430 --> 00:00:22.530
+En el catálogo de AI Factory, busca NIM for LLMs en la biblioteca de NVIDIA.
+
+00:00:22.530 --> 00:00:26.820
+Selecciónalo para abrir el asistente de instalación.
+
+00:00:26.820 --> 00:00:32.760
+Conserva la última versión del chart e instálalo en el namespace demo.
+
+00:00:34.750 --> 00:00:38.110
+Desmarca el clúster preseleccionado,
+
+00:00:38.110 --> 00:00:43.650
+y selecciona el clúster DGX Spark como único destino.
+
+00:00:45.780 --> 00:00:57.680
+Sustituye los valores predeterminados. Elige la build DGX Spark del NIM de Llama 3.1 8B, con una GPU en Spark one.
+
+00:00:57.680 --> 00:01:07.980
+La caché del modelo es un volumen en el Spark. AI Factory añade el pull secret y la API key de NGC por ti.
+
+00:01:10.020 --> 00:01:16.870
+Revisa el chart, el destino y los valores, y luego selecciona Install.
+
+00:01:16.870 --> 00:01:23.930
+Fleet entrega el NIM al clúster Spark. Selecciona Done.
+
+00:01:23.930 --> 00:01:30.110
+El pod del NIM se ejecuta en Spark one, con la GPU y el modelo en caché.
+
+00:01:30.110 --> 00:01:33.630
+Abre la shell de kubectl,
+
+00:01:33.630 --> 00:01:43.380
+y lee el log del NIM para ver el perfil que eligió y la dirección de la API.
+
+00:01:43.380 --> 00:01:54.350
+Eligió el perfil del GB10, el motor vLLM en FP8 sobre una GPU, y la API escucha en el puerto 8000.
+
+00:01:54.350 --> 00:02:00.770
+Desde un pod cliente, lista los modelos en la API estándar de OpenAI.
+
+00:02:00.770 --> 00:02:15.650
+Luego envía un chat completion, con el mismo formato de solicitud que cualquier otro modelo de tu plataforma.
+
+00:02:15.650 --> 00:02:25.650
+El NIM responde la pregunta e informa del uso de tokens, exactamente como cualquier otro endpoint de OpenAI.
+
+00:02:25.650 --> 00:02:37.204
+El NIM se ejecuta junto a tus modelos abiertos y se gestiona de la misma manera. A continuación, los blueprints de recuperación e investigación de NVIDIA.

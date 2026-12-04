@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.210
+Un servicio web en un servidor SLES 16.1 está caído. Pregunta al agente integrado por qué, y deja que corrija el problema bajo reglas de polkit, con una instantánea antes.
+
+00:00:13.210 --> 00:00:24.160
+Este servidor ejecuta SLES 16.1 con kit, un host de agente y servidores MCP para systemd, snapper y registro.
+
+00:00:24.160 --> 00:00:33.740
+Kit inicia los servidores para cada sesión. Systemd y snapper se ejecutan como el usuario admin, no como root.
+
+00:00:33.740 --> 00:00:39.670
+El servicio del tablero de precios de la tienda, demo-web, no pudo iniciarse.
+
+00:00:39.670 --> 00:00:45.910
+Pregunta al agente por qué demo-web está caído, y dile que aún no cambie nada.
+
+00:00:45.910 --> 00:00:56.310
+A través del servidor de systemd, lee el journal. Nginx no puede enlazar el puerto 8080, porque la dirección está en uso.
+
+00:00:56.310 --> 00:01:03.850
+Lee los archivos unit y encuentra un viejo servidor de pruebas, demo-legacy, escuchando en el mismo puerto.
+
+00:01:03.850 --> 00:01:09.940
+El agente explica la causa y propone un plan, empezando por una instantánea.
+
+00:01:09.940 --> 00:01:17.000
+Tras la aprobación, el servidor de snapper toma una instantánea, para que el cambio pueda revertirse.
+
+00:01:17.000 --> 00:01:25.310
+Luego detiene y deshabilita demo-legacy, y reinicia demo-web. Polkit permite estas dos units para este usuario.
+
+00:01:25.310 --> 00:01:30.600
+El resumen lista el número de la instantánea y cada cambio que hizo.
+
+00:01:30.600 --> 00:01:38.060
+Esta regla de polkit limita lo que el admin, y por tanto el agente, puede cambiar en el servidor.
+
+00:01:38.060 --> 00:01:45.670
+Al pedirle que también reinicie sshd, polkit rechaza al agente, y este informa la denegación.
+
+00:01:45.670 --> 00:01:53.360
+Una pregunta de registro va al servidor de registro. El sistema está registrado, con Package Hub activo.
+
+00:01:53.360 --> 00:01:59.670
+El log muestra cada decisión de polkit, con el usuario, la acción y la unit.
+
+00:01:59.670 --> 00:02:04.810
+Snapper lista las instantáneas que tomó el agente, bajo el usuario admin.
+
+00:02:04.810 --> 00:02:11.950
+demo-web está activo de nuevo, y el tablero de precios responde en el puerto 8080.
+
+00:02:11.950 --> 00:02:24.554
+Administración en lenguaje natural, con polkit, instantáneas y un registro de auditoría integrados. A continuación, el agente busca en la documentación del producto.

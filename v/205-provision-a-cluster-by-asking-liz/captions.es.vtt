@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.790
+El equipo de ciencia de datos quiere un clúster propio para esta tarde. Descríbeselo a Liz, aprueba el plan y entrega una API de Kubernetes funcional.
+
+00:00:12.790 --> 00:00:20.010
+Comienza en demo-ai, el clúster de GPU que alojará el clúster virtual del equipo.
+
+00:00:20.010 --> 00:00:25.390
+Selecciona Ask Liz en el encabezado para abrir el asistente.
+
+00:00:25.390 --> 00:00:37.930
+Describe el clúster en una sola frase: su nombre, dónde se ejecuta, para quién es y su tamaño.
+
+00:00:37.930 --> 00:00:45.200
+Liz muestra el clúster virtual que creará en demo-ai y espera. Nada existe todavía.
+
+00:00:45.200 --> 00:00:54.110
+La solicitud parece correcta, así que selecciona Confirm y deja que Liz lo cree.
+
+00:00:54.110 --> 00:01:01.170
+Liz informa que el clúster virtual se creó en el namespace demo.
+
+00:01:01.170 --> 00:01:10.280
+En demo-ai, el clúster K3k demo-team-a está listo, en modo compartido, en los nodos del anfitrión.
+
+00:01:10.280 --> 00:01:16.950
+Abre la shell de kubectl para probar el nuevo clúster como lo hará el equipo.
+
+00:01:16.950 --> 00:01:27.730
+Lee el kubeconfig del clúster virtual desde su secret, y luego lista sus nodos y namespaces.
+
+00:01:27.730 --> 00:01:38.450
+El equipo obtiene su propia API de Kubernetes y sus namespaces, mientras los pods se ejecutan en los nodos de demo-ai por debajo.
+
+00:01:38.450 --> 00:01:51.915
+De la solicitud a un clúster virtual en funcionamiento en una sola conversación, con tu aprobación antes de cambiar nada. A continuación, verificas el estado de GitOps con Liz.

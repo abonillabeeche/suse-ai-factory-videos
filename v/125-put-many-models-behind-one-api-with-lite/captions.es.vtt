@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.200
+Cada servidor de modelos tiene su propia dirección, y cada aplicación fija una en el código. LiteLLM da a todos tus modelos una única puerta de entrada compatible con OpenAI.
+
+00:00:14.200 --> 00:00:22.170
+LiteLLM se ejecuta como un solo deployment en el clúster Spark, frente a cada servidor de modelos.
+
+00:00:22.170 --> 00:00:31.280
+Un servicio NodePort en el puerto 30803 da a cada aplicación la misma dirección y la misma API.
+
+00:00:31.280 --> 00:00:40.550
+El gateway mapea nombres de modelo amigables a backends: GLM en las Sparks y Qwen en un Jetson.
+
+00:00:40.550 --> 00:00:46.860
+Un modelo pequeño y rápido en el Jetson responde una pregunta rápida a través del gateway.
+
+00:00:46.860 --> 00:00:54.230
+Cambia al modelo grande modificando un solo campo. Misma URL, misma clave, mismo código.
+
+00:00:54.230 --> 00:01:00.540
+Los headers de la respuesta le dicen al cliente qué backend atendió la llamada y cuánto tardó.
+
+00:01:00.540 --> 00:01:09.640
+LiteLLM también cuenta tokens por modelo, los datos que necesitas para cuotas y costos.
+
+00:01:09.640 --> 00:01:21.365
+Un endpoint, muchos modelos, intercambiados sin tocar las aplicaciones. A continuación, ejecutas un NVIDIA NIM en una DGX Spark.

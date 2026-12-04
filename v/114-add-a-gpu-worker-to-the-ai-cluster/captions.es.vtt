@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.290
+El equipo de ciencia de datos necesita más capacidad de GPU. Agrega un segundo worker de GPU a demo-ai desde Rancher, sin tocar los hosts.
+
+00:00:13.290 --> 00:00:21.600
+demo-ai tiene un nodo de control plane y un worker de GPU, que posee una de las tres A2.
+
+00:00:21.600 --> 00:00:25.300
+Abre el menú de acciones del clúster,
+
+00:00:25.300 --> 00:00:30.270
+y selecciona Edit Config para cambiar sus machine pools.
+
+00:00:30.270 --> 00:00:39.340
+Agrega un machine pool. Cada pool aquí tiene su propia dirección fija, así que más capacidad significa otro pool.
+
+00:00:39.340 --> 00:00:44.050
+Nómbralo gpu2. Recibe solo el rol Worker.
+
+00:00:44.050 --> 00:00:49.330
+Dimensiónalo como el primer worker de GPU, con ocho CPU,
+
+00:00:49.330 --> 00:00:52.200
+treinta y dos gigabytes de memoria,
+
+00:00:52.200 --> 00:00:54.740
+y un disco de ochenta gigabytes.
+
+00:00:56.440 --> 00:01:00.230
+En PCI Devices, agrega una fila,
+
+00:01:00.230 --> 00:01:07.450
+y selecciona la NVIDIA A2. Dos de las tres siguen libres, en los otros hosts Ampere.
+
+00:01:07.450 --> 00:01:15.730
+Dale al nuevo worker su propia dirección en los datos de red.
+
+00:01:15.730 --> 00:01:24.740
+Selecciona Save. Rancher conserva los nodos existentes y crea una nueva máquina virtual.
+
+00:01:24.740 --> 00:01:32.310
+La nueva máquina aparece en Running junto a las dos primeras. Nada más cambió en el clúster.
+
+00:01:32.310 --> 00:01:42.840
+En altra-ai, los dos workers de GPU se ejecutan en hosts Ampere distintos, porque cada host tiene solo una A2.
+
+00:01:42.840 --> 00:01:48.750
+Abre el shell de kubectl en demo-ai.
+
+00:01:48.750 --> 00:01:57.590
+Lista los nodos con sus GPU programables y el modelo de GPU.
+
+00:01:57.590 --> 00:02:08.510
+Sin ningún paso adicional, el GPU Operator configuró el nuevo nodo. demo-ai ahora programa dos A2.
+
+00:02:08.510 --> 00:02:19.990
+Escalar la capacidad de GPU es una sola edición en Rancher. A continuación, haces burn-in de todas las GPU del clúster antes de entregarlo a los usuarios.

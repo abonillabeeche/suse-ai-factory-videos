@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.370
+Un asistente de programación con IA es tan privado como el modelo que hay detrás. Aquí, Codex se ejecuta sobre GLM servido por tus propias GPU, así que el código nunca sale de tu red.
+
+00:00:15.370 --> 00:00:26.320
+vLLM sirve GLM en dos DGX Sparks, un head y un worker, con la gateway LiteLLM a su lado.
+
+00:00:26.320 --> 00:00:34.220
+La gateway publica un endpoint compatible con OpenAI, con una ruta configurada para agentes de programación.
+
+00:00:34.220 --> 00:00:43.020
+Una llamada de prueba a esa ruta responde desde el servidor vLLM del primer Spark, en menos de un segundo.
+
+00:00:43.020 --> 00:00:51.580
+Los desarrolladores conservan su herramienta habitual, y un perfil de Codex nombra la ruta de programación y la dirección de la gateway.
+
+00:00:51.580 --> 00:01:00.680
+La demo es un pequeño servicio de carrito de compras en Go. El total ignora las cantidades y trata el descuento como centavos.
+
+00:01:00.680 --> 00:01:07.790
+Ambas pruebas unitarias fallan, así que este cambio no está listo para fusionarse.
+
+00:01:07.790 --> 00:01:16.770
+Codex arranca con el modelo glm-5.3-flash-cc del proveedor spark, aislado en el workspace.
+
+00:01:16.770 --> 00:01:26.550
+Primero, el agente ejecuta las pruebas él mismo, lee el código y las expectativas de las pruebas, y encuentra ambos errores.
+
+00:01:26.550 --> 00:01:33.580
+Aplica un parche de dos líneas que multiplica por la cantidad y aplica el descuento como porcentaje.
+
+00:01:33.580 --> 00:01:40.150
+Luego ejecuta las pruebas de nuevo. Pasan, después de unos veintinueve mil tokens.
+
+00:01:40.150 --> 00:01:46.010
+El desarrollador revisa un diff pequeño y legible antes de confirmar nada.
+
+00:01:46.010 --> 00:01:50.250
+Ejecutar las pruebas a mano lo confirma. Ambas pasan.
+
+00:01:50.250 --> 00:01:59.070
+La gateway contó esta sesión por modelo y API key: cinco solicitudes y unos veintinueve mil tokens.
+
+00:01:59.070 --> 00:02:11.240
+Desde principios de noviembre, esta gateway ha servido unos setenta y cinco millones de tokens de GLM, todo en las GPU propias del laboratorio.
+
+00:02:11.240 --> 00:02:23.117
+Tu código, tu modelo, tus GPU, con un uso que puedes ver. A continuación, ejecutas un modelo en una laptop con Rancher Desktop.

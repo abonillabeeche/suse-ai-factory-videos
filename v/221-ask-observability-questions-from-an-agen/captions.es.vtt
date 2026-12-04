@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.450
+Los datos de Observability no son solo para paneles. Conecta un agente de terminal al servidor MCP de Observability y pregunta por qué un servicio se reinicia constantemente.
+
+00:00:13.450 --> 00:00:22.950
+La configuración del agente añade el servidor MCP de Observability. El token de la API proviene de una variable de entorno.
+
+00:00:22.950 --> 00:00:33.600
+El servidor ofrece treinta y nueve herramientas para topología, salud, eventos, logs, métricas y trazas, y un prompt de investigate.
+
+00:00:33.600 --> 00:00:42.500
+Pregunta qué componentes del namespace demo en harvester-ai están en mal estado ahora mismo.
+
+00:00:42.500 --> 00:00:53.390
+Una consulta de topología lo responde. Diez componentes están en mal estado, y el pod, el replica set y el deployment de demo-cart están en estado crítico.
+
+00:00:53.390 --> 00:01:02.050
+Pregunta por qué demo-cart se reinicia constantemente, con sus eventos OOMKilled y su memoria frente al límite.
+
+00:01:02.050 --> 00:01:12.860
+El agente lee eventos, el límite de memoria y las métricas de working set, los logs y el historial de salud, una llamada de herramienta a la vez.
+
+00:01:12.860 --> 00:01:21.600
+La causa raíz es un kill por falta de memoria. El working set supera el límite de sesenta y cuatro mebibytes.
+
+00:01:21.600 --> 00:01:29.110
+Cada contenedor reiniciado deja su propia serie. Los picos alcanzan unos sesenta y dos mebibytes antes del kill.
+
+00:01:29.110 --> 00:01:37.580
+El pod reporta dieciocho reinicios con código de salida ciento treinta y siete, y su salud sigue cambiando.
+
+00:01:37.580 --> 00:01:45.550
+El mismo componente en Observability. Su monitor de réplicas está en rojo, y el pod está en mal estado.
+
+00:01:45.550 --> 00:01:54.590
+Las réplicas disponibles suben y bajan con cada reinicio, el mismo patrón que describió el agente.
+
+00:01:54.590 --> 00:02:05.607
+Topología, eventos y métricas, a una pregunta de distancia en cualquier agente. A continuación, parchea sistemas expuestos a un CVE.

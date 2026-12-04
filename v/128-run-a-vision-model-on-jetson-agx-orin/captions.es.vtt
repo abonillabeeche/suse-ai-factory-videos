@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.370
+Un estante de tienda, una cámara y un Jetson: pregunta qué hay en el estante y obtén una respuesta sin enviar la imagen a ningún lado.
+
+00:00:10.370 --> 00:00:19.880
+Un modelo de visión y lenguaje de siete mil millones de parámetros se ejecuta en este Jetson AGX Orin, agx-orin-2.
+
+00:00:19.880 --> 00:00:23.850
+Selecciona el pod para ver qué le pide al clúster.
+
+00:00:23.850 --> 00:00:29.470
+Selecciona Show Configuration para abrir la especificación del pod.
+
+00:00:29.470 --> 00:00:37.500
+Selecciona Resources para ver la CPU, la memoria y la GPU que solicita el servidor del modelo.
+
+00:00:37.500 --> 00:00:47.150
+Solicita una GPU NVIDIA, la GPU integrada del Orin, programada a través de Kubernetes como cualquier otra GPU.
+
+00:00:47.150 --> 00:00:56.790
+Un servicio NodePort expone la API de OpenAI, así que las aplicaciones envían imágenes y texto de la misma forma en que envían prompts.
+
+00:00:56.790 --> 00:01:05.690
+Esta pequeña aplicación web habla con el Jetson. Selecciona la instantánea de la cámara del pasillo para cargar la foto del estante.
+
+00:01:05.690 --> 00:01:10.290
+Pregunta qué productos están agotados en este estante.
+
+00:01:10.290 --> 00:01:17.990
+El modelo responde en segundos, en el dispositivo junto a la cámara, y la imagen nunca sale de la tienda.
+
+00:01:17.990 --> 00:01:24.410
+Selecciona la instantánea de la cámara del rack para hacer otra pregunta al mismo modelo.
+
+00:01:24.410 --> 00:01:28.440
+Pregunta qué servidor muestra una luz de estado roja.
+
+00:01:28.440 --> 00:01:36.090
+El mismo modelo, otra pregunta. Lee las luces de estado de un rack de servidores y nombra el servidor.
+
+00:01:36.090 --> 00:01:45.060
+Rancher muestra cuánta CPU y memoria usa el Jetson, para que sepas que el dispositivo tiene margen.
+
+00:01:45.060 --> 00:01:56.091
+La IA de visión se ejecuta en el borde y permanece bajo gestión central. El track de Edge AI construye una tienda completa sobre esta idea.

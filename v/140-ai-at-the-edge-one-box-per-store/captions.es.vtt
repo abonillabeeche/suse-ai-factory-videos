@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.090
+Doscientas tiendas, cada una con algunas cámaras y sin personal de TI. Así es como una pequeña caja de IA por tienda, gestionada de forma centralizada, convierte esas imágenes en acción.
+
+00:00:14.090 --> 00:00:22.750
+Las tiendas pierden ventas por filas largas y estantes vacíos, y pierden inventario en el autoservicio de pago.
+
+00:00:22.750 --> 00:00:30.140
+El video es pesado y privado, así que el análisis se ejecuta en la tienda, no en la nube.
+
+00:00:30.140 --> 00:00:41.520
+Una caja por tienda: un AMD Ryzen AI Max con SLES, o un NVIDIA DGX Spark. Los Jetson pueden estar junto a las cámaras.
+
+00:00:41.520 --> 00:00:50.590
+Cada caja ejecuta K3s con el análisis de cámaras, un modelo de visión y un asistente privado para el personal.
+
+00:00:50.590 --> 00:00:59.970
+Rancher registra cada caja. Fleet entrega aplicaciones por etiqueta: tienda, región y tipo de acelerador.
+
+00:00:59.970 --> 00:01:08.880
+Observability compara las GPU entre tiendas. Security mantiene el video de las cámaras dentro de la red de la tienda.
+
+00:01:08.880 --> 00:01:18.110
+Las tiendas siguen funcionando sin conexión, reciben actualizaciones de modelos por oleadas y se parchean de forma centralizada.
+
+00:01:18.110 --> 00:01:27.390
+Los siguientes videos construyen esto, desde registrar la primera caja hasta preguntarle a una cámara qué pasó.
+
+00:01:27.390 --> 00:01:34.058
+Ese es el diseño. A continuación, registras la primera caja de tienda en Rancher.

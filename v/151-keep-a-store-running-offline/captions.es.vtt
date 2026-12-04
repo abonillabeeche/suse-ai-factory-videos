@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.560
+¿Qué pasa con la IA de la tienda cuando se cae internet? Nada visible. Sigue funcionando y se pone al día cuando el enlace regresa.
+
+00:00:10.560 --> 00:00:17.650
+La tienda 0202 está conectada a Rancher y ejecuta su aplicación de análisis.
+
+00:00:17.650 --> 00:00:25.910
+Ahora la tienda pierde su enlace WAN. Solo funciona la red local de la tienda.
+
+00:00:25.910 --> 00:00:33.780
+Unos minutos después, Rancher muestra la tienda como no disponible. La sede ya no puede alcanzarla.
+
+00:00:33.780 --> 00:00:43.190
+En la tienda, la aplicación de análisis sigue contando personas y analizando fotogramas de la cámara de caja, como si nada hubiera pasado.
+
+00:00:43.190 --> 00:00:54.090
+En la sede, se envía una actualización a Git mientras la tienda está sin conexión. El modelo predeterminado pasa a ser la versión dos.
+
+00:00:54.090 --> 00:01:05.900
+La tienda 0203, que está en línea, ya ejecuta la versión dos. La tienda 0202 no puede obtener el cambio, así que se queda en la versión uno.
+
+00:01:05.900 --> 00:01:14.080
+El enlace WAN vuelve, así que la tienda puede alcanzar Rancher y Git de nuevo.
+
+00:01:14.080 --> 00:01:18.260
+La tienda se reconecta a Rancher por sí sola.
+
+00:01:18.260 --> 00:01:29.060
+Su agente de Fleet extrae la actualización pendiente, y la tienda 0202 ahora ejecuta la versión dos, sin que nadie la toque.
+
+00:01:29.060 --> 00:01:39.614
+Las tiendas superan los enlaces malos y se reconcilian solas. A continuación, un modelo nuevo llega primero a algunas tiendas.

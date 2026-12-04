@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.860
+Dale a Liz una nueva habilidad. Escribe un AIAgentConfig que apunte a un servidor MCP, configure sus aprobaciones y le enseñe tu dominio, y luego hazle una pregunta.
+
+00:00:13.860 --> 00:00:24.010
+Cada agente de Liz es un AIAgentConfig. Los agentes de Rancher, Continuous Delivery, provisioning y virtualization ya están aquí.
+
+00:00:24.010 --> 00:00:31.420
+Selecciona Create from YAML para añadir un nuevo agente para migraciones de máquinas virtuales.
+
+00:00:31.420 --> 00:00:38.950
+Pega el manifiesto del nuevo agente, demo-vm-migration, con su propio nombre y descripción.
+
+00:00:38.950 --> 00:00:46.140
+Nombra el servidor MCP que usará y se autentica con los permisos de Rancher del propio usuario.
+
+00:00:46.140 --> 00:00:53.240
+Las herramientas que cambian recursos necesitan la aprobación del usuario antes de que Liz las ejecute.
+
+00:00:53.240 --> 00:01:01.020
+La descripción le dice a Liz cuándo dirigir aquí, y el system prompt contiene la experiencia de migración.
+
+00:01:01.020 --> 00:01:07.950
+Selecciona Create para guardar el agente. Liz lo detectará para los nuevos chats.
+
+00:01:07.950 --> 00:01:14.130
+Abre el nuevo agente, VM Migration Assistant. Informa Ready.
+
+00:01:14.130 --> 00:01:20.080
+Selecciona Ask Liz para abrir el chat y probar el nuevo agente.
+
+00:01:20.080 --> 00:01:27.540
+La lista de agentes ya incluye VM Migration Assistant. Selecciónalo para esta pregunta.
+
+00:01:29.230 --> 00:01:40.530
+Pregunta cómo preparar una VM de Windows antes de migrarla desde vSphere, y qué pasos suelen tardar más.
+
+00:01:40.530 --> 00:01:49.790
+El nuevo agente responde con consejos de migración para esta VM y este clúster, redactados a partir de la experiencia en su prompt.
+
+00:01:49.790 --> 00:02:00.300
+Cierra con una verificación de capacidad en el clúster de destino y pasos siguientes claros, como un apagado limpio del invitado.
+
+00:02:00.300 --> 00:02:10.952
+Cualquier equipo puede extender Liz con sus propias herramientas y experiencia. Los videos del borde usan esto para hacer preguntas a las cámaras de las tiendas.

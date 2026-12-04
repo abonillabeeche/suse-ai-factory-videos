@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.060
+Busca en el video de la tienda en lenguaje natural. Despliega el blueprint de búsqueda y resumen de video de NVIDIA en una DGX Spark desde AI Factory.
+
+00:00:12.060 --> 00:00:21.130
+En el catálogo de AI Factory, busca en la biblioteca de NVIDIA el blueprint de búsqueda y resumen de video.
+
+00:00:21.130 --> 00:00:27.810
+Selecciónalo para abrir el asistente de instalación del agente de búsqueda de video de NVIDIA.
+
+00:00:27.810 --> 00:00:37.830
+Nombra la instancia demo-vss, conserva la versión dos punto cuatro punto uno del chart, e instálalo en el namespace demo-vss.
+
+00:00:41.610 --> 00:00:44.990
+Desmarca el clúster preseleccionado,
+
+00:00:44.990 --> 00:00:50.530
+y selecciona el clúster DGX Spark como único destino.
+
+00:00:52.630 --> 00:01:02.090
+Sustituye los valores predeterminados. El agente y su modelo de visión Cosmos se ejecutan en Spark one con una GPU.
+
+00:01:02.090 --> 00:01:12.990
+Las llamadas de lenguaje, embedding y reranking van a los NIM que ya sirven en Spark two. AI Factory añade el pull secret de NGC.
+
+00:01:15.050 --> 00:01:21.950
+Revisa el chart, el destino y los valores, y luego selecciona Install.
+
+00:01:21.950 --> 00:01:29.090
+Fleet entrega el stack al clúster Spark. Selecciona Done.
+
+00:01:29.090 --> 00:01:38.580
+En Workloads, el blueprint de búsqueda de video se ejecuta en el clúster DGX Spark, junto a todas las demás aplicaciones de IA.
+
+00:01:38.580 --> 00:01:45.000
+Abre la interfaz web del agente en Spark one y selecciona Samples.
+
+00:01:45.000 --> 00:01:54.990
+Selecciona tres minutos de grabación de un pasillo de la tienda. Sus prompts piden actividad de compradores e interacciones con los estantes.
+
+00:01:54.990 --> 00:02:03.160
+En Create Alerts, selecciona Add Alert para vigilar eventos específicos mientras se procesa el video.
+
+00:02:05.250 --> 00:02:08.470
+Llama a la alerta Shelf interaction,
+
+00:02:08.470 --> 00:02:15.930
+y describe los eventos en palabras sencillas: una persona que toma un producto o mete la mano en un estante.
+
+00:02:15.930 --> 00:02:23.040
+Selecciona Save. La regla se comprueba contra cada fragmento mientras se procesa el video.
+
+00:02:23.040 --> 00:02:34.020
+Selecciona Summarize. El modelo Cosmos genera descripciones de cada fragmento en la GPU, y el modelo de lenguaje escribe el resumen.
+
+00:02:34.020 --> 00:02:42.560
+El resumen vuelve como eventos con marca de tiempo: quién entra, a dónde va, y por qué estantes pasa o dónde se detiene.
+
+00:02:42.560 --> 00:02:50.860
+Ahora busca en el video en lenguaje natural. Pregunta cuándo alguien se detiene en un estante para mirar los productos.
+
+00:02:54.090 --> 00:03:01.860
+El agente responde a partir de los eventos que describió en el clip, así que sabes dónde buscar.
+
+00:03:01.860 --> 00:03:15.379
+El agente de video de NVIDIA se ejecuta en la Spark de la tienda y se gestiona como cualquier otra aplicación. A continuación, el personal recibe un asistente privado en el equipo de la tienda.

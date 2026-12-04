@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.980
+Lunes por la mañana, una flota de tiendas, una pregunta: ¿cuáles están sin conexión o atrasadas en las actualizaciones? Pregúntale a Liz en lugar de revisar cada tienda.
+
+00:00:12.980 --> 00:00:22.010
+Acaba de confirmarse una nueva versión de la aplicación de analítica de tiendas. El repositorio aún no está listo en todas las tiendas.
+
+00:00:22.010 --> 00:00:27.150
+Selecciona Ask Liz en el encabezado para abrir el panel de chat.
+
+00:00:27.150 --> 00:00:35.180
+Selecciona el agente Continuous Delivery, que lee los clústeres, repositorios y bundles de Fleet.
+
+00:00:36.820 --> 00:00:44.080
+Pregunta qué clústeres de tiendas están desconectados en este momento.
+
+00:00:44.080 --> 00:00:51.740
+Liz revisa el estado de conexión de los clústeres y nombra el clúster de tiendas que está desconectado.
+
+00:00:51.740 --> 00:01:00.590
+Pregunta qué tiendas no están listas para la última versión de la analítica de tiendas, y por qué.
+
+00:01:00.590 --> 00:01:08.000
+Liz lee el estado del repositorio y enumera los clústeres de tiendas que no están listos para la nueva versión.
+
+00:01:08.000 --> 00:01:14.990
+La lista de clústeres de Fleet muestra las mismas dos tiendas atrasadas respecto al resto de la flota.
+
+00:01:14.990 --> 00:01:19.490
+La tienda 0202 ha perdido su conexión.
+
+00:01:19.490 --> 00:01:27.650
+La tienda 0203 está conectada, pero su nueva versión no está lista.
+
+00:01:27.650 --> 00:01:36.925
+Triage de toda la flota en una sola conversación. A continuación, Liz planifica el despliegue de un modelo a las tiendas.

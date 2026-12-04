@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.160
+Ejecuta un asistente de chat privado en tu propia GPU. Instala Open WebUI con Ollama desde AI Factory y luego hazle una pregunta real de operaciones.
+
+00:00:14.160 --> 00:00:24.110
+Busca Open WebUI en el catálogo de AI Factory, una interfaz de chat que incluye Ollama para servir modelos abiertos.
+
+00:00:24.110 --> 00:00:29.680
+Haz clic en su mosaico para abrir el asistente de instalación.
+
+00:00:29.680 --> 00:00:35.260
+Nombra la instancia demo-chat y conserva la última versión del chart.
+
+00:00:35.260 --> 00:00:38.530
+Instálalo en el namespace demo.
+
+00:00:40.520 --> 00:00:45.890
+Fleet entrega el chart. Desmarca el clúster preseleccionado,
+
+00:00:45.890 --> 00:00:55.160
+y haz clic en demo-ai, el clúster Arm64 con una NVIDIA A2 en cada worker.
+
+00:00:57.230 --> 00:01:06.530
+Sustituye los valores predeterminados por una anulación breve. Ollama recibe una GPU y el modelo Qwen de siete mil millones de parámetros.
+
+00:01:06.530 --> 00:01:16.110
+Los pesos viven en un volumen persistente. Una réplica no necesita Redis, y el servicio obtiene una dirección DHCP.
+
+00:01:18.170 --> 00:01:28.060
+Revisa el resumen y haz clic en Install. AI Factory añade el pull secret de la Application Collection por ti.
+
+00:01:31.310 --> 00:01:39.520
+En demo-ai, el servicio de Open WebUI está activo, con una dirección balanceada en la red del laboratorio.
+
+00:01:39.520 --> 00:01:47.950
+Abre la dirección. La primera cuenta que crees en esta instancia privada se convierte en su administrador.
+
+00:01:47.950 --> 00:01:53.170
+Ingresa un nombre, una dirección de correo y una contraseña.
+
+00:01:56.470 --> 00:02:01.840
+Haz clic en Create Admin Account para iniciar sesión.
+
+00:02:03.480 --> 00:02:10.510
+El modelo Qwen de Ollama ya está seleccionado. Es el único modelo que esta instancia sirve.
+
+00:02:10.510 --> 00:02:19.170
+Haz una pregunta real de operaciones. La respuesta llega en streaming desde la GPU de tu clúster.
+
+00:02:19.170 --> 00:02:29.270
+La respuesta explica los readiness probes en tres frases, generada en demo-ai, sin que el prompt salga de tu red.
+
+00:02:29.270 --> 00:02:35.620
+De vuelta en Rancher, abre la shell de kubectl para demo-ai.
+
+00:02:35.620 --> 00:02:44.920
+Pregúntale a Ollama qué modelos están cargados, y luego pregunta con nvidia-smi por la memoria de la GPU.
+
+00:02:44.920 --> 00:02:53.660
+El modelo Qwen se ejecuta al cien por ciento en la GPU, usando unos cinco gigabytes de los dieciséis de la A2.
+
+00:02:53.660 --> 00:03:06.873
+Un asistente privado ahora se ejecuta en tu propia GPU. A continuación, expones un modelo como una API compatible con OpenAI con el blueprint de endpoint de inferencia.

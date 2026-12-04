@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.290
+Cuarenta y seis segundos: eso tardó un agente de código en corregir una prueba fallida en las GPU de este laboratorio. Esto es lo que significa.
+
+00:00:11.290 --> 00:00:22.020
+Los desarrolladores quieren agentes de código, pero el código fuente no puede salir de la empresa, y las facturas por puesto o por token crecen con cada equipo.
+
+00:00:22.020 --> 00:00:33.540
+Según la propia historia de fábrica de IA de NVIDIA, los agentes de ingeniería de software hicieron dieciocho años de trabajo de desarrollo en poco más de un año.
+
+00:00:33.540 --> 00:00:44.020
+Los desarrolladores conservan sus herramientas. Una sola gateway da a cada equipo una clave, y el modelo se ejecuta en GPU que tú posees.
+
+00:00:44.020 --> 00:00:54.410
+Aquí, el agente encontró dos errores, aplicó un parche de dos líneas e hizo pasar ambas pruebas, usando unos veintinueve mil tokens.
+
+00:00:54.410 --> 00:01:05.780
+Observability cuenta los tokens por aplicación y por equipo, la base del chargeback. Esta gateway sirvió setenta y cinco millones de tokens en cuatro semanas.
+
+00:01:05.780 --> 00:01:15.940
+Pésalo con tus propios números. El gasto por token crece con cada solicitud, mientras que la capacidad propia es un costo mensual fijo.
+
+00:01:15.940 --> 00:01:28.900
+Los modelos rastrean cómo construirlo: un modelo grande en dos DGX Sparks, una gateway, el agente de código y el uso por aplicación.
+
+00:01:28.900 --> 00:01:37.131
+Las mismas herramientas, tus modelos. A continuación, inspección de calidad en la línea de producción.

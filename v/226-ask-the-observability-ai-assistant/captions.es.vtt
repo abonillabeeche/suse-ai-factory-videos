@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.320
+Deja que el AI Assistant integrado de Observability investigue un servicio no saludable, y luego verifica su hipótesis con las métricas que señala.
+
+00:00:11.320 --> 00:00:21.980
+El servicio catalogue de la aplicación sock-shop no está saludable. Sus monitores marcan errores HTTP 5xx y respuestas lentas.
+
+00:00:21.980 --> 00:00:31.450
+Selecciona el icono del AI Assistant en la barra superior. Se abre con la vista actual como contexto.
+
+00:00:31.450 --> 00:00:39.740
+Pídele que encuentre la causa raíz de este problema. No necesitas lenguaje de consultas.
+
+00:00:39.740 --> 00:00:48.000
+La pregunta se convierte en una investigación. Llama a herramientas en rondas para leer salud, eventos y métricas.
+
+00:00:48.000 --> 00:00:53.900
+Parte de algunas causas posibles y luego prueba cada una con los datos en vivo.
+
+00:00:53.900 --> 00:01:02.290
+El informe final abre con la causa raíz que determinó, calificada por gravedad, para el servicio catalogue.
+
+00:01:02.290 --> 00:01:07.750
+Selecciona See more para leer el informe completo, no solo el resumen.
+
+00:01:07.750 --> 00:01:14.760
+Las tablas presentan la evidencia detrás de la hipótesis, extraída de los datos en vivo que consultó.
+
+00:01:14.760 --> 00:01:21.800
+También lista las causas que descartó, y por qué, para que puedas seguir su razonamiento.
+
+00:01:21.800 --> 00:01:28.960
+Sus acciones enlazan directamente con la evidencia. Selecciona el enlace al servicio catalogue.
+
+00:01:28.960 --> 00:01:35.980
+La página del servicio se abre detrás del chat. Selecciona Close para guardar el asistente.
+
+00:01:35.980 --> 00:01:42.440
+Selecciona la pestaña Metrics del servicio catalogue para comprobar la hipótesis.
+
+00:01:42.440 --> 00:01:51.360
+La tasa de errores HTTP confirma el problema. Los errores se mantienen en cero un tiempo y luego vuelven en ráfagas.
+
+00:01:51.360 --> 00:02:00.890
+La latencia del percentil noventa y cinco sube en los mismos períodos, así que las solicitudes fallidas y lentas van juntas.
+
+00:02:00.890 --> 00:02:10.179
+Una investigación con evidencia y una hipótesis que puedes comprobar. A continuación, creas un dashboard solo con pedirlo.

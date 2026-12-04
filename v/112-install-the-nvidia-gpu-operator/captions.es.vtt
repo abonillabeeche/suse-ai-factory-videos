@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:16.700
+La VM worker tiene una GPU, pero Kubernetes aún no puede programarla. ¿Qué hace que aparezca nvidia.com/gpu? Una sola instalación del NVIDIA GPU Operator desde AI Factory.
+
+00:00:16.700 --> 00:00:24.960
+En demo-ai, abre la shell de kubectl para ver lo que el programador sabe de cada nodo.
+
+00:00:24.960 --> 00:00:33.840
+Lista cada nodo con su arquitectura de CPU, sus GPU programables y el modelo de GPU.
+
+00:00:33.840 --> 00:00:44.610
+Ambos nodos son Arm64 y ninguno ofrece una GPU. La A2 está en la VM worker, pero nada la anuncia todavía.
+
+00:00:44.610 --> 00:00:52.790
+En AI Factory, busca el NVIDIA GPU Operator en el catálogo de aplicaciones.
+
+00:00:52.790 --> 00:00:57.720
+Selecciona su mosaico para abrir el asistente de instalación.
+
+00:00:57.720 --> 00:01:05.500
+Conserva el nombre de la instancia y la última versión, e instálalo en el namespace gpu-operator.
+
+00:01:07.540 --> 00:01:14.340
+AI Factory despliega el chart con Fleet. Desmarca el clúster preseleccionado,
+
+00:01:14.340 --> 00:01:18.320
+y selecciona demo-ai como único destino.
+
+00:01:20.410 --> 00:01:31.070
+Sustituye los valores predeterminados por una anulación breve. El driver ya está en la imagen del nodo, así que el contenedor del driver queda desactivado.
+
+00:01:31.070 --> 00:01:40.660
+La configuración del container toolkit apunta al runtime de contenedores de RKE2, para que los pods puedan usar la GPU.
+
+00:01:42.700 --> 00:01:49.950
+Revisa el chart, el clúster de destino y los valores, y luego selecciona Install.
+
+00:01:49.950 --> 00:01:58.610
+AI Factory programa el despliegue en demo-ai. Selecciona Done.
+
+00:01:58.610 --> 00:02:10.550
+En demo-ai, el operador desplegó el container toolkit, el device plugin, GPU feature discovery y el exportador de métricas DCGM.
+
+00:02:12.910 --> 00:02:21.720
+Ejecuta de nuevo la misma consulta de nodos.
+
+00:02:21.720 --> 00:02:31.260
+El worker ahora ofrece una nvidia.com/gpu, y feature discovery etiqueta el modelo, una NVIDIA A2.
+
+00:02:31.260 --> 00:02:37.680
+Ahora dale a la GPU trabajo real. Abre Import YAML,
+
+00:02:37.680 --> 00:02:45.940
+y pega un pod que solicite una GPU y ejecute el generador de carga DCGM de NVIDIA durante diez minutos.
+
+00:02:45.940 --> 00:02:49.480
+Selecciona Import para crearlo.
+
+00:02:52.720 --> 00:03:03.850
+Lee el log del generador de carga y luego pregunta con nvidia-smi dentro del pod qué tan ocupada está la GPU.
+
+00:03:03.850 --> 00:03:13.670
+La A2 entrega unos quince mil gigaflops de tensor, con utilización total y su límite de potencia de sesenta vatios.
+
+00:03:13.670 --> 00:03:25.736
+La GPU ahora es un recurso de Kubernetes en demo-ai, con métricas. A continuación, compartes esa única GPU entre varios pods con time-slicing.

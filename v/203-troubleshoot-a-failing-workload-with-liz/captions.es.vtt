@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.490
+Una aplicación sigue fallando después de un despliegue, y el ingeniero de guardia es nuevo. Pregúntale a Liz por qué, y sigue su diagnóstico hasta la solución.
+
+00:00:11.490 --> 00:00:20.560
+En harvester-ai, filtra los pods de la tienda demo. El pod de la API sigue fallando y reiniciándose.
+
+00:00:20.560 --> 00:00:30.180
+demo-shop-api está en CrashLoopBackOff y se reinicia constantemente, mientras el pod de la base de datos debajo funciona bien.
+
+00:00:30.180 --> 00:00:37.250
+Selecciona Ask Liz en el encabezado para abrir el asistente junto a la página.
+
+00:00:37.250 --> 00:00:53.540
+Pregúntale a Liz por qué demo-shop-api falla, y menciona el namespace y el clúster.
+
+00:00:53.540 --> 00:01:02.050
+Liz inspecciona el pod, lee su log y lista los Services. Cada botón abre un recurso que examinó.
+
+00:01:02.050 --> 00:01:11.100
+Encuentra la causa. DB_HOST apunta a demo-shop-db, un Service que no existe en el namespace.
+
+00:01:11.100 --> 00:01:20.040
+La base de datos se ejecuta detrás de demo-shop-postgres, así que Liz sugiere apuntar DB_HOST a ese Service.
+
+00:01:20.040 --> 00:01:28.570
+Aplicar la solución es una tarea aparte, así que abre el menú del chat y comienza un chat nuevo con un contexto limpio.
+
+00:01:30.620 --> 00:01:43.840
+Pídele a Liz que aplique la solución. Los cambios en el clúster siempre llegan como un plan que tú apruebas.
+
+00:01:43.840 --> 00:01:50.060
+Liz muestra el cambio que quiere hacer en el deployment. No pasa nada hasta que confirmes.
+
+00:01:50.060 --> 00:01:59.850
+El cambio es correcto, así que selecciona Confirm y deja que Liz actualice el deployment.
+
+00:01:59.850 --> 00:02:06.190
+Cierra Liz y verifica el resultado donde importa, en la lista de pods del clúster.
+
+00:02:06.190 --> 00:02:16.460
+Un pod nuevo de demo-shop-api se inicia y se mantiene en Running. El problema se resolvió en una sola conversación.
+
+00:02:16.460 --> 00:02:28.547
+Liz leyó la evidencia, encontró la causa y la corrigió con tu aprobación. A continuación, un vistazo más de cerca a cómo Liz planifica los cambios.

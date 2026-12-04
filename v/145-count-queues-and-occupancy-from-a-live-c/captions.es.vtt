@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.930
+Abre una caja nueva antes de que la fila crezca. El equipo de la tienda cuenta las personas en cada caja a partir de una cámara en vivo, dentro de la propia tienda.
+
+00:00:11.930 --> 00:00:19.640
+El equipo de la tienda lee la cámara de la caja y dibuja una zona de cola en el piso frente a la registradora.
+
+00:00:19.640 --> 00:00:29.060
+Un detector en la GPU Radeon del equipo cuenta las personas a la vista y las personas en la zona de cola, varias veces por segundo.
+
+00:00:29.060 --> 00:00:37.040
+Las otras cámaras cuentan a los compradores en los pasillos y en la entrada, lo que en conjunto da la ocupación de la tienda.
+
+00:00:37.040 --> 00:00:42.100
+Todo se ejecuta en el propio equipo de la tienda.
+
+00:00:42.100 --> 00:00:47.850
+En Observability, el tablero de la tienda muestra los últimos quince minutos.
+
+00:00:57.750 --> 00:01:03.680
+El mosaico muestra cuántas personas están ahora mismo en la zona de cola de la caja tres.
+
+00:01:03.680 --> 00:01:13.930
+La longitud de la cola a lo largo del tiempo muestra cuándo crece la fila. La línea roja marca el límite de tres personas, cuando un gerente abre otra caja.
+
+00:01:13.930 --> 00:01:21.700
+Las mismas fuentes dan la ocupación por cámara, útil para la dotación de personal y los límites de seguridad.
+
+00:01:21.700 --> 00:01:29.800
+Y la GPU Radeon del equipo muestra el trabajo que hace, sin enviar nada a la nube más que estos números.
+
+00:01:29.800 --> 00:01:47.386
+Números de cola en vivo, calculados en la tienda. Crédito del material de cámara: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético. A continuación, preguntas a un agente de visión qué pasó en una caja.

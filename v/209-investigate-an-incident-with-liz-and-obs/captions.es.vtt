@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.860
+Un servicio de carrito de compras se reinicia constantemente. Dale a Liz un agente de Observability y deja que lea el estado y los eventos para descubrir por qué.
+
+00:00:11.860 --> 00:00:19.330
+En harvester-ai, filtra los pods por demo-cart, el servicio de carrito de compras.
+
+00:00:19.330 --> 00:00:23.550
+Su pod no está listo y se ha reiniciado muchas veces.
+
+00:00:23.550 --> 00:00:28.930
+Selecciona Ask Liz en el encabezado para abrir el asistente.
+
+00:00:28.930 --> 00:00:39.920
+Selecciona el agente de Observability. Lee topología, estado, eventos y métricas a través del servidor MCP de Observability.
+
+00:00:41.560 --> 00:00:52.330
+Pregunta por qué demo-cart se sigue reiniciando, y pide al agente que revise el estado del pod y sus eventos recientes.
+
+00:00:52.330 --> 00:00:59.850
+El agente responde con evidencia de Observability, como el estado del pod, sus reinicios y sus eventos.
+
+00:00:59.850 --> 00:01:09.600
+La causa raíz es la memoria. El contenedor del carrito supera su límite, recibe OOMKilled y se reinicia.
+
+00:01:09.600 --> 00:01:18.510
+Recomienda aumentar el límite de memoria del contenedor. No cambia nada por su cuenta.
+
+00:01:18.510 --> 00:01:29.910
+Datos de Observability en vivo, leídos por Liz, con la evidencia detrás de la respuesta. A continuación, pregunta a Observability desde cualquier agente.

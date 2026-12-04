@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.240
+Ejecuta el blueprint de RAG de NVIDIA en dos arquitecturas: los servicios de recuperación en un clúster x86 y los modelos como NIMs en dos DGX Sparks.
+
+00:00:13.240 --> 00:00:26.250
+En el clúster de DGX Spark, tres NIMs ya sirven los modelos: el modelo de lenguaje Llama 3.1 8B, un modelo de embeddings y un reranker.
+
+00:00:26.250 --> 00:00:33.870
+En el catálogo de AI Factory, busca el blueprint de RAG en la biblioteca de NVIDIA.
+
+00:00:33.870 --> 00:00:38.180
+Selecciónalo para abrir el asistente de instalación.
+
+00:00:38.180 --> 00:00:45.160
+Conserva la última versión del chart e instálalo en un namespace nuevo, demo-nv-rag.
+
+00:00:47.150 --> 00:00:50.510
+Desmarca el clúster preseleccionado,
+
+00:00:50.510 --> 00:01:01.250
+y selecciona harvester-ai. Los servicios de RAG se distribuyen como imágenes x86, así que se ejecutan en este clúster.
+
+00:01:03.350 --> 00:01:14.870
+Sustituye los valores predeterminados. El RAG server, el ingestor y nv-ingest llaman a los NIMs en los Sparks en lugar de a GPU locales.
+
+00:01:14.870 --> 00:01:24.450
+La búsqueda vectorial se ejecuta en la CPU con volúmenes pequeños. AI Factory añade el pull secret y la API key de NGC.
+
+00:01:26.540 --> 00:01:33.790
+Revisa el chart, el clúster de destino y los valores, y luego selecciona Install.
+
+00:01:33.790 --> 00:01:41.090
+Fleet entrega el blueprint a harvester-ai. Selecciona Done.
+
+00:01:42.690 --> 00:01:55.750
+En Workloads, el blueprint de RAG se ejecuta en harvester-ai, con el RAG server, la ingesta, Milvus y la interfaz web en funcionamiento.
+
+00:01:55.750 --> 00:02:05.290
+Abre la interfaz web de RAG. Dos PDF de políticas se subieron mediante la API del ingestor a la colección demo_policies.
+
+00:02:05.290 --> 00:02:12.220
+Pregunta cuándo es la ventana de mantenimiento de las GPU y quién aprueba un drenaje de emergencia.
+
+00:02:12.220 --> 00:02:21.560
+El NIM de Llama en el Spark responde a partir de la política: la ventana del martes y quién aprueba un drenaje de emergencia.
+
+00:02:21.560 --> 00:02:26.710
+Selecciona Sources para ver las citas detrás de la respuesta.
+
+00:02:26.710 --> 00:02:34.730
+La política de mantenimiento es la fuente principal, con su puntuación de relevancia y el fragmento que usó.
+
+00:02:34.730 --> 00:02:46.843
+El stack de RAG de referencia de NVIDIA se ejecuta bajo la misma gestión que tus propias aplicaciones. A continuación, llevas la IA al borde en un Jetson.

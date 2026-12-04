@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.330
+¿Por qué ejecutar IA en tu propia infraestructura en lugar de alquilarla por token? Cuatro casos de uso, el valor que generan y una forma honesta de sopesar el costo.
+
+00:00:12.330 --> 00:00:22.350
+La IA privada compensa cuando los datos deben permanecer dentro, los costos deben ser predecibles y se necesitan respuestas donde ocurre el trabajo.
+
+00:00:22.350 --> 00:00:32.760
+Cuatro casos de uso lo demuestran: asistentes de programación, información en el borde, inferencia segura y operaciones más rápidas.
+
+00:00:32.760 --> 00:00:44.870
+Ejecuta tu propio servicio de programación. Los desarrolladores obtienen un asistente, el código nunca sale de la empresa y la capacidad cuesta lo mismo cada mes.
+
+00:00:44.870 --> 00:00:53.830
+En este laboratorio, un agente de programación en nuestras propias GPU corrigió una prueba de Go que fallaba en cuarenta y seis segundos.
+
+00:00:53.830 --> 00:01:05.460
+En las tiendas, los modelos de visión vigilan filas, estantes y cajas de autoservicio, así que el personal actúa de inmediato, y ningún video sale del sitio.
+
+00:01:05.460 --> 00:01:12.580
+En un Jetson de este laboratorio, las respuestas cortas sobre una imagen llegan en menos de tres segundos.
+
+00:01:12.580 --> 00:01:22.450
+La inferencia segura mantiene los datos privados en tu jurisdicción, detrás de control de acceso, guardrails y monitoreo de inyección de prompts.
+
+00:01:22.450 --> 00:01:35.030
+También acelera el negocio: los agentes Liz y MCP ayudan a operar, los blueprints acortan el tiempo hasta el valor, y las GPU compartidas se mantienen ocupadas.
+
+00:01:35.030 --> 00:01:44.380
+Dos DGX Spark sirviendo un modelo grande procesaron aquí unos setenta y cinco millones de tokens en cuatro semanas.
+
+00:01:44.380 --> 00:01:55.530
+Para el costo, usa tus propias cifras. El gasto por token crece con cada solicitud, mientras que la capacidad propia es un costo mensual fijo.
+
+00:01:55.530 --> 00:02:06.160
+Este ejemplo asume doscientos desarrolladores y dos dólares por millón de tokens. Después del punto de equilibrio, más uso agrega poco costo adicional.
+
+00:02:06.160 --> 00:02:18.130
+La ruta de aprendizaje comienza con la plataforma, y luego construye clústeres de GPU, modelos, sitios de borde, seguridad y operaciones.
+
+00:02:18.130 --> 00:02:25.717
+Ese es el caso. A continuación, conoce los componentes de AI Factory.

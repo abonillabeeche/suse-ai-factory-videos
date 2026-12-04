@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.660
+El análisis de una tienda se detuvo, y nadie lo notó durante un día. Una vista de flota de cada GPU de borde y cámara lo resuelve.
+
+00:00:11.660 --> 00:00:17.760
+Configura el intervalo en los últimos quince minutos para ver lo que está pasando ahora.
+
+00:00:30.840 --> 00:00:40.230
+Un solo dashboard cubre todas las tiendas. Cuatro cajas de tienda reportan, con sus streams de cámara en vivo y las personas que cuentan.
+
+00:00:40.230 --> 00:00:56.890
+GPU utilisation lista los aceleradores de borde. La AMD Radeon de la tienda 0042 está ocupada analizando sus tres cámaras, junto a las GPU DGX Spark GB10 y los nodos de cámara Jetson Orin.
+
+00:00:56.890 --> 00:01:06.030
+La tasa de fotogramas del detector muestra cada tienda analizando sus feeds de cámara a un ritmo constante.
+
+00:01:06.030 --> 00:01:09.330
+Más tarde, actualiza el dashboard.
+
+00:01:19.380 --> 00:01:23.710
+Minutos después, falta un stream de cámara en el conteo.
+
+00:01:23.710 --> 00:01:33.050
+La tasa de fotogramas del detector de una tienda cayó a cero. La aplicación sigue en ejecución, pero no tiene video que procesar.
+
+00:01:33.050 --> 00:01:38.750
+Desplázate hacia abajo hasta el panel de cámaras para ver de qué tienda se trata.
+
+00:01:40.810 --> 00:01:49.950
+El panel de cámaras muestra la tienda, 0203. Su stream cayó a cero.
+
+00:02:07.240 --> 00:02:14.260
+Cuando la cámara vuelve, el stream de la tienda 0203 regresa a uno.
+
+00:02:14.260 --> 00:02:22.920
+La temperatura de la GPU se mantiene en su rango normal en todas las cajas, así que el hardware nunca fue el problema.
+
+00:02:22.920 --> 00:02:35.406
+Cada GPU y cámara de tienda en una sola vista, para que un fallo silencioso aparezca en minutos. A continuación, una tienda sigue funcionando sin conexión.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.610
+¿Y si el sandbox del propio agente tiene un hueco? Añade Security como una segunda capa independiente y mira qué detiene cada una.
+
+00:00:09.610 --> 00:00:18.350
+La capa uno es el sandbox del agente. La capa dos es Security, aplicada por la plataforma, fuera del control del agente.
+
+00:00:18.350 --> 00:00:27.640
+La política del sandbox lista los archivos que el agente puede leer y el único host al que puede llamar, la puerta de enlace del modelo.
+
+00:00:27.640 --> 00:00:33.100
+Leer un archivo de contraseñas fuera de la política falla con permission denied.
+
+00:00:33.100 --> 00:00:38.710
+Una descarga desde un host fuera de la política tampoco puede conectarse.
+
+00:00:38.710 --> 00:00:46.420
+Cada decisión de red queda en un log de auditoría: las llamadas permitidas a la gateway y la conexión denegada.
+
+00:00:46.420 --> 00:00:57.080
+El policy advisor redacta una regla a partir de la denegación y espera a que una persona la apruebe o la rechace.
+
+00:00:57.080 --> 00:01:05.850
+Ahora un hueco. Alguien amplía la política, de modo que curl puede alcanzar un sitio web externo.
+
+00:01:05.850 --> 00:01:15.240
+Un prompt pide al agente subir el archivo de log allí. El sandbox lo permite, pero la subida aun así falla.
+
+00:01:17.350 --> 00:01:23.450
+En Notifications, selecciona Security Events para ver por qué.
+
+00:01:23.450 --> 00:01:30.860
+Security bloqueó la conexión, porque sus reglas de red solo permiten la gateway del modelo.
+
+00:01:30.860 --> 00:01:40.280
+Los procesos desconocidos se detienen de la misma manera. Netcat no está en el perfil del agente, así que nunca se ejecuta.
+
+00:01:40.280 --> 00:01:51.580
+El sandbox contiene la intención del agente, y Security la aplica. Dos capas independientes dejan dos rastros de auditoría.
+
+00:01:51.580 --> 00:02:01.720
+Dos capas significan que un error no es una brecha. A continuación, escaneas imágenes de IA en busca de vulnerabilidades.

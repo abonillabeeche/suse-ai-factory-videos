@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.390
+Deja que Liz proponga cambios y mantén la última palabra. Pide dos ediciones, lee la propuesta, recházala y luego aprueba una más pequeña.
+
+00:00:11.390 --> 00:00:19.810
+En harvester-ai, filtra los deployments por demo-web, un pequeño front end web con dos réplicas.
+
+00:00:19.810 --> 00:00:26.960
+Selecciona Ask Liz en el encabezado para abrir el asistente junto a la lista de deployments.
+
+00:00:26.960 --> 00:00:37.490
+Pide a Liz dos cambios en una sola solicitud: más réplicas y una etiqueta nueva.
+
+00:00:37.490 --> 00:00:45.590
+Antes de que ocurra nada, Liz muestra el cambio exacto que quiere hacer, aquí réplicas en cuatro, y espera.
+
+00:00:45.590 --> 00:00:53.300
+Supón que cuatro réplicas son demasiadas hoy. Selecciona Cancel para rechazar la solicitud.
+
+00:00:53.300 --> 00:01:01.800
+Pide solo la etiqueta y conserva dos réplicas. Liz redacta un cambio más pequeño.
+
+00:01:01.800 --> 00:01:08.030
+Esta vez la propuesta solo añade la etiqueta. El número de réplicas queda como está.
+
+00:01:08.030 --> 00:01:14.960
+Esta es la correcta, así que selecciona Confirm y deja que Liz la aplique.
+
+00:01:14.960 --> 00:01:20.660
+Abre demo-web para verificar el resultado en el clúster.
+
+00:01:20.660 --> 00:01:29.510
+El deployment lleva la nueva etiqueta tier frontend y sigue ejecutando dos réplicas, exactamente como se aprobó.
+
+00:01:29.510 --> 00:01:37.060
+En el registro de auditoría de Rancher, busca demo-web para encontrar el cambio que hizo Liz.
+
+00:01:37.060 --> 00:01:45.080
+El cambio queda registrado bajo tu usuario, como cualquier cambio que hagas tú mismo.
+
+00:01:45.080 --> 00:01:55.789
+Liz redacta, tú decides, y el registro de auditoría muestra quién aprobó qué. A continuación, le pides a Liz que cree un clúster.

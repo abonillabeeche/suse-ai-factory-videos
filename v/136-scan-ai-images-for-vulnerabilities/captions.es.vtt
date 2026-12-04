@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.760
+Sabe qué imágenes de IA son vulnerables antes de que lleguen a producción. Escanea imágenes de model-serving y mapea los hallazgos a las cargas de trabajo en ejecución.
+
+00:00:12.760 --> 00:00:22.910
+El escáner de vulnerabilidades vigila los registros de donde provienen tus imágenes de IA: Application Collection y el NGC de NVIDIA.
+
+00:00:22.910 --> 00:00:33.120
+Selecciona el registro de Application Collection. Lista las imágenes de Ollama y Open WebUI, dos aplicaciones de model-serving.
+
+00:00:33.120 --> 00:00:42.560
+Selecciona Start scan para escanear ambas imágenes de nuevo con los datos de vulnerabilidades más recientes.
+
+00:00:42.560 --> 00:00:51.490
+El escáner crea una lista de materiales de software para cada imagen y compara cada paquete con los datos de vulnerabilidades.
+
+00:00:51.490 --> 00:01:00.950
+Cada imagen muestra sus hallazgos críticos, altos, medios y bajos, su registro, y si alguna carga de trabajo en ejecución la usa.
+
+00:01:00.950 --> 00:01:06.520
+Selecciona la imagen de Open WebUI para ver qué se encontró.
+
+00:01:06.520 --> 00:01:16.260
+Los hallazgos más severos aparecen primero. Aquí, dos críticos están en un paquete de Python, Chroma D B.
+
+00:01:16.260 --> 00:01:23.030
+La tabla lista cada paquete y versión afectados, y si existe una versión corregida.
+
+00:01:23.030 --> 00:01:34.820
+Para la imagen del GPU Operator, selecciona la pestaña Workloads. Responde la pregunta real del operador: qué cargas de trabajo en ejecución la usan.
+
+00:01:34.820 --> 00:01:44.270
+Estas cargas de trabajo del GPU Operator en el clúster ejecutan la imagen, así que heredan sus hallazgos.
+
+00:01:44.270 --> 00:01:54.340
+Los VEX hubs de Rancher y Aqua Security marcan los hallazgos que no aplican, para que la lista siga siendo accionable.
+
+00:01:54.340 --> 00:02:04.784
+Ya sabes qué imágenes de IA necesitan atención y dónde se ejecutan. Más adelante, Liz responde la misma pregunta en lenguaje natural.

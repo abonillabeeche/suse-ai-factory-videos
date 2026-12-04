@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.740
+Una DGX Spark en la trastienda se convierte en el servidor de IA de la tienda cero uno cero siete, gestionada con las mismas etiquetas que las demás tiendas.
+
+00:00:12.740 --> 00:00:20.320
+Este clúster se ejecuta en dispositivos DGX Spark y Jetson y ya está registrado en Rancher.
+
+00:00:20.320 --> 00:00:30.210
+Los clústeres de tiendas solo con CPU, como demo-store-0202, están en la misma lista que los clústeres de K3s.
+
+00:00:30.210 --> 00:00:37.030
+Abre el clúster Spark. Lleva las mismas etiquetas de tienda que las demás tiendas.
+
+00:00:37.030 --> 00:00:45.240
+Tienda número cero uno cero siete, región east, y acelerador nvidia en lugar de none.
+
+00:00:45.240 --> 00:00:53.850
+Spark one es un nodo worker en este clúster, una de las dos DGX Spark que sirven los modelos grandes.
+
+00:00:53.850 --> 00:01:03.260
+El GPU Operator mantiene el stack de drivers y el device plugin en los dispositivos, gestionado como cualquier aplicación.
+
+00:01:03.260 --> 00:01:14.700
+Fleet ve el Spark con sus etiquetas de tienda, junto a las tiendas solo con CPU, listo para despliegues que seleccionan por etiqueta.
+
+00:01:14.700 --> 00:01:25.137
+Tiendas con NVIDIA y tiendas solo con CPU, un solo modelo de gestión. A continuación, las cargas de trabajo de edge obtienen la GPU.

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.850
+Cada minuto que un camión espera en el muelle cuesta dinero, y una zona de carga vacía debería seguir vacía. El equipo de borde vigila ambas cosas, justo en el almacén.
+
+00:00:11.850 --> 00:00:19.630
+Un camión llegó al muelle uno. Un detector en el equipo encuentra el camión y lee su placa de demo.
+
+00:00:19.630 --> 00:00:26.770
+El tablero del muelle compara la placa con el horario de hoy e inicia el temporizador de permanencia.
+
+00:00:26.770 --> 00:00:35.070
+El camión en el muelle dos lleva ahí más del límite de demo de cinco minutos, así que se marca como inactivo demasiado tiempo.
+
+00:00:35.070 --> 00:00:43.230
+Los camiones que se fueron conservan su llegada, salida y tiempo de permanencia. Una placa no estaba en el horario de hoy.
+
+00:00:43.230 --> 00:00:51.730
+Adentro, la cámara vigila la zona de carga en las puertas cinco y seis, donde no hay carga reservada en este momento.
+
+00:00:51.730 --> 00:00:59.550
+Las personas en la zona sin reserva crean un elemento de revisión con una captura para que un supervisor lo verifique.
+
+00:00:59.550 --> 00:01:08.330
+Haz clic en Shift report, y un modelo de lenguaje privado en el laboratorio resume los eventos.
+
+00:01:08.330 --> 00:01:16.750
+Lista los camiones en los muelles, los tiempos de permanencia, las placas fuera del horario y los elementos de revisión.
+
+00:01:16.750 --> 00:01:27.000
+La detección, la lectura de placas y las reglas se ejecutan en la GPU Radeon del equipo, y a la nube solo se envían los números.
+
+00:01:27.000 --> 00:01:37.100
+En Rancher, Fleet entrega la aplicación del muelle al equipo del almacén, y su bundle está activo en un clúster.
+
+00:01:37.100 --> 00:01:42.610
+En Observability, el dashboard del sitio muestra los últimos quince minutos.
+
+00:01:52.390 --> 00:01:58.710
+Este mosaico cuenta los camiones que superan el límite de inactividad en este momento.
+
+00:01:58.710 --> 00:02:07.510
+El tiempo de permanencia por muelle sube mientras un camión espera. La línea roja marca el límite de demo de cinco minutos.
+
+00:02:07.510 --> 00:02:14.410
+Y las personas en la zona de carga muestran cuándo llegaron los elementos de revisión.
+
+00:02:14.410 --> 00:02:32.515
+Placas, tiempo de permanencia y revisiones de la zona de carga, calculados en el sitio. Créditos de video: Pexels, Gustavo Fring, con placas de demo; NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético.

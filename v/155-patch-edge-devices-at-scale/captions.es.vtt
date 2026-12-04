@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.960
+Cientos de cajas de tiendas, cada una con algunos parches de retraso. Actualiza Kubernetes desde Rancher y parchea el sistema operativo desde Multi-Linux Manager, una ola a la vez.
+
+00:00:13.960 --> 00:00:29.340
+Tres clústeres de tiendas ejecutan K3s. La primera ola, las tiendas 0201 y 0203, ya ejecuta la nueva versión; la tienda 0202 está una versión menor atrás.
+
+00:00:29.340 --> 00:00:38.160
+La tienda 0202 es la segunda ola. Abre su menú de acciones para editar la configuración del clúster.
+
+00:00:38.160 --> 00:00:44.530
+Selecciona Edit Config para abrir la configuración de la tienda en Rancher.
+
+00:00:44.530 --> 00:00:51.160
+Selecciona la nueva versión de K3s, la misma que ya ejecuta la primera ola.
+
+00:00:51.160 --> 00:01:00.870
+Selecciona Save. Rancher impulsa la actualización en la propia caja, un nodo a la vez.
+
+00:01:00.870 --> 00:01:07.720
+La tienda se actualiza en el lugar y vuelve a estar Active con la nueva versión de Kubernetes.
+
+00:01:07.720 --> 00:01:13.950
+En Multi-Linux Manager, las mismas cajas de tiendas están agrupadas por ola de despliegue.
+
+00:01:13.950 --> 00:01:18.530
+Selecciona la segunda ola para ver lo que necesita.
+
+00:01:18.530 --> 00:01:24.480
+Selecciona la pestaña Patches para listar los parches relevantes para este grupo.
+
+00:01:24.480 --> 00:01:32.160
+Hay once parches de seguridad pendientes, incluidos glibc, util-linux y el kernel de Linux.
+
+00:01:32.160 --> 00:01:38.660
+Selecciona Work With Group para actuar sobre todas las cajas de esta ola a la vez.
+
+00:01:38.660 --> 00:01:45.640
+Abre la pestaña Patches del System Set Manager para las cajas seleccionadas.
+
+00:01:45.640 --> 00:01:51.100
+Selecciona All para incluir todos los parches relevantes para la ola.
+
+00:01:51.100 --> 00:01:56.990
+Luego selecciona Apply Patches para revisarlos antes de programarlos.
+
+00:01:56.990 --> 00:02:05.730
+Los parches se ejecutan lo antes posible. Selecciona Confirm para programarlos para la ola.
+
+00:02:05.730 --> 00:02:12.870
+La acción de parcheo aparece como completada, con el resultado reportado por la caja de la tienda.
+
+00:02:12.870 --> 00:02:20.980
+La segunda ola ya no tiene parches relevantes, y la siguiente ola sigue el mismo camino.
+
+00:02:20.980 --> 00:02:33.803
+Actualizaciones de Kubernetes y del sistema operativo, en olas, desde dos consolas que ya usas. A continuación, un Jetson ejecuta analítica de video junto a la cámara.

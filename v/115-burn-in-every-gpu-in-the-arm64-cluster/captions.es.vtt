@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.000
+Antes de entregar un clúster de GPU a los usuarios, carga todas las GPU a la vez y compara los números. Un solo Job de Kubernetes lo hace.
+
+00:00:12.000 --> 00:00:19.140
+En demo-ai, abre la shell de kubectl para ver qué ofrece el clúster.
+
+00:00:19.140 --> 00:00:28.120
+Lista los nodos con su arquitectura, las GPU programables y el modelo de GPU.
+
+00:00:28.120 --> 00:00:35.790
+Tres workers Arm64, cada uno con una NVIDIA A2 en su host Ampere.
+
+00:00:35.790 --> 00:00:40.370
+Abre Import YAML para crear el Job de burn-in.
+
+00:00:40.370 --> 00:00:51.080
+Tres pods ejecutan el generador de carga de DCGM durante cuatro minutos. La antiafinidad evita que dos caigan en el mismo nodo.
+
+00:00:51.080 --> 00:00:55.740
+Selecciona Import para iniciar el Job.
+
+00:00:58.980 --> 00:01:05.870
+El scheduler colocó un pod en cada worker de GPU.
+
+00:01:05.870 --> 00:01:24.750
+Para cada pod, imprime su nodo, el rendimiento medido y la utilización, el consumo y la temperatura de nvidia-smi.
+
+00:01:24.750 --> 00:01:36.210
+Las tres A2 entregan aproximadamente el mismo rendimiento a plena carga y a su límite de consumo. Ninguna tarjeta destaca.
+
+00:01:36.210 --> 00:01:45.800
+Cuatro minutos después, el Job reporta tres de tres finalizaciones. Cada GPU pasó la prueba bajo carga.
+
+00:01:45.800 --> 00:01:55.560
+Ejecuta el mismo Job después de un mantenimiento o una actualización de drivers para detectar a tiempo una tarjeta débil.
+
+00:01:55.560 --> 00:02:05.650
+Las tres GPU quedaron probadas bajo carga. A continuación, conectas los nodos de GPU con redes RDMA.

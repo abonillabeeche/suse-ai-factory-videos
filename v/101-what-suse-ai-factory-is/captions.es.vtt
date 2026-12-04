@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.530
+¿Dónde se ejecuta realmente una carga de trabajo de IA, y quién la mantiene parcheada, observada y segura? Así lo responde AI Factory, capa por capa.
+
+00:00:13.530 --> 00:00:23.620
+Los proyectos de IA se estancan entre el prototipo y la producción porque las GPU, los modelos y las aplicaciones viven en silos distintos.
+
+00:00:23.620 --> 00:00:33.650
+En la base hay un Linux y un Kubernetes con soporte, en x86 o Arm, en el centro de datos o en el borde.
+
+00:00:33.650 --> 00:00:43.160
+Rancher gestiona todos los clústeres desde un solo lugar y usa Fleet para entregar la misma configuración en todas partes.
+
+00:00:43.160 --> 00:00:54.700
+La Application Collection proporciona aplicaciones de IA firmadas y curadas, como vLLM, Ollama, Open WebUI y Milvus.
+
+00:00:54.700 --> 00:01:04.650
+AI Factory añade un catálogo de aplicaciones y blueprints: paquetes probados que instalas en un clúster de GPU en un solo paso.
+
+00:01:04.650 --> 00:01:15.070
+Observability vigila las GPU, los modelos y los tokens. Security aprende el comportamiento normal y bloquea todo lo nuevo.
+
+00:01:15.070 --> 00:01:25.820
+La edición NVIDIA añade microservicios NIM, NeMo y blueprints de NVIDIA desde NGC, con soporte a través de un solo proveedor.
+
+00:01:25.820 --> 00:01:37.370
+La misma plataforma también usa IA para gestionarse: Liz y los servidores MCP ayudan a los operadores a diagnosticar y hacer cambios de forma segura.
+
+00:01:37.370 --> 00:01:48.460
+Los siguientes videos construyen este stack de verdad, desde un clúster de GPU hasta un agente que lo opera.
+
+00:01:48.460 --> 00:01:57.780
+Ese es el mapa. A continuación, conectas AI Factory en Rancher a sus fuentes de aplicaciones.

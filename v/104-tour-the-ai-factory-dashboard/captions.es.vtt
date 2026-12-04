@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.630
+Tus equipos ejecutan chatbots y endpoints de inferencia en clústeres de GPU. El dashboard de AI Factory lo muestra todo, junto con su estado de salud, desde un solo lugar.
+
+00:00:14.630 --> 00:00:25.420
+Overview cuenta las cargas de trabajo de IA en cada clúster gestionado, cuántas están en ejecución o tienen problemas, y los blueprints activos.
+
+00:00:25.420 --> 00:00:35.010
+Recent Workloads enumera cada instalación con su clúster. El chatbot RAG y el endpoint de inferencia se ejecutan en demo-ai.
+
+00:00:35.010 --> 00:00:44.120
+Un banner señala los repositorios de charts que requieren atención, en este caso uno deshabilitado, con un enlace a Settings.
+
+00:00:44.120 --> 00:00:48.300
+Abre Blueprints para ver qué puedes instalar.
+
+00:00:48.300 --> 00:00:59.010
+Los Blueprints son paquetes probados de charts, como este chatbot con vLLM, la base de datos vectorial Milvus y Open WebUI.
+
+00:00:59.010 --> 00:01:04.080
+Abre Workloads para ver qué está instalado y dónde.
+
+00:01:04.080 --> 00:01:13.030
+Cada fila es una instalación en un clúster, con su estado, el chart o blueprint de origen, el método de entrega y la versión.
+
+00:01:13.030 --> 00:01:16.810
+Selecciona Manage en demo-rag.
+
+00:01:16.810 --> 00:01:25.470
+El asistente de instalación se abre de nuevo con el nombre y el namespace guardados, listo para un cambio o una actualización.
+
+00:01:29.650 --> 00:01:38.210
+El paso de configuración muestra los valores de cada componente, listos para editar antes de aplicar un cambio.
+
+00:01:38.210 --> 00:01:42.740
+Selecciona Cancel, ya que hoy no hay nada que cambiar.
+
+00:01:42.740 --> 00:01:54.170
+Settings guarda el registro y las conexiones Git que usa cada instalación. Las credenciales permanecen en secrets de Kubernetes.
+
+00:01:54.170 --> 00:02:06.464
+Overview, Blueprints, Workloads y Settings te dan una vista completa de todo tu entorno de IA. A continuación, exploras el catálogo de aplicaciones de IA.

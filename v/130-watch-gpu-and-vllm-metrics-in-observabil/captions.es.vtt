@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.100
+La latencia se duplica y los usuarios se quejan. ¿Es la GPU, el servidor de modelos o el gateway? Las vistas de IA de Observability lo responden en unos pocos clics.
+
+00:00:15.100 --> 00:00:28.050
+El AI StackPack encuentra el stack de IA en el clúster DGX Spark, el motor vLLM, sus modelos y el gateway LiteLLM.
+
+00:00:28.050 --> 00:00:33.450
+Haz clic en Topology para ver cómo se conectan las piezas.
+
+00:00:33.450 --> 00:00:43.160
+El gateway y el servidor vLLM están frente a los tres modelos que sirven, cada uno con su propio estado de salud.
+
+00:00:43.160 --> 00:00:53.610
+La vista GPU Nodes lista ambos nodos DGX Spark, con su GPU GB10, driver, temperatura y potencia.
+
+00:00:53.610 --> 00:01:05.260
+El componente vLLM añade métricas de servicio de modelos, latencia de extremo a extremo, tiempo hasta el primer token y tiempo por token de salida.
+
+00:01:05.260 --> 00:01:15.910
+Un dashboard curado lo pone en una sola pantalla: la GPU más ocupada, tokens por segundo, solicitudes en vuelo y potencia de GPU.
+
+00:01:15.910 --> 00:01:22.890
+La utilización salta a más del noventa por ciento mientras el modelo genera, y la temperatura la sigue.
+
+00:01:22.890 --> 00:01:29.700
+Los tokens por segundo, divididos por modelo, muestran qué modelo está usando la GPU.
+
+00:01:29.700 --> 00:01:35.080
+Desplázate hacia abajo hasta los paneles del scheduler y de latencia.
+
+00:01:37.060 --> 00:01:47.020
+Cuando llega la carga, las solicitudes en ejecución y la caché de key value suben juntas, y el tiempo hasta el primer token las sigue.
+
+00:01:47.020 --> 00:01:56.270
+El gateway LiteLLM muestra las solicitudes que enruta a cada modelo, así ves de dónde viene el tráfico.
+
+00:01:56.270 --> 00:02:07.310
+Los monitores integrados convierten estas señales en estados de salud, como una latencia de extremo a extremo alta o un primer token lento para un modelo.
+
+00:02:07.310 --> 00:02:19.848
+Las métricas de GPU, servidor de modelos y gateway ahora cuentan una sola historia. A continuación, rastreas tokens, latencia y costo por modelo y por aplicación.

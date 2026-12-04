@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.800
+Elegir software de IA suele significar rastrear registros y READMEs. El catálogo de AI Factory reúne aplicaciones de IA curadas y charts de NVIDIA en una sola página.
+
+00:00:14.800 --> 00:00:25.520
+La página Apps lista todos los componentes de IA que AI Factory puede instalar, desde servidores de modelos hasta bases de datos vectoriales.
+
+00:00:25.520 --> 00:00:34.070
+Filtra por library. La primera library proviene de la Application Collection, con imágenes y SBOM firmados.
+
+00:00:35.750 --> 00:00:45.860
+Busca vLLM. Aparecen dos entradas: el servidor individual y el stack de producción con enrutamiento de LMCache.
+
+00:00:45.860 --> 00:00:56.260
+Selecciona vLLM para abrir su asistente de instalación, con información básica, clúster de destino, configuración y revisión.
+
+00:00:56.260 --> 00:01:05.930
+Las versiones provienen directamente del repositorio de charts de la Application Collection. Nada se instala hasta que terminas el asistente.
+
+00:01:05.930 --> 00:01:10.910
+Selecciona Cancel para volver al catálogo sin instalar nada.
+
+00:01:10.910 --> 00:01:19.340
+Milvus, la base de datos vectorial para recuperación, está en el mismo catálogo con las mismas credenciales de descarga.
+
+00:01:19.340 --> 00:01:28.290
+Cambia a la library de NVIDIA, con microservicios NIM, NeMo, Riva y los operadores de GPU y de red de NGC.
+
+00:01:29.970 --> 00:01:40.960
+NVIDIA NIM for LLMs sirve modelos de lenguaje grandes como microservicios optimizados, listos para instalar como cualquier otra aplicación.
+
+00:01:40.960 --> 00:01:50.900
+Las piezas de infraestructura también viven aquí. El GPU Operator es lo primero que recibe un clúster de GPU nuevo.
+
+00:01:50.900 --> 00:01:57.160
+Se instala mediante el mismo asistente, en cualquier clúster que Rancher gestione.
+
+00:01:58.830 --> 00:02:09.720
+Un catálogo, dos libraries y el mismo asistente de instalación para cada aplicación en cualquier clúster gestionado.
+
+00:02:09.720 --> 00:02:18.180
+Ya sabes dónde vive cada componente de IA. A continuación, recorres el panel que rastrea qué está instalado y dónde.

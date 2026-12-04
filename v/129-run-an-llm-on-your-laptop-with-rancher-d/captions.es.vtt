@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.690
+¿Por qué esperar a un clúster de GPU para probar una idea? Ejecuta un modelo en tu laptop con Rancher Desktop y luego envía el mismo chart a un clúster de GPU.
+
+00:00:11.690 --> 00:00:19.910
+Rancher Desktop ejecuta un clúster de Kubernetes de un nodo en la laptop, aquí en un Mac Arm64.
+
+00:00:19.910 --> 00:00:29.260
+Los valores para la laptop son breves. Nombran un pull secret y un modelo Qwen de quinientos millones de parámetros.
+
+00:00:29.260 --> 00:00:37.820
+Helm instala Ollama desde la Application Collection, el mismo chart firmado y la misma imagen que se usan en producción.
+
+00:00:37.820 --> 00:00:42.530
+Momentos después, el pod de Ollama está en ejecución.
+
+00:00:42.530 --> 00:00:51.830
+Hazle una pregunta al modelo. Es pequeño y corre en la CPU, suficiente para probar prompts y conectar una aplicación.
+
+00:00:51.830 --> 00:01:01.890
+Para el clúster de GPU, solo cambian los valores: una GPU, el modelo de siete mil millones de parámetros y un volumen para sus pesos.
+
+00:01:01.890 --> 00:01:08.180
+En AI Factory, encuentra el mismo chart de Ollama en el catálogo.
+
+00:01:08.180 --> 00:01:13.630
+Haz clic en su mosaico para abrir el asistente de instalación.
+
+00:01:13.630 --> 00:01:17.650
+Conserva el mismo nombre de release, demo-ollama,
+
+00:01:17.650 --> 00:01:19.990
+y el mismo namespace.
+
+00:01:21.990 --> 00:01:25.360
+Desmarca el clúster preseleccionado,
+
+00:01:25.360 --> 00:01:30.020
+y haz clic en demo-ai, el clúster de GPU.
+
+00:01:32.110 --> 00:01:39.730
+Pega los valores de producción. AI Factory añade el pull secret en el clúster de destino por sí mismo.
+
+00:01:41.770 --> 00:01:48.140
+Haz clic en Install. Fleet entrega el chart a demo-ai.
+
+00:01:51.430 --> 00:01:56.720
+En demo-ai, abre la shell de kubectl.
+
+00:01:56.720 --> 00:02:06.360
+Hazle al modelo más grande la misma pregunta y luego verifica dónde se ejecuta.
+
+00:02:06.360 --> 00:02:15.240
+El mismo chart ahora sirve el modelo de siete mil millones de parámetros, al cien por ciento en la GPU.
+
+00:02:15.240 --> 00:02:26.926
+Haz el prototipo en la laptop y luego envía el mismo chart al clúster de GPU. A continuación, observas las métricas de GPU y del modelo en Observability.

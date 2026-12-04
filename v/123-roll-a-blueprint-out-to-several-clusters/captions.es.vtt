@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.300
+Un equipo ejecuta un clúster de GPU, el sitio de recuperación solo tiene CPU, y ambos necesitan el mismo servicio de modelo. Instálalo una vez y deja que Fleet lo entregue a cada clúster.
+
+00:00:14.300 --> 00:00:22.330
+En AI Factory, busca Ollama en el catálogo, un servidor ligero para modelos abiertos.
+
+00:00:22.330 --> 00:00:27.400
+Selecciona su mosaico para abrir el asistente de instalación.
+
+00:00:27.400 --> 00:00:32.350
+Nombra la instancia demo-ollama y conserva la última versión del chart.
+
+00:00:32.350 --> 00:00:36.210
+Va al namespace demo en todos los destinos.
+
+00:00:38.390 --> 00:00:45.510
+Desmarca el clúster preseleccionado. Luego selecciona dos destinos en lugar de uno.
+
+00:00:45.510 --> 00:00:51.540
+Primero demo-ai, el clúster Arm64 con GPU NVIDIA,
+
+00:00:51.540 --> 00:00:58.570
+y luego disaster-recovery, un clúster x86 en el sitio de recuperación solo con CPU.
+
+00:01:00.650 --> 00:01:09.510
+Usa valores que sirvan para ambos clústeres. Un modelo Qwen de mil quinientos millones de parámetros funciona bien en CPU.
+
+00:01:11.570 --> 00:01:21.940
+Revisa ambos destinos y selecciona Install. AI Factory crea una carga de trabajo por clúster, y Fleet entrega cada una.
+
+00:01:26.850 --> 00:01:35.380
+Workloads muestra dos entradas para la única instalación, una por clúster, y ambas están en ejecución.
+
+00:01:35.380 --> 00:01:45.220
+En Continuous Delivery, cada carga de trabajo es una operación Helm de Fleet, y cada una reporta su clúster listo.
+
+00:01:45.220 --> 00:01:50.660
+Abre la shell de kubectl en demo-ai.
+
+00:01:50.660 --> 00:01:59.170
+Hazle una pregunta al modelo e imprime la arquitectura de CPU del nodo donde se ejecuta.
+
+00:01:59.170 --> 00:02:04.660
+En demo-ai, el modelo responde desde un nodo Arm64.
+
+00:02:04.660 --> 00:02:10.870
+Ahora abre la shell de kubectl en el clúster disaster-recovery.
+
+00:02:10.870 --> 00:02:19.450
+Ejecuta el mismo comando allí.
+
+00:02:19.450 --> 00:02:28.730
+El mismo chart y modelo responden desde un nodo x86, con la imagen multiarquitectura del mismo registro.
+
+00:02:28.730 --> 00:02:44.436
+Una instalación, dos clústeres, dos arquitecturas, cada uno con su propia carga de trabajo que puedes gestionar. A continuación, recorres el dashboard de AI Factory que hace seguimiento de todo.

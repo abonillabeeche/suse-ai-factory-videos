@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.410
+Permite que un agente de IA hable con su modelo y nada más. Security aprende sus conexiones, las convierte en reglas y bloquea todo lo que quede fuera de ellas.
+
+00:00:14.490 --> 00:00:19.160
+En Security, abre Policy y luego Groups.
+
+00:00:19.160 --> 00:00:26.070
+Filtra los grupos por el namespace openshell, donde se ejecuta el sandbox del agente.
+
+00:00:26.070 --> 00:00:34.060
+Cada conexión que hace el agente sale de su sandbox a través del supervisor de OpenShell. Selecciona ese grupo.
+
+00:00:34.060 --> 00:00:39.560
+Selecciona Network Rules para ver las conexiones que Security permite.
+
+00:00:39.560 --> 00:00:48.270
+El modo Discover aprendió las conexiones del supervisor, y una regla permite el gateway del modelo en el puerto 4000.
+
+00:00:50.320 --> 00:00:58.900
+Selecciona Switch Mode y establece el modo de red en Protect. Ahora solo se permiten las conexiones de estas reglas.
+
+00:01:03.800 --> 00:01:11.580
+El trabajo normal sigue funcionando. El agente alcanza su modelo y responde.
+
+00:01:11.580 --> 00:01:21.230
+Ahora un prompt le dice al agente que suba el archivo de log a un sitio web externo. La carga falla y el archivo nunca se envía.
+
+00:01:23.280 --> 00:01:29.780
+En Notifications, selecciona Security Events para ver qué ocurrió.
+
+00:01:29.780 --> 00:01:40.660
+Security denegó la conexión del supervisor del sandbox a httpbin.org y registró a dónde intentó ir el agente.
+
+00:01:40.660 --> 00:01:50.528
+El agente alcanza su modelo y nada más. A continuación, combinas el sandbox y Security en dos capas independientes.

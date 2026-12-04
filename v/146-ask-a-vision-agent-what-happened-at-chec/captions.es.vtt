@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.370
+¿Qué pasó en la caja uno entre las dos y las dos trece? Pregunta al agente de visión de la tienda y obtén una línea de tiempo en lugar de revisar el video.
+
+00:00:11.370 --> 00:00:20.460
+El equipo de la tienda ejecuta un agente de visión con un modelo de visión abierto, junto a las grabaciones de las cámaras de la tienda.
+
+00:00:20.460 --> 00:00:26.770
+El gerente pregunta en palabras simples sobre una caja y una ventana de tiempo.
+
+00:00:29.170 --> 00:00:38.940
+El agente toma muestras de fotogramas de la grabación de esa cámara y le pide al modelo de visión que describa cada uno.
+
+00:00:38.940 --> 00:00:44.870
+Construye una línea de tiempo, fotograma a fotograma, con la hora de cada uno.
+
+00:00:44.870 --> 00:00:48.950
+Luego resume qué pasó en la caja y cita las horas.
+
+00:00:48.950 --> 00:00:57.920
+Algunas entradas quedan marcadas para revisión, aquí una persona con equipo de emergencia. Selecciona una para ver el fotograma.
+
+00:00:57.920 --> 00:01:05.940
+Una persona revisa el fotograma. El agente describe lo que es visible y no adivina la intención de nadie.
+
+00:01:05.940 --> 00:01:14.890
+Haz una pregunta de seguimiento. El agente conserva el contexto y mira con más detalle los fotogramas posteriores al primer momento marcado.
+
+00:01:17.740 --> 00:01:24.750
+Informa lo que vio, con las horas de los fotogramas, para que una persona pueda verificarlo.
+
+00:01:24.750 --> 00:01:34.880
+En Rancher, el modelo de visión y el agente son dos cargas de trabajo en el clúster de la tienda, usando la GPU Radeon del equipo.
+
+00:01:34.880 --> 00:01:44.270
+Una política de red mantiene el tráfico dentro del namespace, así que el video y las preguntas nunca salen del equipo.
+
+00:01:44.270 --> 00:02:00.625
+Las grabaciones se convierten en respuestas dentro de la tienda, y las personas toman las decisiones. Crédito del video: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.290
+Incorpora la caja de IA de una tienda nueva a la gestión central. Crea la entrada del clúster en Rancher, ejecuta un comando en la caja y etiquétala.
+
+00:00:11.290 --> 00:00:18.560
+Esta caja de tienda ejecuta SLES 16.1 con un kernel actualizado,
+
+00:00:18.560 --> 00:00:22.050
+y un clúster K3s de un solo nodo.
+
+00:00:22.050 --> 00:00:30.020
+En Rancher, elige Import Existing y la opción genérica, que funciona con cualquier distribución de Kubernetes.
+
+00:00:30.020 --> 00:00:33.370
+Nombra el clúster con el nombre de la tienda,
+
+00:00:35.020 --> 00:00:42.610
+y añade etiquetas para el número de tienda, la región, el tipo de acelerador y el anillo de despliegue.
+
+00:01:00.980 --> 00:01:05.870
+Selecciona Create para añadir la entrada del clúster.
+
+00:01:05.870 --> 00:01:13.100
+Rancher genera un comando de registro para este clúster. Su token aparece oculto aquí.
+
+00:01:13.100 --> 00:01:21.920
+Ejecútalo una vez en la caja. Instala el agente de Rancher, que se conecta a Rancher de forma saliente.
+
+00:01:21.920 --> 00:01:27.200
+Pocos minutos después, la tienda muestra Active en Rancher.
+
+00:01:29.720 --> 00:01:33.670
+Abre los nodos del clúster de la tienda.
+
+00:01:35.670 --> 00:01:48.570
+Rancher muestra el nodo, su sistema operativo y su capacidad: treinta y dos núcleos y unos ciento veinticinco gibibytes de memoria, sin necesidad de SSH a partir de ahora.
+
+00:01:48.570 --> 00:02:02.970
+Sus etiquetas lo agrupan con las demás tiendas, así que Fleet puede dirigir aplicaciones a todas las tiendas, a una región o a una caja. Fleet ya desplegó la aplicación de la tienda en ella.
+
+00:02:02.970 --> 00:02:15.875
+La tienda 0042 ya está gestionada de forma central. A continuación, un DGX Spark se convierte en el servidor de IA de otra tienda.

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.300
+Mantén el video de las cámaras dentro de la tienda. Deja que la capa de seguridad aprenda la app de análisis y luego bloquea todo lo que no necesite.
+
+00:00:11.300 --> 00:00:20.070
+El clúster de la tienda ejecuta NeuVector. Ábrelo desde Rancher, con el inicio de sesión único de Rancher.
+
+00:00:21.720 --> 00:00:27.660
+Abre los grupos. NeuVector crea uno para cada carga de trabajo que ve.
+
+00:00:29.310 --> 00:00:35.570
+La app de análisis está en modo Discover, tanto para la red como para los procesos.
+
+00:00:37.620 --> 00:00:47.080
+Mientras se ejecutaba, NeuVector aprendió las conexiones de la app como reglas. Búsquedas de nombres y video del servidor de cámaras.
+
+00:00:49.130 --> 00:00:54.270
+También aprendió qué programas se ejecutan dentro del contenedor.
+
+00:00:54.270 --> 00:00:57.330
+Ahora cambia la app a Protect.
+
+00:00:58.960 --> 00:01:03.420
+Protect para las reglas de red y para los procesos.
+
+00:01:08.030 --> 00:01:12.320
+La app de análisis ahora se ejecuta en modo Protect.
+
+00:01:12.320 --> 00:01:18.290
+Ahora actúa como un atacante dentro del contenedor de análisis.
+
+00:01:18.290 --> 00:01:36.070
+El propio Python de la app intenta una conexión saliente inesperada, hacia un servidor fuera del clúster de la tienda.
+
+00:01:36.070 --> 00:01:40.170
+La conexión falla y el comando termina con un error.
+
+00:01:40.170 --> 00:01:50.240
+Luego intenta iniciar curl, un programa que la app nunca ejecutó.
+
+00:01:50.240 --> 00:01:55.890
+curl no está en la lista de procesos aprendidos, así que no puede iniciarse.
+
+00:02:01.540 --> 00:02:09.960
+Ambos intentos quedan registrados como eventos de seguridad. El proceso bloqueado, con su contenedor y su grupo,
+
+00:02:09.960 --> 00:02:15.620
+y la conexión saliente denegada, con su destino.
+
+00:02:15.620 --> 00:02:28.245
+El video de la tienda se queda en la tienda, y los pods de IA ejecutan solo lo que deben. A continuación, cortas la WAN de la tienda y observas cómo sigue funcionando.

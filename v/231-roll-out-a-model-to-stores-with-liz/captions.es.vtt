@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.650
+Un modelo de detección más nuevo llega primero a la tienda piloto, después de que apruebes el plan de Liz, y a las demás tiendas solo cuando tú lo digas.
+
+00:00:10.650 --> 00:00:21.670
+Tres clústeres de tiendas reciben la aplicación de analytics desde un solo bundle de Fleet. La tienda 0201 está en el anillo canary, las demás en main.
+
+00:00:21.670 --> 00:00:26.820
+Selecciona Ask Liz en el encabezado para abrir el panel de chat.
+
+00:00:26.820 --> 00:00:34.760
+Selecciona el agente de Rancher, que puede leer y modificar recursos de Rancher, incluidos los bundles de Fleet.
+
+00:00:36.400 --> 00:00:48.080
+Pide a Liz que despliegue el modelo v2 en las tiendas canary cambiando la versión del modelo en el destino canary del bundle.
+
+00:00:48.080 --> 00:00:54.700
+Liz muestra primero el cambio exacto, un valor en el destino canary, y espera la aprobación.
+
+00:00:54.700 --> 00:01:01.770
+Coincide con lo pedido, así que selecciona Confirm.
+
+00:01:01.770 --> 00:01:12.320
+Pregunta si los pods de analytics de la tienda piloto están en ejecución y listos después de la actualización.
+
+00:01:12.320 --> 00:01:19.320
+Liz revisa el clúster piloto e informa que el pod de analytics está en ejecución y listo.
+
+00:01:19.320 --> 00:01:27.740
+El propio panel de la tienda piloto lo confirma. Su aplicación de analytics ahora ejecuta la versión dos del modelo.
+
+00:01:27.740 --> 00:01:34.830
+Una tienda del anillo main todavía ejecuta la versión uno. Solo cambió la canary.
+
+00:01:34.830 --> 00:01:41.420
+La piloto se ve bien. Abre Liz de nuevo para promover el modelo.
+
+00:01:41.420 --> 00:01:56.360
+Pide a Liz que ponga la misma versión en el destino main, que cubre todas las demás tiendas.
+
+00:01:56.360 --> 00:02:02.430
+De nuevo Liz muestra primero su plan, ahora un valor en el destino main.
+
+00:02:02.430 --> 00:02:09.040
+Selecciona Confirm para aprobar la promoción.
+
+00:02:09.040 --> 00:02:17.650
+Fleet despliega el nuevo modelo en las tiendas restantes. Esta tienda del anillo main ahora también ejecuta la versión dos.
+
+00:02:17.650 --> 00:02:26.660
+En Continuous Delivery, el bundle está listo en los tres clústeres de tiendas con el nuevo modelo.
+
+00:02:26.660 --> 00:02:38.009
+Un despliegue escalonado, aprobado paso a paso, impulsado por reglas de GitOps. A continuación, Liz investiga una alerta de GPU de una tienda.

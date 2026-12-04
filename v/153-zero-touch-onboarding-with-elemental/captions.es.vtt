@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.490
+Una caja llega a una tienda nueva, alguien la conecta y se va. Elemental la registra, instala el sistema operativo y la une a Rancher en el primer arranque.
+
+00:00:12.490 --> 00:00:21.830
+En OS Management, un registration endpoint define cómo las cajas nuevas de las tiendas se identifican y qué etiquetas reciben.
+
+00:00:21.830 --> 00:00:28.340
+Selecciona demo-stores para ver qué recibe una caja nueva cuando se comunica con el servidor.
+
+00:00:28.340 --> 00:00:35.910
+Su configuración indica a cada caja que se instale en su primer disco y reinicie, sin intervención en el sitio.
+
+00:00:35.910 --> 00:00:45.240
+El medio de instalación creado para este endpoint se sube una sola vez. Cada caja nueva arranca la misma imagen.
+
+00:00:45.240 --> 00:00:54.540
+Aquí una máquina virtual hace el papel de la caja enviada a la tienda 0301. Su número de serie es 0301.
+
+00:00:54.540 --> 00:01:00.400
+Conectarla es todo lo que ocurre en la tienda. Abre el menú de acciones.
+
+00:01:00.400 --> 00:01:07.700
+Selecciona Start para encender la caja.
+
+00:01:07.700 --> 00:01:15.400
+En el primer arranque, la caja contacta a Rancher y se registra. Aparece en el inventario de máquinas.
+
+00:01:15.400 --> 00:01:19.670
+Selecciónala para ver las etiquetas que recibió.
+
+00:01:19.670 --> 00:01:28.810
+El número de tienda provino del número de serie de la caja. Region y accelerator provienen del endpoint.
+
+00:01:28.810 --> 00:01:40.110
+Una definición de clúster para la tienda 0301 reclama la máquina. Instala el sistema operativo y K3s, y pasa a Active.
+
+00:01:40.110 --> 00:01:48.590
+Como lleva las etiquetas de la tienda, Fleet despliega de inmediato la aplicación de análisis de la tienda.
+
+00:01:48.590 --> 00:02:01.510
+Conectar, encender, listo: la tienda 0301 ejecuta sus aplicaciones sin un técnico. A continuación, parcheas las cajas de todas las tiendas por oleadas.

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.800
+Un clúster de GPU, un modelo privado con tus documentos y un agente que ayuda a operar el clúster, vigilado por Observability y cercado por Security. Este es el ciclo completo.
+
+00:00:15.800 --> 00:00:26.570
+Todo empieza en Rancher. El clúster demo-ai se ejecuta en máquinas virtuales: un nodo de control plane y tres workers de GPU.
+
+00:00:26.570 --> 00:00:31.620
+Selecciona la shell de kubectl en demo-ai.
+
+00:00:31.620 --> 00:00:38.910
+Lista los nodos con sus GPU programables.
+
+00:00:38.910 --> 00:00:47.040
+El GPU Operator convirtió cada A2 en un recurso programable, una GPU por worker.
+
+00:00:47.040 --> 00:00:53.880
+En AI Factory Workloads, filtra las cargas de trabajo de demo-ai.
+
+00:00:53.880 --> 00:01:02.490
+Junto al GPU Operator hay un endpoint de inferencia y un chatbot con RAG, los tres en ejecución.
+
+00:01:02.490 --> 00:01:06.150
+Abre el chatbot e inicia sesión.
+
+00:01:10.560 --> 00:01:16.200
+Escribe un signo de número y selecciona los runbooks del equipo.
+
+00:01:17.840 --> 00:01:24.740
+Pregunta cómo restaurar una máquina virtual desde un backup sin tocar la original.
+
+00:01:24.740 --> 00:01:31.590
+El modelo en la A2 responde desde el runbook, paso a paso, y lista sus fuentes.
+
+00:01:31.590 --> 00:01:39.850
+Liz, el agente de Rancher, usa el proveedor personalizado, apuntado al gateway de modelos del laboratorio.
+
+00:01:39.850 --> 00:01:49.500
+Su modelo es GLM, servido en las propias GPU del laboratorio, así que las preguntas de operación también se quedan en el sitio.
+
+00:01:49.500 --> 00:01:56.890
+En harvester-ai, el pod demo-cart no está listo y se reinicia constantemente.
+
+00:01:58.940 --> 00:02:04.960
+Abre Liz y selecciona su agente de Observability.
+
+00:02:06.620 --> 00:02:18.160
+Pregunta por qué demo-cart se reinicia constantemente. El agente lee el estado de salud y los eventos de Observability.
+
+00:02:18.160 --> 00:02:26.070
+La causa raíz es la memoria. El contenedor de cart supera su límite, es eliminado y se reinicia.
+
+00:02:29.750 --> 00:02:38.810
+Cambia al agente de Rancher y pídele que suba el límite de memoria a doscientos cincuenta y seis megabytes.
+
+00:02:38.810 --> 00:02:42.830
+Liz muestra el cambio exacto y espera la aprobación.
+
+00:02:42.830 --> 00:02:48.590
+Selecciona Confirm para aplicarlo.
+
+00:02:50.540 --> 00:02:58.490
+Un nuevo pod demo-cart está en ejecución y se mantiene activo con el límite más alto.
+
+00:02:58.490 --> 00:03:07.700
+Observability vigila las GPU detrás del modelo, aquí las DGX Spark que sirven GLM.
+
+00:03:07.700 --> 00:03:14.310
+Los tokens por segundo, divididos por modelo, muestran cuánto trabaja cada modelo.
+
+00:03:16.390 --> 00:03:21.060
+En Security, abre Policy y luego Groups.
+
+00:03:23.070 --> 00:03:31.460
+Cada conexión que hace un agente sale de su sandbox a través de este grupo supervisor, que se ejecuta en modo Protect.
+
+00:03:33.120 --> 00:03:35.820
+Selecciona Network Rules.
+
+00:03:35.820 --> 00:03:45.070
+Solo estas conexiones están permitidas, incluido el gateway de modelos en el puerto cuatro mil. Todo lo demás está bloqueado.
+
+00:03:49.210 --> 00:03:57.770
+Cuando un agente intentó subir un archivo de registro a un sitio web externo, Security denegó la conexión y la registró.
+
+00:03:59.830 --> 00:04:09.390
+Aprovisionar, servir, operar, observar, proteger. Una plataforma, tu hardware, tus datos.
+
+00:04:09.390 --> 00:04:19.557
+Eso son las operaciones de IA autoalojadas, de principio a fin. Cada pieza tiene su propio video en la ruta de aprendizaje.

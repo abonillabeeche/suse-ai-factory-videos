@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.970
+¿Cómo evitas que un agente invente comandos? Dale el servidor MCP de documentación, y sus respuestas saldrán de las guías reales.
+
+00:00:10.970 --> 00:00:19.430
+En este servidor SLES 16.1, kit también inicia el servidor MCP de documentación.
+
+00:00:19.430 --> 00:00:27.280
+Sirve ochenta y ocho guías de producto, como snapper, systemd, el journal y las actualizaciones transaccionales.
+
+00:00:27.280 --> 00:00:34.840
+Pregunta cómo revertir el sistema después de una actualización fallida, y pide la guía y la sección.
+
+00:00:34.840 --> 00:00:41.540
+El agente busca en las guías. Performing system rollback está entre los primeros resultados.
+
+00:00:41.540 --> 00:00:46.360
+Luego lee ese capítulo, y los capítulos de snapper cercanos.
+
+00:00:46.360 --> 00:00:52.580
+La respuesta nombra la guía y el capítulo, Performing system rollback.
+
+00:00:52.580 --> 00:00:59.780
+Enumera el procedimiento documentado, con los comandos exactos de snapper y transactional-update.
+
+00:00:59.780 --> 00:01:07.710
+Pregunta qué es KSM. La herramienta de glosario devuelve la definición documentada, Kernel Same-page Merging.
+
+00:01:07.710 --> 00:01:12.730
+Pide un comando. El agente busca entre los comandos que aparecen en las guías.
+
+00:01:12.730 --> 00:01:19.810
+Devuelve journalctl con las opciones unit y boot, citado de la guía del journal.
+
+00:01:19.810 --> 00:01:28.190
+El mismo capítulo se puede navegar en la vista web del servidor, para quien quiera verificar la fuente.
+
+00:01:28.190 --> 00:01:40.410
+Respuestas fundamentadas que nombran la guía y la sección. A continuación, un agente de terminal controla Rancher a través del servidor MCP de Rancher.

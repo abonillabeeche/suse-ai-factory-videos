@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.050
+Cualquier agente que hable MCP puede trabajar con Rancher. Conecta uno en un servidor SLES, crea una carga de trabajo y observa cómo el RBAC de Rancher pone los límites.
+
+00:00:15.050 --> 00:00:24.320
+Kit en este servidor inicia el servidor MCP de Rancher en modo stdio. El token viene del entorno.
+
+00:00:24.320 --> 00:00:31.780
+En modo stdio, el servidor envía cada llamada de herramienta a Rancher con ese único token.
+
+00:00:31.780 --> 00:00:42.110
+Ofrece setenta y una herramientas, desde análisis de clústeres y uso de recursos hasta comprobaciones de Fleet y búsqueda en el audit log.
+
+00:00:42.110 --> 00:00:47.330
+Pregunta al agente quién eres en Rancher y qué clústeres puedes ver.
+
+00:00:47.330 --> 00:00:53.630
+El token pertenece a demo-agent, un usuario creado solo para este agente.
+
+00:00:53.630 --> 00:01:01.310
+Lista trece clústeres con su estado de salud. Un clúster de tienda se está eliminando, así que no está listo.
+
+00:01:01.310 --> 00:01:09.240
+Pide un Deployment en harvester-ai. El agente muestra el manifiesto planeado antes de cambiar nada.
+
+00:01:09.240 --> 00:01:16.450
+Tras la aprobación, crea demo-agent-web con dos réplicas de la imagen de nginx.
+
+00:01:16.450 --> 00:01:24.910
+En Rancher, demo-agent-web está activo en harvester-ai, en el namespace demo-agent.
+
+00:01:24.910 --> 00:01:29.380
+La tarjeta de estado muestra ambos pods en ejecución.
+
+00:01:29.380 --> 00:01:36.440
+Ahora pide el mismo Deployment en el namespace default de far-edge, y aprueba el plan.
+
+00:01:36.440 --> 00:01:45.140
+Rancher lo rechaza. Este usuario no puede crear Deployments en ese namespace, así que el agente tampoco puede.
+
+00:01:45.140 --> 00:01:52.090
+El agente informa del rechazo y sugiere pedir a un administrador un rol adecuado.
+
+00:01:52.090 --> 00:02:05.496
+Un servidor MCP, cualquier agente, y los mismos permisos de Rancher que el usuario detrás del token. A continuación, pregunta a Observability desde un agente.

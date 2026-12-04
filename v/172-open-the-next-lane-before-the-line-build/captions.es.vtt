@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.490
+¿Qué pasaría si un gerente supiera que se está formando una fila antes de que el primer cliente se rinda? Las tiendas pueden recuperar ese minuto.
+
+00:00:10.490 --> 00:00:18.960
+Las filas de las cajas crecen en minutos. Cuando alguien se da cuenta, los clientes ya dejaron sus canastas y se fueron.
+
+00:00:18.960 --> 00:00:29.270
+Según historias de socios de NVIDIA, la analítica en tiendas reduce los tiempos de fila en veintiocho por ciento y aumenta la satisfacción del cliente en un tercio.
+
+00:00:29.270 --> 00:00:37.620
+Una cámara sobre cada caja alimenta el store box, que cuenta a las personas en la zona de fila varias veces por segundo.
+
+00:00:37.620 --> 00:00:45.930
+Cuando el conteo supera el límite, la tienda envía a un colega a abrir el siguiente carril, antes de que se forme la fila.
+
+00:00:45.930 --> 00:00:56.800
+En este laboratorio, un store box con una GPU AMD Radeon cuenta a las personas en cada zona de fila, en vivo, desde tres cámaras.
+
+00:00:56.800 --> 00:01:06.480
+Observability grafica cada fila contra un límite de tres personas, y un solo dashboard cubre todas las tiendas.
+
+00:01:06.480 --> 00:01:15.700
+Usa tus propios números. Retener dos canastas al día a treinta y cinco dólares son unos veinticinco mil dólares por tienda cada año.
+
+00:01:15.700 --> 00:01:27.060
+Los videos de borde lo construyen paso a paso: conteo de filas, un dashboard para cada tienda y tiendas que siguen funcionando sin conexión.
+
+00:01:27.060 --> 00:01:34.375
+Empieza con un store box. A continuación, asistentes privados para cada empleado.

@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.760
+¿Puede un Jetson pequeño junto a las cámaras hacer el trabajo pesado de video? Ejecuta un pipeline de DeepStream en un AGX Orin, desplegado desde Rancher.
+
+00:00:12.760 --> 00:00:21.600
+El pipeline de DeepStream está desplegado en el clúster del Jetson y se mantiene en cero pods mientras no se necesita.
+
+00:00:21.600 --> 00:00:26.640
+Selecciona el botón más para escalar el pipeline a un pod.
+
+00:00:26.640 --> 00:00:36.850
+Kubernetes lo coloca en agx-orin-1, junto a las cámaras, ejecutando la imagen de contenedor de DeepStream de NVIDIA.
+
+00:00:36.850 --> 00:00:49.430
+Su config map lista dos cámaras de la tienda como entradas, el modelo de detección PeopleNet con precisión de ocho bits y un stream de salida RTSP.
+
+00:00:49.430 --> 00:00:56.490
+El stream de salida muestra a cada comprador encuadrado en tiempo real, en la caja y en los pasillos.
+
+00:00:56.490 --> 00:01:06.060
+La detección se ejecuta en cada cuadro de ambos streams, directamente en el Jetson junto a las cámaras, sin ningún servicio en la nube.
+
+00:01:06.060 --> 00:01:13.430
+Selecciona el botón de la shell de kubectl para leer el informe de rendimiento del pipeline.
+
+00:01:13.430 --> 00:01:18.090
+Su log imprime los cuadros por segundo de cada stream de cámara.
+
+00:01:18.090 --> 00:01:28.170
+Ambos streams mantienen sus quince cuadros por segundo completos, la cifra a vigilar antes de añadir más cámaras.
+
+00:01:28.170 --> 00:01:39.375
+La IA del lado de las cámaras se ejecuta en el Jetson y permanece bajo gestión central. A continuación, Liz encuentra tiendas que están sin conexión.

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.550
+¿Cuáles de tus despliegues de GitOps están fallando ahora mismo, y por qué? Pregúntale a Liz en lugar de revisar cada bundle a mano.
+
+00:00:10.550 --> 00:00:20.380
+Este repositorio de Git despliega dos aplicaciones en dos clústeres, harvester-ai y far-edge. Reporta Not Ready.
+
+00:00:20.380 --> 00:00:25.530
+Selecciona Ask Liz en el encabezado para abrir el panel de chat.
+
+00:00:25.530 --> 00:00:34.590
+Selecciona el agente Continuous Delivery. Sus herramientas leen repositorios de Git, bundles y sus despliegues.
+
+00:00:36.230 --> 00:00:45.370
+Pregunta qué repositorios de Git del workspace no están listos, en qué clústeres y por qué.
+
+00:00:45.370 --> 00:00:56.350
+Liz revisa cada repositorio. En demo-gitops, un Deployment, win-webserver, falla en ambos clústeres mientras todo lo demás está listo.
+
+00:00:56.350 --> 00:01:06.970
+La aplicación win-webserver está construida para nodos Windows, y ambos clústeres ejecutan solo Linux. Cierra el chat para corregir el destino.
+
+00:01:06.970 --> 00:01:13.000
+Abre el menú de acciones de demo-gitops y selecciona Edit Config.
+
+00:01:14.990 --> 00:01:22.900
+Selecciona Repository details. Cada ruta del repositorio se convierte en un bundle.
+
+00:01:22.900 --> 00:01:31.160
+Elimina la ruta multi-cluster windows-helm, para que estos clústeres Linux ya no reciban la aplicación de Windows.
+
+00:01:31.160 --> 00:01:34.950
+Ve al último paso y selecciona Save.
+
+00:01:37.960 --> 00:01:46.470
+Fleet elimina el bundle de Windows, y demo-gitops queda listo en ambos clústeres.
+
+00:01:46.470 --> 00:01:57.016
+El estado de GitOps en una pregunta, una corrección puntual y todos los bundles listos de nuevo. A continuación, Liz crea máquinas virtuales.

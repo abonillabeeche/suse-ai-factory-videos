@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.800
+¿Necesitas un dashboard pero no las consultas detrás de él? Descríbeselo al AI Assistant de Observability, y él construye uno a partir de métricas en vivo.
+
+00:00:13.800 --> 00:00:21.830
+Desde el namespace sock-shop, selecciona el ícono del AI Assistant en la barra superior.
+
+00:00:21.830 --> 00:00:34.040
+Describe el dashboard: tres paneles por servicio, tasa de solicitudes, porcentaje de errores y latencia, y las métricas a usar.
+
+00:00:34.040 --> 00:00:41.560
+Entre las llamadas a herramientas explica cada paso, como verificar que las consultas devuelvan datos en vivo.
+
+00:00:41.560 --> 00:00:49.180
+Su respuesta confirma que el dashboard fue creado y lista cada panel con la consulta detrás de él.
+
+00:00:49.180 --> 00:00:54.800
+Selecciona Close para guardar el asistente. El dashboard ya está guardado.
+
+00:00:54.800 --> 00:01:01.550
+Para abrir el dashboard, selecciona el menú principal en la esquina superior izquierda.
+
+00:01:01.550 --> 00:01:08.860
+Selecciona Dashboards. El nuevo dashboard aparece listado bajo My dashboards.
+
+00:01:08.860 --> 00:01:14.730
+Selecciona Sock Shop HTTP overview para abrirlo.
+
+00:01:14.730 --> 00:01:23.410
+La tasa de solicitudes muestra una línea por servicio. El ingress y el front-end llevan el mayor tráfico.
+
+00:01:23.410 --> 00:01:31.550
+El panel de errores muestra los errores de catalogue en aumento, con errores de front-end e ingress en la misma ventana.
+
+00:01:31.550 --> 00:01:39.490
+La latencia sube en la misma ventana. El servicio catalogue es el más lento, con unos pocos segundos.
+
+00:01:39.490 --> 00:01:51.368
+Un dashboard funcional a partir de una sola petición, listo para compartir o refinar. A continuación, el proyecto final reúne todas estas piezas.
