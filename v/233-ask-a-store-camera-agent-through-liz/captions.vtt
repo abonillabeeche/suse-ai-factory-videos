@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.810
+What happened at store forty-two, checkout one, this afternoon? Ask in Rancher, and a custom Liz agent asks the store's own vision model.
+
+00:00:08.810 --> 00:00:14.690
+A custom agent, Store Cameras, connects Liz to the vision agent that runs inside the store.
+
+00:00:14.690 --> 00:00:18.660
+Select Ask Liz in the header to open the chat panel.
+
+00:00:18.660 --> 00:00:22.920
+Select the Store Cameras agent for this question.
+
+00:00:24.550 --> 00:00:30.530
+Ask about one store, one camera and a time window.
+
+00:00:30.530 --> 00:00:36.520
+The store's vision model sampled the recording. Liz returns its timeline, with the moments flagged for review.
+
+00:00:36.520 --> 00:00:42.910
+Ask a follow-up about another camera, right now.
+
+00:00:42.910 --> 00:00:49.090
+The agent reads one frame from the camera's live stream in the store and describes it. Only text comes back.
+
+00:00:49.090 --> 00:00:58.140
+On the store cluster, the camera streams, the vision model, the agent and its MCP server all run on the store box.
+
+00:00:58.140 --> 00:01:09.041
+Headquarters asks, the store answers, and the video never leaves the store. Footage credit: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic.

@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.450
+A newer detection model reaches the pilot store first, after you approve Liz's plan, and the other stores only when you say so.
+
+00:00:08.450 --> 00:00:15.710
+Three store clusters get the analytics app from one Fleet bundle. Store 0201 is in the canary ring, the others in main.
+
+00:00:15.710 --> 00:00:19.630
+Select Ask Liz in the header to open the chat panel.
+
+00:00:19.630 --> 00:00:26.200
+Select the Rancher agent, which can read and change Rancher resources, including Fleet bundles.
+
+00:00:27.840 --> 00:00:39.520
+Ask Liz to roll model v2 to the canary stores by changing the model version in the bundle's canary target.
+
+00:00:39.520 --> 00:00:45.190
+Liz shows the exact change first, one value in the canary target, and waits for approval.
+
+00:00:45.190 --> 00:00:52.060
+It matches the request, so select Confirm.
+
+00:00:52.060 --> 00:01:02.600
+Ask whether the pilot store's analytics pods are running and ready after the update.
+
+00:01:02.600 --> 00:01:07.490
+Liz checks the pilot cluster and reports the analytics pod running and ready.
+
+00:01:07.490 --> 00:01:12.840
+The pilot store's own dashboard confirms it. Its analytics app now runs model version two.
+
+00:01:12.840 --> 00:01:16.970
+A main ring store still runs version one. Only the canary changed.
+
+00:01:16.970 --> 00:01:21.490
+The pilot looks good. Open Liz again to promote the model.
+
+00:01:21.490 --> 00:01:36.440
+Ask Liz to set the same version in the main target, which covers every other store.
+
+00:01:36.440 --> 00:01:41.390
+Again Liz shows its plan first, now one value in the main target.
+
+00:01:41.390 --> 00:01:47.400
+Select Confirm to approve the promotion.
+
+00:01:47.400 --> 00:01:53.100
+Fleet rolls the new model to the remaining stores. This main ring store now runs version two as well.
+
+00:01:53.100 --> 00:02:00.400
+In Continuous Delivery, the bundle is ready on all three store clusters with the new model.
+
+00:02:00.400 --> 00:02:08.641
+A staged rollout, approved step by step, driven by GitOps rules. Next, Liz investigates a store's GPU alert.
