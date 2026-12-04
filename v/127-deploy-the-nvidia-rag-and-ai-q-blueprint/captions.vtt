@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.040
+Run NVIDIA's RAG blueprint across two architectures: the retrieval services on an x86 cluster, the models as NIMs on two DGX Sparks.
+
+00:00:10.040 --> 00:00:19.610
+On the DGX Spark cluster, three NIMs already serve the models, the Llama 3.1 8B language model, an embedding model and a reranker.
+
+00:00:19.610 --> 00:00:24.240
+In the AI Factory catalog, search the NVIDIA library for the RAG blueprint.
+
+00:00:24.240 --> 00:00:27.640
+Select it to open the install wizard.
+
+00:00:27.640 --> 00:00:33.620
+Keep the latest chart version and install it into a new namespace, demo-nv-rag.
+
+00:00:35.610 --> 00:00:38.160
+Clear the preselected cluster,
+
+00:00:38.160 --> 00:00:44.920
+and select harvester-ai. The RAG services ship as x86 images, so they run on this cluster.
+
+00:00:47.010 --> 00:00:54.380
+Replace the defaults. The RAG server, the ingestor and nv-ingest call the NIMs on the Sparks instead of local GPUs.
+
+00:00:54.380 --> 00:01:01.250
+Vector search runs on the CPU with small volumes. AI Factory adds the NGC pull secret and API key.
+
+00:01:03.330 --> 00:01:08.750
+Review the chart, the target cluster and the values, then select Install.
+
+00:01:08.750 --> 00:01:14.630
+Fleet delivers the blueprint to harvester-ai. Select Done.
+
+00:01:16.230 --> 00:01:25.450
+In Workloads, the RAG blueprint runs on harvester-ai, with the RAG server, ingestion, Milvus and the web interface up.
+
+00:01:25.450 --> 00:01:34.130
+Open the RAG web interface. Two policy PDFs were uploaded through the ingestor API into the demo_policies collection.
+
+00:01:34.130 --> 00:01:39.180
+Ask when the GPU maintenance window is, and who approves an emergency drain.
+
+00:01:39.180 --> 00:01:45.370
+The Llama NIM on the Spark answers from the policy, the Tuesday window and who approves an emergency drain.
+
+00:01:45.370 --> 00:01:49.680
+Select Sources to see the citations behind the answer.
+
+00:01:49.680 --> 00:01:56.900
+The maintenance policy is the top source, with its relevance score and the passage it used.
+
+00:01:56.900 --> 00:02:05.422
+NVIDIA's reference RAG stack runs under the same management as your own apps. Next, you take AI to the edge on a Jetson.
