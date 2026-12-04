@@ -1,22 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:07.820
+00:00:00.000 --> 00:00:07.620
 A store's GPU has gone idle, and the store has no IT staff. Ask Liz to work out what happened from headquarters.
 
-00:00:07.820 --> 00:00:12.820
+00:00:07.620 --> 00:00:12.620
 The GPU on store forty-two's box has gone idle, although the cluster shows Active.
 
-00:00:12.820 --> 00:00:17.190
+00:00:12.620 --> 00:00:16.990
 Select Ask Liz in the header to open the chat panel.
 
-00:00:17.190 --> 00:00:23.720
+00:00:16.990 --> 00:00:23.520
 Select the Rancher agent, which can read pods, events and logs on any managed cluster.
 
-00:00:25.400 --> 00:00:40.620
+00:00:25.200 --> 00:00:40.420
 Ask Liz why the GPU of store forty-two is idle, and to check the analytics pods and the detector's log.
 
-00:00:43.620 --> 00:00:55.660
+00:00:43.420 --> 00:00:55.500
 Liz reads the store cluster's pods and the detector's log. The camera stream is gone, so the detector has no frames for the GPU. Liz suggests checking the camera server and its network path.
 
-00:00:55.660 --> 00:01:02.872
+00:00:55.500 --> 00:01:02.712
 Root cause from headquarters, with no store visit. Next, a custom agent asks the store camera directly.

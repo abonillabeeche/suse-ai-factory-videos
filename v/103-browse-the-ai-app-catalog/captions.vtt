@@ -24,20 +24,20 @@ Select Cancel to return to the catalog without installing anything.
 00:00:52.030 --> 00:00:58.060
 Milvus, the vector database for retrieval, sits in the same catalog with the same pull credentials.
 
-00:00:58.060 --> 00:01:05.050
+00:00:58.060 --> 00:01:05.840
 Switch to the NVIDIA library, with NIM microservices, NeMo, Riva, and the GPU and Network Operators from NGC.
 
-00:01:06.730 --> 00:01:14.640
+00:01:07.530 --> 00:01:15.440
 NVIDIA NIM for LLMs serves large language models as optimized microservices, ready to install like any other app.
 
-00:01:14.640 --> 00:01:21.230
+00:01:15.440 --> 00:01:22.740
 Infrastructure pieces live here too. The GPU Operator is the first thing a new GPU cluster gets.
 
-00:01:21.230 --> 00:01:25.810
+00:01:22.740 --> 00:01:27.320
 It installs through the same wizard, onto any cluster that Rancher manages.
 
-00:01:27.480 --> 00:01:35.450
+00:01:28.990 --> 00:01:36.970
 One catalog, two libraries, and the same install wizard for every app on any managed cluster.
 
-00:01:35.450 --> 00:01:42.121
+00:01:36.970 --> 00:01:43.636
 You know where every AI building block lives. Next, you tour the dashboard that tracks what is installed where.

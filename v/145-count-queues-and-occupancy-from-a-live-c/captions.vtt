@@ -27,8 +27,8 @@ Queue length over time shows when the line builds. The red line marks the limit 
 00:00:55.880 --> 00:01:00.770
 The same feeds give occupancy per camera, useful for staffing and safety limits.
 
-00:01:00.770 --> 00:01:07.640
+00:01:00.770 --> 00:01:08.310
 And the Radeon GPU on the box shows the work it does, with nothing sent to the cloud but these numbers.
 
-00:01:07.640 --> 00:01:20.719
+00:01:08.310 --> 00:01:21.385
 Live queue numbers, computed in the store. Camera footage credit: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic. Next, you ask a vision agent what happened at a checkout.

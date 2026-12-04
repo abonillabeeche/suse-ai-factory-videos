@@ -33,14 +33,14 @@ Everything matches the request. Select Confirm to let Liz create the virtual mac
 00:01:17.130 --> 00:01:24.760
 Liz applies the plan. Close the chat and check the result in the virtual machine list of the cluster.
 
-00:01:24.760 --> 00:01:31.080
+00:01:24.760 --> 00:01:31.440
 The list now shows demo-liz-sles, created by Liz exactly as described. It is Running.
 
-00:01:31.080 --> 00:01:34.450
+00:01:31.440 --> 00:01:34.810
 Open the virtual machine to see its details.
 
-00:01:34.450 --> 00:01:43.920
+00:01:34.810 --> 00:01:44.670
 The details confirm two CPUs, four gigabytes of memory, the SLES 16.1 disk and the demo-overlay network.
 
-00:01:43.920 --> 00:01:52.079
+00:01:44.670 --> 00:01:52.843
 Virtual machines by conversation, with a human in the loop. Next, Liz finds and installs an app from the Application Collection.

@@ -1,61 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.950
+00:00:00.000 --> 00:00:10.350
 Can one deployment model cover AMD and NVIDIA store boxes? Expose each GPU as a Kubernetes resource and schedule against it.
 
-00:00:09.950 --> 00:00:17.410
+00:00:10.350 --> 00:00:17.810
 On the AMD store box, open the kubectl shell to see what the scheduler knows about the node.
 
-00:00:17.410 --> 00:00:38.720
+00:00:17.810 --> 00:00:39.120
 List the node with its operating system and the AMD GPUs it offers.
 
-00:00:38.720 --> 00:00:48.620
+00:00:39.120 --> 00:00:49.020
 A device plugin exposes the Radeon integrated GPU as amd.com/gpu, shared by up to four workloads.
 
-00:00:48.620 --> 00:00:53.870
+00:00:49.020 --> 00:00:54.270
 The plugin runs as a DaemonSet, so every AMD store box gets it automatically.
 
-00:00:53.870 --> 00:00:58.730
+00:00:54.270 --> 00:00:59.130
 Open Import YAML
 
-00:00:58.730 --> 00:01:04.560
+00:00:59.130 --> 00:01:05.990
 and paste a pod that requests one amd.com/gpu and checks it with PyTorch on ROCm.
 
-00:01:04.560 --> 00:01:07.820
+00:01:05.990 --> 00:01:09.250
 Select Import to create it.
 
-00:01:14.620 --> 00:01:18.040
+00:01:16.050 --> 00:01:19.460
 Read the pod's log.
 
-00:01:18.040 --> 00:01:27.350
+00:01:19.460 --> 00:01:28.780
 PyTorch on ROCm sees the Radeon 8060S and the memory it can use, then measures its half-precision matrix speed.
 
-00:01:27.350 --> 00:01:33.490
+00:01:28.780 --> 00:01:36.040
 On the DGX Spark cluster, open the kubectl shell to see the GPU each node offers.
 
-00:01:33.490 --> 00:01:45.800
+00:01:36.040 --> 00:01:48.340
 List the GPU nodes with their architecture, schedulable GPUs and GPU model.
 
-00:01:45.800 --> 00:01:56.480
+00:01:48.340 --> 00:01:59.020
 The GPU Operator exposes each Arm64 Spark's GB10 as one nvidia.com/gpu, labelled with its Blackwell family.
 
-00:01:56.480 --> 00:01:59.620
+00:01:59.020 --> 00:02:02.160
 Open Import YAML to add a test pod,
 
-00:01:59.620 --> 00:02:05.200
+00:02:02.160 --> 00:02:08.380
 the same kind of pod as on the AMD box, this time asking for one nvidia.com/gpu.
 
-00:02:05.200 --> 00:02:07.860
+00:02:08.380 --> 00:02:11.040
 Select Import to create it.
 
-00:02:11.090 --> 00:02:26.490
+00:02:14.280 --> 00:02:29.680
 Show where the pod runs, read its load generator log, then ask nvidia-smi how busy the GPU is.
 
-00:02:26.490 --> 00:02:37.680
+00:02:29.680 --> 00:02:40.860
 It runs on Spark two. The load generator reports over eighty tensor teraflops, with the GB10 close to full utilization.
 
-00:02:37.680 --> 00:02:47.960
+00:02:40.860 --> 00:02:53.010
 Both store boxes offer their GPU as a resource, amd.com/gpu or nvidia.com/gpu. Apps choose by resource name and the accel label.
 
-00:02:47.960 --> 00:02:55.904
+00:02:53.010 --> 00:03:00.696
 Both kinds of store box offer their GPU to Kubernetes. Next, Fleet rolls the store analytics app out to every store.

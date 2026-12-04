@@ -9,35 +9,35 @@ In the AI Assistant settings, Liz supports cloud providers, Ollama, and any Open
 00:00:16.790 --> 00:00:22.700
 This Rancher uses the Custom option, which works with any model server that speaks the OpenAI API.
 
-00:00:22.700 --> 00:00:28.640
+00:00:22.700 --> 00:00:28.680
 The endpoint URL points at the LiteLLM gateway, which runs on the GPU cluster in the lab.
 
-00:00:28.640 --> 00:00:32.160
+00:00:28.680 --> 00:00:32.190
 The key belongs to the gateway, not to a cloud account.
 
-00:00:32.160 --> 00:00:38.130
+00:00:32.190 --> 00:00:38.170
 The model is GLM, an open model served by vLLM on two DGX Sparks.
 
-00:00:38.130 --> 00:00:44.140
+00:00:38.170 --> 00:00:44.170
 On the Spark cluster, the model server runs as ordinary Kubernetes deployments, managed in Rancher.
 
-00:00:44.140 --> 00:00:49.820
+00:00:44.170 --> 00:00:49.860
 A head and a worker split the model across both Sparks, so it fits in their GPU memory.
 
-00:00:49.820 --> 00:00:55.900
+00:00:49.860 --> 00:00:55.930
 The LiteLLM router in front of it is just another deployment on the same cluster.
 
-00:00:55.900 --> 00:01:01.610
+00:00:55.930 --> 00:01:01.650
 Now ask Liz a question as usual. The question and the cluster data stay inside the lab.
 
-00:01:01.610 --> 00:01:11.250
+00:01:01.650 --> 00:01:11.290
 Ask Liz for a short health check of the Spark cluster, the one that serves its own model.
 
-00:01:11.250 --> 00:01:15.950
+00:01:11.290 --> 00:01:15.990
 The answer comes back from the self-hosted model, with no cloud service in the loop.
 
-00:01:15.950 --> 00:01:22.020
+00:01:15.990 --> 00:01:22.060
 The footer confirms it. Liz runs on the custom provider with GLM.
 
-00:01:22.020 --> 00:01:29.078
+00:01:22.060 --> 00:01:28.347
 Same agent, your GPUs, and your data stays on site. Next, Liz troubleshoots a failing workload.

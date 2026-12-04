@@ -1,67 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.660
+00:00:00.000 --> 00:00:10.980
 A whole GPU per virtual machine wastes most of it. Slice an NVIDIA A2 into vGPUs and give a virtual machine a fixed share of its memory.
 
-00:00:09.660 --> 00:00:18.670
+00:00:10.980 --> 00:00:19.990
 SR-IOV GPU Devices lists the NVIDIA A2 in this host. SR-IOV is enabled, so the card exposes virtual functions.
 
-00:00:18.670 --> 00:00:25.070
+00:00:19.990 --> 00:00:27.270
 vGPU Devices shows the sixteen virtual functions. Each one can become a vGPU with its own profile.
 
-00:00:25.070 --> 00:00:31.330
+00:00:27.270 --> 00:00:34.130
 Open the action menu of the first vGPU device, then select Enable to give it a profile.
 
-00:00:33.420 --> 00:00:38.330
+00:00:36.220 --> 00:00:41.640
 Open the Type list to see the vGPU profiles that the A2 driver offers.
 
-00:00:38.330 --> 00:00:46.630
+00:00:41.640 --> 00:00:49.980
 Each profile sets the share of GPU memory. A2-1Q gives one gigabyte, A2-16Q the whole sixteen.
 
-00:00:46.630 --> 00:00:53.420
+00:00:49.980 --> 00:00:57.400
 Select NVIDIA A2-8Q, a vGPU with eight gigabytes of GPU memory, half of the card.
 
-00:00:53.420 --> 00:00:58.380
+00:00:57.400 --> 00:01:02.470
 Save the choice. The host creates the vGPU on that virtual function.
 
-00:00:58.380 --> 00:01:06.120
+00:01:02.470 --> 00:01:10.680
 The device now shows Enabled with the vGPU type NVIDIA A2-8Q, ready for a virtual machine.
 
-00:01:06.120 --> 00:01:14.910
+00:01:10.680 --> 00:01:19.470
 Here is demo-vgpu-1, a small SLES 16.1 virtual machine with the NVIDIA guest driver. Open its action menu
 
-00:01:14.910 --> 00:01:18.530
+00:01:19.470 --> 00:01:23.080
 and select Edit Config to change its hardware.
 
-00:01:18.530 --> 00:01:25.140
+00:01:23.080 --> 00:01:29.700
 Select the PCI Devices tab. Enabled vGPUs are offered here next to passthrough devices.
 
-00:01:25.140 --> 00:01:31.800
+00:01:29.700 --> 00:01:36.350
 In Available PCI Devices, select the vGPU you just enabled, the first device on the A2.
 
-00:01:33.400 --> 00:01:38.630
+00:01:37.960 --> 00:01:43.180
 The vGPU is now part of the virtual machine's hardware, like any other PCI device.
 
-00:01:38.630 --> 00:01:41.890
+00:01:43.180 --> 00:01:46.450
 Select Save to keep the change.
 
-00:01:41.890 --> 00:01:48.490
+00:01:46.450 --> 00:01:53.050
 The vGPU is attached at boot, so select Save and Restart.
 
-00:01:48.490 --> 00:01:53.560
+00:01:53.050 --> 00:01:58.120
 The virtual machine restarted and is running again, now with its own slice of the A2.
 
-00:01:53.560 --> 00:01:58.810
+00:01:58.120 --> 00:02:03.360
 To check from inside the guest, open the console in WebVNC.
 
-00:02:01.910 --> 00:02:05.970
+00:02:06.470 --> 00:02:11.250
 Log in as the sles user, with the password that cloud-init set.
 
-00:02:08.580 --> 00:02:14.220
+00:02:13.850 --> 00:02:19.490
 Run nvidia-smi, the NVIDIA management tool, inside the guest.
 
-00:02:14.220 --> 00:02:24.560
+00:02:19.490 --> 00:02:29.840
 The guest sees an NVIDIA A2-8Q with eight gigabytes of GPU memory, its fixed share of the physical card.
 
-00:02:24.560 --> 00:02:32.122
+00:02:29.840 --> 00:02:37.395
 One A2 can serve up to sixteen virtual machines this way. Pick bigger or smaller profiles to match each workload.

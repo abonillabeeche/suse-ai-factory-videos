@@ -27,23 +27,23 @@ Click Shift report, and a private language model in the lab summarises the event
 00:00:49.060 --> 00:00:54.530
 It lists the trucks at the docks, dwell times, plates off the schedule and the review items.
 
-00:00:54.530 --> 00:01:01.100
+00:00:54.530 --> 00:01:02.180
 Detection, plate reading and the rules all run on the box's Radeon GPU, with nothing sent to the cloud but the numbers.
 
-00:01:01.100 --> 00:01:08.520
+00:01:02.180 --> 00:01:09.600
 In Rancher, Fleet delivers the dock app to the warehouse box, and its bundle is active on one cluster.
 
-00:01:08.520 --> 00:01:12.710
+00:01:09.600 --> 00:01:13.780
 In Observability, the site's dashboard shows the last fifteen minutes.
 
-00:01:22.490 --> 00:01:26.540
+00:01:23.570 --> 00:01:27.620
 This tile counts the trucks over the idle limit right now.
 
-00:01:26.540 --> 00:01:32.230
+00:01:27.620 --> 00:01:33.300
 Dwell time per dock climbs while a truck waits. The red line marks the five-minute demo limit.
 
-00:01:32.230 --> 00:01:38.250
+00:01:33.300 --> 00:01:39.330
 And people in the loading zone show when the review items came in.
 
-00:01:38.250 --> 00:01:50.973
+00:01:39.330 --> 00:01:52.040
 Plates, dwell time and loading-zone reviews, computed at the site. Footage credits: Pexels, Gustavo Fring, with demo plates; NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic.

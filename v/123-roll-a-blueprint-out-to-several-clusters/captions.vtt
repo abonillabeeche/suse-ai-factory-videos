@@ -1,58 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.380
+00:00:00.000 --> 00:00:09.860
 One team runs a GPU cluster, the recovery site runs CPUs only, and both need the same model service. Install it once and let Fleet deliver it to each cluster.
 
-00:00:10.380 --> 00:00:16.370
+00:00:09.860 --> 00:00:15.850
 In AI Factory, search the catalog for Ollama, a lightweight server for open models.
 
-00:00:16.370 --> 00:00:19.860
+00:00:15.850 --> 00:00:19.340
 Select its tile to open the install wizard.
 
-00:00:19.860 --> 00:00:24.130
+00:00:19.340 --> 00:00:23.610
 Name the instance demo-ollama, and keep the latest chart version.
 
-00:00:24.130 --> 00:00:27.470
+00:00:23.610 --> 00:00:26.950
 It goes into the demo namespace on every target.
 
-00:00:29.650 --> 00:00:34.350
+00:00:29.130 --> 00:00:33.830
 Clear the preselected cluster. Then select two targets instead of one.
 
-00:00:34.350 --> 00:00:39.720
+00:00:33.830 --> 00:00:39.200
 First demo-ai, the Arm64 cluster with NVIDIA GPUs,
 
-00:00:39.720 --> 00:00:45.440
+00:00:39.200 --> 00:00:44.920
 then disaster-recovery, an x86 cluster at the recovery site with CPUs only.
 
-00:00:47.510 --> 00:00:54.180
+00:00:46.990 --> 00:00:53.660
 Use values that fit both clusters. A one and a half billion parameter Qwen model runs well on CPUs.
 
-00:00:56.240 --> 00:01:04.250
+00:00:55.720 --> 00:01:03.730
 Review both targets and select Install. AI Factory creates one workload per cluster, and Fleet delivers each one.
 
-00:01:09.160 --> 00:01:14.410
+00:01:08.640 --> 00:01:13.890
 Workloads shows two entries for the one install, one per cluster, and both are running.
 
-00:01:14.410 --> 00:01:20.820
+00:01:13.890 --> 00:01:20.300
 In Continuous Delivery, each workload is a Fleet Helm operation, and each reports its cluster ready.
 
-00:01:20.820 --> 00:01:24.930
+00:01:20.300 --> 00:01:24.410
 Open the kubectl shell on demo-ai.
 
-00:01:24.930 --> 00:01:33.430
+00:01:24.410 --> 00:01:32.910
 Ask the model a question, and print the CPU architecture of the node it runs on.
 
-00:01:33.430 --> 00:01:37.810
+00:01:32.910 --> 00:01:37.840
 On demo-ai, the model answers from an Arm64 node.
 
-00:01:37.810 --> 00:01:42.620
+00:01:37.840 --> 00:01:42.650
 Now open the kubectl shell on the disaster-recovery cluster.
 
-00:01:42.620 --> 00:01:51.200
+00:01:42.650 --> 00:01:51.230
 Run the same command there.
 
-00:01:51.200 --> 00:01:59.760
+00:01:51.230 --> 00:01:59.800
 The same chart and model answer from an x86 node, with the multi-architecture image from the same registry.
 
-00:01:59.760 --> 00:02:09.576
+00:01:59.800 --> 00:02:09.603
 One install, two clusters, two architectures, each with its own workload you can manage. Next, you tour the AI Factory dashboard that tracks all of it.

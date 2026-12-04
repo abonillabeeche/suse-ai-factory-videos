@@ -18,50 +18,50 @@ Clear the preselected cluster,
 00:00:34.550 --> 00:00:38.180
 and select the DGX Spark cluster as the only target.
 
-00:00:40.280 --> 00:00:46.260
+00:00:40.280 --> 00:00:46.540
 Replace the defaults. The agent and its Cosmos vision model run on Spark one with one GPU.
 
-00:00:46.260 --> 00:00:53.640
+00:00:46.540 --> 00:00:53.920
 Language, embedding and reranking calls go to the NIMs already serving on Spark two. AI Factory adds the NGC pull secret.
 
-00:00:55.710 --> 00:01:00.280
+00:00:55.990 --> 00:01:00.560
 Review the chart, the target and the values, then select Install.
 
-00:01:00.280 --> 00:01:05.880
+00:01:00.560 --> 00:01:06.160
 Fleet delivers the stack to the Spark cluster. Select Done.
 
-00:01:05.880 --> 00:01:13.010
+00:01:06.160 --> 00:01:13.290
 In Workloads, the video search blueprint is running on the DGX Spark cluster, next to every other AI app.
 
-00:01:13.010 --> 00:01:17.240
+00:01:13.290 --> 00:01:17.520
 Open the agent's web interface on Spark one and select Samples.
 
-00:01:17.240 --> 00:01:24.420
+00:01:17.520 --> 00:01:24.700
 Select three minutes of store aisle footage. Its prompts ask for shopper activity and shelf interactions.
 
-00:01:24.420 --> 00:01:30.000
+00:01:24.700 --> 00:01:30.280
 Under Create Alerts, select Add Alert to watch for specific events while the video is processed.
 
-00:01:32.090 --> 00:01:35.150
+00:01:32.360 --> 00:01:35.430
 Call the alert Shelf interaction,
 
-00:01:35.150 --> 00:01:40.410
+00:01:35.430 --> 00:01:40.690
 and describe the events in plain words, a person picking up a product or reaching into a shelf.
 
-00:01:40.410 --> 00:01:46.160
+00:01:40.690 --> 00:01:46.440
 Select Save. The rule is checked against every chunk while the video is processed.
 
-00:01:46.160 --> 00:01:55.830
+00:01:46.440 --> 00:01:56.110
 Select Summarize. The Cosmos model captions each chunk on the GPU, and the language model writes the summary.
 
-00:01:55.830 --> 00:02:02.210
+00:01:56.110 --> 00:02:02.490
 The summary comes back as timestamped events, who walks in, where they go, and which shelves they pass or stop at.
 
-00:02:02.210 --> 00:02:08.200
+00:02:02.490 --> 00:02:08.470
 Now search the video in plain language. Ask when someone stops at a shelf to look at the products.
 
-00:02:11.430 --> 00:02:18.590
+00:02:11.710 --> 00:02:18.870
 The agent answers from the events it captioned in the clip, so you know where to look.
 
-00:02:18.590 --> 00:02:28.286
+00:02:18.870 --> 00:02:28.553
 NVIDIA's video agent runs on the store's Spark and is managed like any other app. Next, staff get a private assistant on the store box.

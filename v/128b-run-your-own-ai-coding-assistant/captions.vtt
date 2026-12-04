@@ -1,49 +1,49 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.810
+00:00:00.000 --> 00:00:10.330
 An AI coding assistant is only as private as the model behind it. Here, Codex runs on GLM served by your own GPUs, so the code never leaves your network.
 
-00:00:09.810 --> 00:00:17.450
+00:00:10.330 --> 00:00:17.970
 vLLM serves GLM across two DGX Sparks, a head and a worker, with the LiteLLM gateway beside them.
 
-00:00:17.450 --> 00:00:23.710
+00:00:17.970 --> 00:00:24.230
 The gateway publishes one OpenAI-compatible endpoint, with a route set up for coding agents.
 
-00:00:23.710 --> 00:00:30.110
+00:00:24.230 --> 00:00:30.630
 A test call to that route comes back from the vLLM server on the first Spark, in under a second.
 
-00:00:30.110 --> 00:00:36.190
+00:00:30.630 --> 00:00:36.710
 Developers keep their usual tool, and a Codex profile names the coding route and the gateway address.
 
-00:00:36.190 --> 00:00:42.500
+00:00:36.710 --> 00:00:43.020
 The demo is a small shopping cart service in Go. The total ignores quantities and treats the discount as cents.
 
-00:00:42.500 --> 00:00:45.690
+00:00:43.020 --> 00:00:46.210
 Both unit tests fail, so this change is not ready to merge.
 
-00:00:45.690 --> 00:00:52.710
+00:00:46.210 --> 00:00:53.230
 Codex starts with the glm-5.3-flash-cc model from the spark provider, sandboxed to the workspace.
 
-00:00:52.710 --> 00:00:59.530
+00:00:53.230 --> 00:01:00.050
 First, the agent runs the tests itself, reads the code and the test expectations, and finds both bugs.
 
-00:00:59.530 --> 00:01:05.160
+00:01:00.050 --> 00:01:05.680
 It applies a two-line patch that multiplies by quantity and applies the discount as a percentage.
 
-00:01:05.160 --> 00:01:09.660
+00:01:05.680 --> 00:01:10.180
 Then it runs the tests again. They pass, after about twenty-nine thousand tokens.
 
-00:01:09.660 --> 00:01:13.840
+00:01:10.180 --> 00:01:14.360
 The developer reviews a small, readable diff before committing anything.
 
-00:01:13.840 --> 00:01:17.410
+00:01:14.360 --> 00:01:17.930
 Running the tests by hand confirms it. Both pass.
 
-00:01:17.410 --> 00:01:24.070
+00:01:17.930 --> 00:01:24.590
 The gateway counted this session by model and API key, five requests and about twenty-nine thousand tokens.
 
-00:01:24.070 --> 00:01:33.160
+00:01:24.590 --> 00:01:33.680
 Since early November, this gateway has served about seventy-five million GLM tokens, all on the lab's own GPUs.
 
-00:01:33.160 --> 00:01:43.658
+00:01:33.680 --> 00:01:42.171
 Your code, your model, your GPUs, with usage you can see. Next, you run a model on a laptop with Rancher Desktop.

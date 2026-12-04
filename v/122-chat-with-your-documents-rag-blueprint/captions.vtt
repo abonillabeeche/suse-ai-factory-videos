@@ -18,62 +18,62 @@ Clear the preselected cluster,
 00:00:28.100 --> 00:00:33.970
 and select demo-ai. Its A2 GPU runs the Phi-3 mini model.
 
-00:00:36.130 --> 00:00:42.850
+00:00:36.130 --> 00:00:43.050
 The vLLM component keeps its defaults, Phi-3 mini on one GPU, so leave it untouched.
 
-00:00:42.850 --> 00:00:45.650
+00:00:43.050 --> 00:00:45.850
 Open the Open WebUI component.
 
-00:00:45.650 --> 00:00:51.990
+00:00:45.850 --> 00:00:52.190
 Expose the chat on a load-balanced address from DHCP. One replica needs no Redis for its sessions.
 
-00:00:54.030 --> 00:01:00.210
+00:00:54.230 --> 00:01:00.410
 The review lists four components, all going to the demo-rag namespace on demo-ai.
 
-00:01:00.210 --> 00:01:04.920
+00:01:00.410 --> 00:01:05.120
 Select Install. Fleet delivers the four charts to the cluster.
 
-00:01:09.820 --> 00:01:17.150
+00:01:10.020 --> 00:01:17.350
 In Workloads, demo-rag is running on demo-ai, with the model, the vector database and the chat interface up.
 
-00:01:17.150 --> 00:01:21.620
+00:01:17.350 --> 00:01:21.810
 Open the chat on its load-balanced address and sign in as the administrator.
 
-00:01:26.990 --> 00:01:31.520
+00:01:27.190 --> 00:01:31.720
 Open the Workspace, where models, prompts and knowledge live.
 
-00:01:31.520 --> 00:01:35.270
+00:01:31.720 --> 00:01:35.460
 Under Knowledge, a collection called demo-runbooks is ready.
 
-00:01:35.270 --> 00:01:38.480
+00:01:35.460 --> 00:01:38.680
 Open it to see what it holds.
 
-00:01:38.480 --> 00:01:44.350
+00:01:38.680 --> 00:01:44.540
 Three of the team's runbooks were uploaded through the API, then chunked, embedded and stored in Milvus.
 
-00:01:44.350 --> 00:01:48.170
+00:01:44.540 --> 00:01:48.370
 Start a new chat with the Phi-3 mini model.
 
-00:01:48.170 --> 00:01:51.560
+00:01:48.370 --> 00:01:51.760
 Type a hash sign to attach knowledge,
 
-00:01:51.560 --> 00:01:54.670
+00:01:51.760 --> 00:01:54.860
 and select the demo-runbooks collection.
 
-00:01:54.670 --> 00:02:00.950
+00:01:54.860 --> 00:02:01.140
 Then ask how to restore a virtual machine from a backup without touching the original one.
 
-00:02:00.950 --> 00:02:06.770
+00:02:01.140 --> 00:02:06.960
 The answer follows the runbook's preferred procedure, restore to a new virtual machine, step by step.
 
-00:02:06.770 --> 00:02:11.950
+00:02:06.960 --> 00:02:12.140
 It names the runbook it used and lists the retrieved sources, so anyone can check the answer.
 
-00:02:11.950 --> 00:02:18.610
+00:02:12.140 --> 00:02:18.810
 Now ask something the runbooks don't cover, the name of this week's storage on-call engineer.
 
-00:02:18.610 --> 00:02:25.650
+00:02:18.810 --> 00:02:25.850
 The assistant does not guess a name. It points you to the infrastructure team instead.
 
-00:02:25.650 --> 00:02:33.101
+00:02:25.850 --> 00:02:33.301
 Your runbooks now answer questions privately, with sources. Next, you roll an AI app out to several clusters with Fleet.

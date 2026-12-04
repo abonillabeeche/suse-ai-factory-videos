@@ -30,11 +30,11 @@ Ask a follow-up. The agent keeps the context and looks closer at the frames afte
 00:00:56.100 --> 00:01:01.270
 It reports what it saw, with the frame times, so a person can verify.
 
-00:01:01.270 --> 00:01:08.040
+00:01:01.270 --> 00:01:08.360
 In Rancher, the vision model and the agent are two workloads on the store cluster, using the box's Radeon GPU.
 
-00:01:08.040 --> 00:01:15.000
+00:01:08.360 --> 00:01:15.320
 A network policy keeps traffic inside the namespace, so video and questions never leave the box.
 
-00:01:15.000 --> 00:01:28.271
+00:01:15.320 --> 00:01:28.578
 Footage becomes answers inside the store, and people make the decisions. Footage credit: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, synthetic.

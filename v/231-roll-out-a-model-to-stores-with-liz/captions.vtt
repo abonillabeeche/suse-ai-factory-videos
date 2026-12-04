@@ -51,5 +51,5 @@ Fleet rolls the new model to the remaining stores. This main ring store now runs
 00:01:53.100 --> 00:02:00.400
 In Continuous Delivery, the bundle is ready on all three store clusters with the new model.
 
-00:02:00.400 --> 00:02:08.641
+00:02:00.400 --> 00:02:08.967
 A staged rollout, approved step by step, driven by GitOps rules. Next, Liz investigates a store's GPU alert.

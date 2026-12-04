@@ -3,35 +3,35 @@ WEBVTT
 00:00:00.000 --> 00:00:09.510
 The data science team wants a cluster of its own by this afternoon. Describe it to Liz, approve the plan, and hand over a working Kubernetes API.
 
-00:00:09.510 --> 00:00:14.690
+00:00:09.510 --> 00:00:15.410
 Start on demo-ai, the GPU cluster that will host the team's virtual cluster.
 
-00:00:14.690 --> 00:00:18.470
+00:00:15.410 --> 00:00:19.190
 Select Ask Liz in the header to open the assistant.
 
-00:00:18.470 --> 00:00:31.010
+00:00:19.190 --> 00:00:31.730
 Describe the cluster in one sentence, its name, where it runs, who it is for and its size.
 
-00:00:31.010 --> 00:00:37.560
+00:00:31.730 --> 00:00:38.280
 Liz shows the virtual cluster it will create on demo-ai, and waits. Nothing exists yet.
 
-00:00:37.560 --> 00:00:45.040
+00:00:38.280 --> 00:00:45.760
 The request looks right, so select Confirm and let Liz create it.
 
-00:00:45.040 --> 00:00:50.780
+00:00:45.760 --> 00:00:51.500
 Liz reports that the virtual cluster was created in the demo namespace.
 
-00:00:50.780 --> 00:00:57.420
+00:00:51.500 --> 00:00:58.140
 On demo-ai, the K3k cluster demo-team-a is ready, in shared mode, on the host's nodes.
 
-00:00:57.420 --> 00:01:02.690
+00:00:58.140 --> 00:01:03.410
 Open the kubectl shell to try the new cluster the way the team will.
 
-00:01:02.690 --> 00:01:13.470
+00:01:03.410 --> 00:01:14.190
 Read the virtual cluster's kubeconfig from its secret, then list its nodes and namespaces.
 
-00:01:13.470 --> 00:01:22.120
+00:01:14.190 --> 00:01:22.830
 The team gets its own Kubernetes API and namespaces, while pods run on demo-ai's nodes underneath.
 
-00:01:22.120 --> 00:01:31.219
+00:01:22.830 --> 00:01:31.937
 From request to running virtual cluster in one conversation, with your approval before anything changed. Next, you check GitOps status with Liz.

@@ -15,17 +15,17 @@ A camera over each checkout feeds the store box, which counts the people in the 
 00:00:28.360 --> 00:00:33.790
 When the count passes the limit, the store sends a colleague to open the next lane, before the line builds.
 
-00:00:33.790 --> 00:00:41.140
+00:00:33.790 --> 00:00:41.780
 In this lab, one store box with an AMD Radeon GPU counts people in each queue zone, live, from three cameras.
 
-00:00:41.140 --> 00:00:47.310
+00:00:41.780 --> 00:00:47.950
 Observability charts each queue against a three-person limit, and one dashboard covers every store.
 
-00:00:47.310 --> 00:00:54.740
+00:00:47.950 --> 00:00:55.370
 Use your own numbers. Keeping two baskets a day at thirty-five dollars is about twenty-five thousand dollars per store each year.
 
-00:00:54.740 --> 00:01:03.570
+00:00:55.370 --> 00:01:04.210
 The edge videos build it step by step: queue counting, a dashboard for every store, and stores that keep working offline.
 
-00:01:03.570 --> 00:01:08.953
+00:01:04.210 --> 00:01:09.591
 Start with one store box. Next, private assistants for every employee.
