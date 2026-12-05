@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.530
+Escolher software de IA geralmente significa vasculhar registros e READMEs. O catálogo do AI Factory coloca aplicativos de IA curados e charts NVIDIA em uma única página.
+
+00:00:12.530 --> 00:00:21.660
+A página Apps lista todos os componentes de IA que o AI Factory pode instalar, de servidores de modelos a bancos de dados vetoriais.
+
+00:00:21.660 --> 00:00:27.940
+Filtre por library. A primeira library vem do Application Collection, com imagens e SBOMs assinados.
+
+00:00:29.620 --> 00:00:37.700
+Busque por vLLM. Duas entradas aparecem: o servidor único e a stack de produção com roteamento do LMCache.
+
+00:00:37.700 --> 00:00:45.950
+Selecione vLLM para abrir o assistente de instalação, com basic information, target cluster, configuration e review.
+
+00:00:45.950 --> 00:00:53.350
+As versões vêm direto do repositório de charts do Application Collection. Nada é instalado até você concluir o assistente.
+
+00:00:53.350 --> 00:00:57.860
+Selecione Cancel para voltar ao catálogo sem instalar nada.
+
+00:00:57.860 --> 00:01:05.420
+O Milvus, o banco de dados vetorial para recuperação, fica no mesmo catálogo com as mesmas credenciais de pull.
+
+00:01:05.420 --> 00:01:12.760
+Mude para a library NVIDIA, com microsserviços NIM, NeMo, Riva e os GPU e Network Operators do NGC.
+
+00:01:14.440 --> 00:01:24.080
+O NVIDIA NIM for LLMs serve modelos de linguagem de grande porte como microsserviços otimizados, prontos para instalar como qualquer outro aplicativo.
+
+00:01:24.080 --> 00:01:32.170
+As peças de infraestrutura também vivem aqui. O GPU Operator é a primeira coisa que um novo cluster de GPUs recebe.
+
+00:01:32.170 --> 00:01:37.120
+Ele é instalado pelo mesmo assistente, em qualquer cluster gerenciado pelo Rancher.
+
+00:01:38.790 --> 00:01:47.970
+Um catálogo, duas libraries e o mesmo assistente de instalação para cada aplicativo em qualquer cluster gerenciado.
+
+00:01:47.970 --> 00:01:55.794
+Você sabe onde cada bloco de construção de IA vive. A seguir, você faz um tour pelo painel que rastreia o que está instalado e onde.

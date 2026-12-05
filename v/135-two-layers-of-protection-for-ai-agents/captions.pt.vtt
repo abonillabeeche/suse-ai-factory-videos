@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.380
+E se o próprio sandbox do agente tiver uma brecha? Adicione o Security como uma segunda camada independente, e veja o que cada uma bloqueia.
+
+00:00:08.380 --> 00:00:16.810
+A camada um é o sandbox do agente. A camada dois é o Security, aplicado pela plataforma, fora do controle do agente.
+
+00:00:16.810 --> 00:00:23.850
+A política do sandbox lista os arquivos que o agente pode ler e o único host que ele pode chamar, o gateway do modelo.
+
+00:00:23.850 --> 00:00:28.430
+Ler um arquivo de senha fora da política falha com permission denied.
+
+00:00:28.430 --> 00:00:33.110
+Um download de um host fora da política também não consegue conectar.
+
+00:00:33.110 --> 00:00:40.050
+Cada decisão de rede vai para um log de auditoria: as chamadas permitidas ao gateway e a conexão negada.
+
+00:00:40.050 --> 00:00:47.660
+O policy advisor cria uma regra a partir da negação e espera que uma pessoa aprove ou rejeite.
+
+00:00:47.660 --> 00:00:53.770
+Agora uma brecha. Alguém amplia a política, e o curl pode alcançar um site externo.
+
+00:00:53.770 --> 00:01:01.020
+Um prompt pede ao agente para enviar o arquivo de log para lá. O sandbox permite, mas o upload ainda falha.
+
+00:01:03.130 --> 00:01:07.860
+Em Notifications, selecione Security Events para ver o porquê.
+
+00:01:07.860 --> 00:01:14.300
+O Security bloqueou a conexão, porque as regras de rede dele permitem apenas o gateway do modelo.
+
+00:01:14.300 --> 00:01:21.610
+Processos desconhecidos são interrompidos da mesma forma. O Netcat não está no perfil do agente, então ele nunca roda.
+
+00:01:21.610 --> 00:01:30.860
+O sandbox guarda a intenção do agente, e o Security a aplica. Duas camadas independentes deixam dois registros de auditoria.
+
+00:01:30.860 --> 00:01:39.297
+Duas camadas significam que um erro não é uma violação. A seguir, você escaneia imagens de IA em busca de vulnerabilidades.

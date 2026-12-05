@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Faça o deploy de um microsserviço NVIDIA NIM em um DGX Spark direto do catálogo do AI Factory e, depois, consulte-o como qualquer endpoint OpenAI.
+
+00:00:10.720 --> 00:00:16.690
+No catálogo do AI Factory, pesquise na biblioteca NVIDIA por NIM for LLMs.
+
+00:00:16.690 --> 00:00:20.770
+Selecione-o para abrir o assistente de instalação.
+
+00:00:20.770 --> 00:00:25.320
+Mantenha a versão mais recente do chart e instale no namespace demo.
+
+00:00:27.310 --> 00:00:29.880
+Limpe o cluster pré-selecionado,
+
+00:00:29.880 --> 00:00:35.110
+e selecione o cluster DGX Spark como único destino.
+
+00:00:37.230 --> 00:00:45.100
+Substitua os padrões. Escolha o build do DGX Spark do NIM do Llama 3.1 8B, com uma GPU no Spark um.
+
+00:00:45.100 --> 00:00:53.150
+O cache do modelo é um volume no Spark. O AI Factory adiciona o pull secret e a API key do NGC para você.
+
+00:00:55.190 --> 00:01:00.050
+Revise o chart, o destino e os values, e selecione Install.
+
+00:01:00.050 --> 00:01:06.140
+O Fleet entrega o NIM ao cluster Spark. Selecione Done.
+
+00:01:06.140 --> 00:01:10.830
+O pod do NIM roda no Spark um, com a GPU e o modelo em cache.
+
+00:01:10.830 --> 00:01:13.940
+Abra o shell do kubectl,
+
+00:01:13.940 --> 00:01:23.700
+e leia o log do NIM para ver o perfil escolhido e o endereço da API.
+
+00:01:23.700 --> 00:01:32.420
+Ele escolheu o perfil do GB10, o engine vLLM em FP8 em uma GPU, e a API escuta na porta 8000.
+
+00:01:32.420 --> 00:01:38.840
+De um pod cliente, liste os modelos na API OpenAI padrão.
+
+00:01:38.840 --> 00:01:53.720
+Depois envie um chat completion, com o mesmo formato de requisição de qualquer outro modelo da sua plataforma.
+
+00:01:53.720 --> 00:02:01.880
+O NIM responde à pergunta e informa o uso de tokens, exatamente como qualquer outro endpoint OpenAI.
+
+00:02:01.880 --> 00:02:11.505
+O NIM roda ao lado dos seus modelos abertos e é gerenciado da mesma forma. A seguir, os blueprints de retrieval e research da NVIDIA.

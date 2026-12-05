@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.470
+Qual aplicativo consome mais tokens, e qual modelo é o mais lento para ele? As métricas do AI gateway no Observability respondem às duas perguntas.
+
+00:00:11.470 --> 00:00:18.570
+Todo aplicativo chega aos modelos self-hosted pelo gateway LiteLLM, listado aqui como um model proxy.
+
+00:00:18.570 --> 00:00:24.370
+Defina o intervalo de tempo para a última hora, enquanto vários aplicativos estavam ocupados.
+
+00:00:26.130 --> 00:00:33.580
+A linha superior resume a última hora: tokens de entrada e de saída, requisições e um custo estimado pelo gateway.
+
+00:00:33.580 --> 00:00:42.610
+Cada aplicativo envia o próprio nome em cada requisição, então o gateway conta tokens por aplicativo, como o chat assistant ou o coding agent.
+
+00:00:42.610 --> 00:00:48.910
+Divididos por modelo, os tokens mostram que o modelo GLM grande escreve a maior parte da saída.
+
+00:00:48.910 --> 00:00:59.960
+A latência de requisições por modelo mostra o trade-off. O modelo GLM grande escreve respostas mais longas, então demora mais que o modelo Qwen pequeno.
+
+00:00:59.960 --> 00:01:04.030
+Role a página até os painéis de custo na parte de baixo do dashboard.
+
+00:01:05.990 --> 00:01:15.500
+As taxas internas definidas em cada rota do gateway transformam tokens em um custo estimado por aplicativo, a base para o chargeback.
+
+00:01:15.500 --> 00:01:26.006
+Tokens, latência e custo ficam visíveis por modelo e por aplicativo. A seguir, você detecta uma tentativa de prompt injection enquanto ela acontece.

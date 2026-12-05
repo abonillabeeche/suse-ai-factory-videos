@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.700
+O que aconteceu no checkout um entre dois e dois e treze? Pergunte ao agente de visão da loja e receba uma linha do tempo em vez de avançar pelo vídeo.
+
+00:00:09.700 --> 00:00:17.620
+O box da loja roda um agente de visão com um modelo de visão aberto, ao lado das próprias gravações das câmeras da loja.
+
+00:00:17.620 --> 00:00:22.250
+O gerente pergunta em linguagem simples sobre um checkout e uma janela de tempo.
+
+00:00:24.660 --> 00:00:31.910
+O agente amostra frames da gravação daquela câmera e pede ao modelo de visão que descreva cada um.
+
+00:00:31.910 --> 00:00:36.530
+Ele constrói uma linha do tempo, frame por frame, com o horário de cada um.
+
+00:00:36.530 --> 00:00:40.710
+Depois resume o que aconteceu no checkout e cita os horários.
+
+00:00:40.710 --> 00:00:48.640
+Algumas entradas são sinalizadas para revisão, aqui uma pessoa com equipamento de emergência. Selecione uma para ver o frame.
+
+00:00:48.640 --> 00:00:55.020
+Uma pessoa confere o frame. O agente descreve o que é visível e não adivinha a intenção de ninguém.
+
+00:00:55.020 --> 00:01:02.550
+Faça uma pergunta de acompanhamento. O agente mantém o contexto e olha mais de perto os frames após o primeiro momento sinalizado.
+
+00:01:05.400 --> 00:01:11.480
+Ele relata o que viu, com os horários dos frames, para que uma pessoa possa verificar.
+
+00:01:11.480 --> 00:01:19.620
+No Rancher, o modelo de visão e o agente são duas workloads no cluster da loja, usando a GPU Radeon do box.
+
+00:01:19.620 --> 00:01:27.430
+Uma network policy mantém o tráfego dentro do namespace, então o vídeo e as perguntas nunca saem do box.
+
+00:01:27.430 --> 00:01:40.091
+As gravações viram respostas dentro da loja, e as pessoas tomam as decisões. Crédito das gravações: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético.

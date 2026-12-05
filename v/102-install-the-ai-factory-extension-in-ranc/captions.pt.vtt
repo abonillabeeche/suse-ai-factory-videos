@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.990
+Um Rancher simples se torna uma plataforma de IA em poucos minutos. Instale o operador do AI Factory e, em seguida, conecte o Application Collection.
+
+00:00:09.990 --> 00:00:16.100
+Este Rancher tem apenas os repositórios de charts padrão e ainda nenhuma ferramenta de IA.
+
+00:00:16.100 --> 00:00:20.030
+Selecione Create para adicionar um repositório.
+
+00:00:20.030 --> 00:00:26.070
+Os charts do AI Factory ficam em um registro OCI, então selecione o tipo OCI.
+
+00:00:26.070 --> 00:00:30.060
+Dê a ele o nome ai-factory, em referência ao produto,
+
+00:00:30.060 --> 00:00:33.150
+e informe o endereço do chart do operador.
+
+00:00:33.150 --> 00:00:36.590
+Selecione Create para adicioná-lo ao Rancher.
+
+00:00:36.590 --> 00:00:40.690
+O Rancher lê o registro, e o repositório fica ativo.
+
+00:00:40.690 --> 00:00:43.680
+Em Charts, filtre por aif.
+
+00:00:43.680 --> 00:00:47.000
+Selecione o cartão aif-operator.
+
+00:00:47.000 --> 00:00:52.380
+A versão 2.4.0 é a versão atual. Selecione Install.
+
+00:00:52.380 --> 00:00:54.600
+Abra a lista de namespaces,
+
+00:00:54.600 --> 00:00:57.560
+e escolha criar um novo namespace.
+
+00:00:57.560 --> 00:01:00.660
+Chame o novo namespace de aif-operator,
+
+00:01:00.660 --> 00:01:03.170
+e dê ao release o mesmo nome.
+
+00:01:05.260 --> 00:01:12.010
+Os padrões já habilitam a extensão do AI Factory para a interface do Rancher, então nenhum valor precisa ser alterado.
+
+00:01:12.010 --> 00:01:16.720
+Selecione Install para implantar o chart.
+
+00:01:16.720 --> 00:01:22.860
+O Helm implanta o operador. O operador então instala a extensão no Rancher por conta própria.
+
+00:01:22.860 --> 00:01:29.570
+Em Extensions, a extensão do AI Factory aparece como instalada, versão 2.4.0.
+
+00:01:29.570 --> 00:01:33.680
+Ela também adiciona o AI Factory ao menu principal.
+
+00:01:33.680 --> 00:01:37.550
+Abra o AI Factory a partir daí.
+
+00:01:37.550 --> 00:01:43.570
+Abra Settings. Cada fonte de charts obtém as credenciais de um secret do Kubernetes.
+
+00:01:43.570 --> 00:01:50.460
+Um secret chamado appco, no namespace do operador, já contém o usuário e o token do Application Collection.
+
+00:01:50.460 --> 00:01:55.830
+Selecione-o para o nome de usuário. A chave username dele é escolhida automaticamente.
+
+00:01:55.830 --> 00:01:58.920
+Selecione o mesmo secret para o token de acesso,
+
+00:02:00.530 --> 00:02:02.820
+com a chave token dele.
+
+00:02:04.430 --> 00:02:08.410
+Selecione Test para verificar o registro antes de salvar.
+
+00:02:08.410 --> 00:02:14.280
+O registro responde, e o chart de exemplo do Ollama fica legível com essas credenciais.
+
+00:02:14.280 --> 00:02:24.550
+Selecione Apply para salvar. A biblioteca NVIDIA e outros registros se conectam da mesma forma, cada um com seu próprio secret.
+
+00:02:24.550 --> 00:02:27.500
+Em Apps, pesquise por Ollama.
+
+00:02:27.500 --> 00:02:36.150
+O bloco do Ollama não pede mais um repositório. Ele está pronto para ser instalado em qualquer cluster gerenciado.
+
+00:02:36.150 --> 00:02:44.349
+O AI Factory está instalado e conectado ao Application Collection. A seguir, você explora o catálogo de aplicativos de IA.

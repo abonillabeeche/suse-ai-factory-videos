@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.080
+Um novo funcionário precisa da política de devoluções às sete da manhã, sem nenhum gerente por perto. A caixa da loja responde, sem internet.
+
+00:00:10.080 --> 00:00:15.860
+Cada caixa da loja roda um assistente privado com um modelo aberto de cento e vinte bilhões de parâmetros.
+
+00:00:15.860 --> 00:00:19.930
+Ele responde com base nos documentos de procedimento da própria loja.
+
+00:00:19.930 --> 00:00:23.860
+Um funcionário pergunta sobre a política de devoluções.
+
+00:00:25.850 --> 00:00:29.630
+A resposta segue a política de devoluções da própria loja,
+
+00:00:29.630 --> 00:00:32.390
+e cita o documento de onde veio.
+
+00:00:32.390 --> 00:00:35.440
+Outra pergunta, sobre o alarme do freezer.
+
+00:00:37.530 --> 00:00:41.950
+Passos claros do procedimento de cadeia fria, em segundos.
+
+00:00:41.950 --> 00:00:47.710
+No Rancher, o servidor do modelo é uma carga de trabalho normal no cluster da loja.
+
+00:00:47.710 --> 00:00:54.830
+Ele solicita a GPU Radeon da caixa, que compartilha a memória da caixa, então um modelo desse tamanho cabe.
+
+00:00:54.830 --> 00:01:03.810
+Uma network policy permite tráfego apenas dentro do namespace do assistente, então perguntas e documentos nunca saem da caixa.
+
+00:01:03.810 --> 00:01:12.632
+A equipe recebe respostas no local, de forma privada. A seguir, você restringe o que as cargas de trabalho de IA na borda podem fazer.

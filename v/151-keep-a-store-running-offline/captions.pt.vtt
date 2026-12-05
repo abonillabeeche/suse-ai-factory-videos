@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.350
+O que acontece com a IA da loja quando a internet cai? Nada visível. Ela continua rodando e se atualiza quando o link volta.
+
+00:00:08.350 --> 00:00:14.330
+A loja 0202 está conectada ao Rancher e roda o aplicativo de analytics dela.
+
+00:00:14.330 --> 00:00:21.480
+Agora a loja perde o link WAN. Só a rede local da loja continua funcionando.
+
+00:00:21.480 --> 00:00:27.960
+Alguns minutos depois, o Rancher mostra a loja como indisponível. A matriz não consegue mais alcançá-la.
+
+00:00:27.960 --> 00:00:36.120
+Na loja, o aplicativo de analytics continua contando pessoas e analisando quadros da câmera do caixa, como se nada tivesse acontecido.
+
+00:00:36.120 --> 00:00:44.870
+Na matriz, uma atualização é enviada ao Git enquanto a loja está offline. O modelo padrão passa a ser a versão dois.
+
+00:00:44.870 --> 00:00:55.210
+A loja 0203, que está online, já roda a versão dois. A loja 0202 não consegue buscar a mudança, então fica na versão um.
+
+00:00:55.210 --> 00:01:02.040
+O link WAN volta, e a loja pode alcançar o Rancher e o Git novamente.
+
+00:01:02.040 --> 00:01:04.820
+A loja se reconecta ao Rancher sozinha.
+
+00:01:04.820 --> 00:01:15.340
+O agente Fleet dela busca a atualização pendente, e a loja 0202 agora roda a versão dois, sem ninguém tocar em nada.
+
+00:01:15.340 --> 00:01:23.108
+As lojas atravessam links ruins e se reconciliam sozinhas. A seguir, um novo modelo chega primeiro a algumas lojas.

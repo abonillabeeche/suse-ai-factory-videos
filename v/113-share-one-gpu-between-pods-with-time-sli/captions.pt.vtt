@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.270
+Uma GPU de dezesseis gigabytes, quatro cargas de trabalho pequenas, e apenas uma consegue iniciar. O time-slicing permite que as quatro compartilhem a placa.
+
+00:00:11.270 --> 00:00:17.170
+No demo-ai, abra Import YAML para implantar uma carga de trabalho de GPU pequena.
+
+00:00:17.170 --> 00:00:23.550
+O Deployment executa quatro réplicas de um gerador de carga de GPU, e cada réplica pede uma GPU.
+
+00:00:23.550 --> 00:00:28.870
+Selecione Import. O worker tem apenas uma GPU para oferecer.
+
+00:00:32.110 --> 00:00:38.120
+Um pod roda. Os outros três ficam Pending, porque a única GPU já está ocupada.
+
+00:00:38.120 --> 00:00:41.180
+Abra um pod Pending para ver o motivo.
+
+00:00:41.180 --> 00:00:47.910
+O scheduler informa insufficient nvidia.com/gpu. Todos os nodes estão sem GPUs.
+
+00:00:47.910 --> 00:00:51.360
+Agora abra Import YAML novamente,
+
+00:00:51.360 --> 00:00:58.610
+e adicione um ConfigMap de time-slicing no namespace gpu-operator que divide cada GPU em quatro fatias.
+
+00:00:58.610 --> 00:01:02.430
+Selecione Import para criar o ConfigMap.
+
+00:01:04.070 --> 00:01:11.160
+Abra o shell do kubectl para dizer ao device plugin do GPU Operator para usar essa configuração.
+
+00:01:11.160 --> 00:01:20.600
+Aplique um patch no cluster policy com o nome do ConfigMap e a entrada padrão, any.
+
+00:01:20.600 --> 00:01:30.770
+O device plugin foi reiniciado. O worker agora anuncia quatro GPUs, rotuladas como uma A2 compartilhada, e os quatro pods rodam.
+
+00:01:30.770 --> 00:01:36.350
+Os quatro pods rodam no mesmo worker, que ainda tem uma A2 física.
+
+00:01:36.350 --> 00:01:54.390
+Peça ao nvidia-smi no worker para listar quais processos usam a GPU, e leia o throughput de cada pod.
+
+00:01:54.390 --> 00:02:05.040
+Quatro processos compartilham uma A2 em turnos, cada um com cerca de um quarto do throughput. A memória não é isolada.
+
+00:02:05.040 --> 00:02:13.505
+Uma A2 agora atende quatro pods. A seguir, você adiciona um segundo worker de GPU quando o cluster precisar de mais capacidade.

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.020
+Um cluster Kubernetes pronto para GPU a partir de um único formulário do Rancher: uma VM de control plane e um worker que possui uma NVIDIA A2, em hosts Arm64.
+
+00:00:12.020 --> 00:00:16.720
+Em Cluster Management, selecione Create para iniciar um novo cluster.
+
+00:00:16.720 --> 00:00:22.900
+Selecione o provedor de virtualização, para que o Rancher crie as máquinas virtuais dos nós.
+
+00:00:22.900 --> 00:00:28.750
+Escolha a credencial do altra-ai, o cluster de três hosts Ampere Altra com as GPUs,
+
+00:00:30.900 --> 00:00:34.040
+e nomeie o novo cluster como demo-ai.
+
+00:00:34.040 --> 00:00:41.160
+O primeiro pool executa o etcd, o control plane e cargas leves. Dê a ele quatro CPUs
+
+00:00:41.160 --> 00:00:43.570
+e oito gigabytes de memória.
+
+00:00:43.570 --> 00:00:48.020
+Coloque as máquinas virtuais dos nós no namespace demo,
+
+00:00:48.020 --> 00:00:52.370
+e defina sles, o usuário padrão da cloud image do SLES.
+
+00:00:52.370 --> 00:01:01.830
+Escolha a imagem SLES 16.1 Arm64 que já traz o kernel NVIDIA e o driver de GPU open assinado.
+
+00:01:01.830 --> 00:01:05.600
+Anexe as VMs a uma rede que alcance o Rancher.
+
+00:01:05.600 --> 00:01:10.470
+Essa rede usa endereços fixos, então abra as advanced settings
+
+00:01:10.470 --> 00:01:18.700
+e forneça ao nó do control plane o endereço, o gateway e o servidor DNS dele no cloud-init network data.
+
+00:01:18.700 --> 00:01:23.190
+Agora adicione um segundo machine pool para os workers de GPU.
+
+00:01:23.190 --> 00:01:27.300
+Nomeie-o como gpu e mantenha uma máquina por enquanto.
+
+00:01:27.300 --> 00:01:35.710
+Um novo pool recebe apenas a função Worker. Workers de GPU executam cargas de trabalho, não o etcd nem o control plane.
+
+00:01:35.710 --> 00:01:39.000
+Dê a cada worker de GPU oito CPUs,
+
+00:01:39.000 --> 00:01:41.660
+trinta e dois gigabytes de memória,
+
+00:01:41.660 --> 00:01:46.590
+e um disco de oitenta gigabytes para imagens de contêiner e arquivos de modelo.
+
+00:01:48.250 --> 00:01:54.520
+Nas advanced settings, PCI Devices lista os dispositivos com passthrough habilitado nos hosts do cluster.
+
+00:01:54.520 --> 00:01:59.260
+Adicione uma linha para solicitar um dispositivo para cada máquina deste pool.
+
+00:01:59.260 --> 00:02:06.490
+Selecione a NVIDIA A2. Três hosts têm uma cada, então até três workers podem receber uma GPU inteira.
+
+00:02:06.490 --> 00:02:14.790
+O pool copiou os network data do primeiro pool. Dê ao worker de GPU o endereço próprio dele.
+
+00:02:14.790 --> 00:02:22.730
+Mantenha a versão padrão do RKE2 e o cloud provider, que fornece ao cluster load balancers e armazenamento persistente.
+
+00:02:22.730 --> 00:02:31.410
+Selecione Create. O Rancher pede duas máquinas virtuais ao cluster e instala o RKE2 nelas.
+
+00:02:31.410 --> 00:02:37.090
+Quando o provisionamento terminar, o cluster demo-ai aparece como Active.
+
+00:02:37.090 --> 00:02:44.130
+A página do cluster lista uma máquina por pool, o nó do control plane e o worker de GPU, ambos Running.
+
+00:02:44.130 --> 00:02:51.900
+No altra-ai, as máquinas são máquinas virtuais comuns no namespace demo. O worker de GPU possui uma A2.
+
+00:02:51.900 --> 00:02:55.720
+Selecione Explore para abrir o novo cluster.
+
+00:02:57.790 --> 00:03:05.820
+Ambos os nós estão Ready. O worker roda em um host Ampere, mas o Kubernetes ainda não vê a GPU dele.
+
+00:03:05.820 --> 00:03:14.359
+O demo-ai está no ar com um worker de GPU. A seguir, você instala o NVIDIA GPU Operator e vê a GPU no Kubernetes.

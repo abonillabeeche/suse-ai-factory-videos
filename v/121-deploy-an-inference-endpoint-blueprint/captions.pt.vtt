@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.420
+Um endpoint compatível com OpenAI, com chaves e rastreamento de uso, na sua própria GPU. Uma única instalação de blueprint a partir do AI Factory leva você até lá.
+
+00:00:12.420 --> 00:00:21.650
+O blueprint Inference Endpoint reúne o vLLM, o servidor de modelos, com o LiteLLM, um gateway de API compatível com OpenAI.
+
+00:00:21.650 --> 00:00:25.660
+Selecione Install para abrir o assistente do blueprint.
+
+00:00:25.660 --> 00:00:32.740
+Nomeie a instância como demo-endpoint. O AI Factory usa esse nome como prefixo dos bundles do Fleet.
+
+00:00:32.740 --> 00:00:36.270
+Os dois componentes vão para o namespace demo.
+
+00:00:38.280 --> 00:00:40.870
+Limpe o cluster pré-selecionado,
+
+00:00:40.870 --> 00:00:45.520
+e selecione o demo-ai, o cluster de GPUs, como destino.
+
+00:00:47.640 --> 00:00:56.450
+Faça override apenas do que difere do blueprint. O vLLM serve o Qwen 2.5 com três bilhões de parâmetros em uma GPU.
+
+00:00:56.450 --> 00:01:02.620
+Os pesos ficam em cache em um volume de dez gigabytes, e o componente é marcado como customized.
+
+00:01:02.620 --> 00:01:05.600
+Abra o componente LiteLLM.
+
+00:01:05.600 --> 00:01:12.350
+Dê ao gateway um endereço com balanceamento de carga vindo do DHCP, e registre o modelo Qwen atrás dele.
+
+00:01:14.410 --> 00:01:21.370
+A revisão lista os dois componentes, as versões dos charts deles, o namespace de destino e os values customizados.
+
+00:01:21.370 --> 00:01:29.510
+Selecione Install. O AI Factory cria uma carga de trabalho de IA, e o Fleet entrega os dois charts ao demo-ai.
+
+00:01:34.360 --> 00:01:41.420
+Em Workloads, o demo-endpoint está em execução no demo-ai. O vLLM carregou o modelo na A2.
+
+00:01:41.420 --> 00:01:48.650
+O serviço LiteLLM tem um endereço com balanceamento de carga na porta 4000 para todos os clientes.
+
+00:01:48.650 --> 00:01:55.200
+Abra o shell do kubectl para chamar a API como qualquer desenvolvedor faria.
+
+00:01:55.200 --> 00:02:08.930
+Leia a chave do gateway a partir do secret dela, sem imprimi-la, e liste os modelos que o endpoint serve.
+
+00:02:08.930 --> 00:02:15.040
+O endpoint responde no formato OpenAI e lista um modelo, o qwen2.5-3b.
+
+00:02:15.040 --> 00:02:29.860
+Agora envie uma requisição de chat completion, exatamente como um cliente OpenAI faria.
+
+00:02:29.860 --> 00:02:40.290
+O modelo responde, e cada resposta informa o uso de tokens, que o LiteLLM pode rastrear por chave.
+
+00:02:40.290 --> 00:02:50.780
+Seus desenvolvedores agora têm uma API privada compatível com OpenAI. A seguir, você conecta um modelo aos seus próprios documentos com o blueprint de RAG.

@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.090
+A análise de uma loja parou, e ninguém percebeu por um dia. Uma visão de fleet de todas as GPUs de borda e câmeras resolve isso.
+
+00:00:10.090 --> 00:00:15.380
+Defina o intervalo para os últimos quinze minutos para ver o que está acontecendo agora.
+
+00:00:28.460 --> 00:00:36.560
+Um dashboard cobre todas as lojas. Quatro caixas de loja reportam, com seus streams de câmera ao vivo e as pessoas que contam.
+
+00:00:36.560 --> 00:00:52.310
+A utilização de GPU lista os aceleradores de borda. A AMD Radeon na loja 0042 está ocupada analisando suas três câmeras, ao lado das GPUs DGX Spark GB10 e dos nós de câmera Jetson Orin.
+
+00:00:52.310 --> 00:01:00.560
+A taxa de quadros do detector mostra cada loja analisando seus feeds de câmera a uma taxa constante.
+
+00:01:00.560 --> 00:01:03.270
+Mais tarde, atualize o dashboard.
+
+00:01:13.320 --> 00:01:17.760
+Alguns minutos depois, um stream de câmera desaparece da contagem.
+
+00:01:17.760 --> 00:01:25.050
+A taxa de quadros do detector de uma loja caiu para zero. O aplicativo está em execução, mas não tem vídeo para processar.
+
+00:01:25.050 --> 00:01:29.000
+Role até o painel de câmeras para ver de qual loja se trata.
+
+00:01:31.060 --> 00:01:39.310
+O painel de câmeras mostra a loja, 0203. O stream dela caiu para zero.
+
+00:01:56.600 --> 00:02:01.510
+Quando a câmera volta, o stream da loja 0203 retorna a um.
+
+00:02:01.510 --> 00:02:07.600
+A temperatura das GPUs permanece na faixa normal em todas as caixas, então o hardware nunca foi o problema.
+
+00:02:07.600 --> 00:02:17.553
+Todas as GPUs e câmeras das lojas em uma única visão, para que uma falha silenciosa apareça em minutos. A seguir, uma loja continua funcionando offline.

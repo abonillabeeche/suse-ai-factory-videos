@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.080
+Abra um novo caixa antes que a fila fique longa. O box da loja conta as pessoas em cada checkout a partir de uma câmera ao vivo, ali mesmo na loja.
+
+00:00:10.080 --> 00:00:16.280
+O box da loja lê a câmera do checkout e desenha uma zona de fila no chão em frente ao caixa.
+
+00:00:16.280 --> 00:00:23.970
+Um detector na GPU Radeon do box conta as pessoas no campo de visão e as pessoas na zona de fila, várias vezes por segundo.
+
+00:00:23.970 --> 00:00:30.180
+As outras câmeras contam os compradores nos corredores e na entrada, o que juntos dão a ocupação da loja.
+
+00:00:30.180 --> 00:00:34.690
+Tudo isso roda no próprio box da loja.
+
+00:00:34.690 --> 00:00:39.550
+No Observability, o dashboard da loja mostra os últimos quinze minutos.
+
+00:00:49.450 --> 00:00:54.390
+O tile mostra quantas pessoas estão na zona de fila do checkout três agora.
+
+00:00:54.390 --> 00:01:03.310
+O comprimento da fila ao longo do tempo mostra quando a fila cresce. A linha vermelha marca o limite de três pessoas, quando um gerente abre outro caixa.
+
+00:01:03.310 --> 00:01:09.510
+Os mesmos feeds dão a ocupação por câmera, útil para escalonamento de equipe e limites de segurança.
+
+00:01:09.510 --> 00:01:17.520
+E a GPU Radeon do box mostra o trabalho que ela faz, sem nada enviado à nuvem além desses números.
+
+00:01:17.520 --> 00:01:32.386
+Números de fila ao vivo, calculados na loja. Crédito das imagens das câmeras: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético. A seguir, você pergunta a um agente de visão o que aconteceu em um checkout.

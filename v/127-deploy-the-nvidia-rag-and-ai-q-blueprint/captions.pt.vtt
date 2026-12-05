@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.830
+Rode o blueprint RAG da NVIDIA em duas arquiteturas: os serviços de recuperação em um cluster x86, os modelos como NIMs em duas DGX Spark.
+
+00:00:10.830 --> 00:00:20.950
+No cluster DGX Spark, três NIMs já servem os modelos: o modelo de linguagem Llama 3.1 8B, um modelo de embedding e um reranker.
+
+00:00:20.950 --> 00:00:26.860
+No catálogo do AI Factory, pesquise na biblioteca NVIDIA pelo blueprint RAG.
+
+00:00:26.860 --> 00:00:30.960
+Selecione-o para abrir o assistente de instalação.
+
+00:00:30.960 --> 00:00:36.950
+Mantenha a versão mais recente do chart e instale em um novo namespace, demo-nv-rag.
+
+00:00:38.940 --> 00:00:41.510
+Limpe o cluster pré-selecionado,
+
+00:00:41.510 --> 00:00:48.600
+e selecione o harvester-ai. Os serviços RAG são distribuídos como imagens x86, então eles rodam neste cluster.
+
+00:00:50.690 --> 00:00:59.580
+Substitua os padrões. O RAG server, o ingestor e o nv-ingest chamam os NIMs nas Sparks em vez de GPUs locais.
+
+00:00:59.580 --> 00:01:07.710
+A busca vetorial roda na CPU com volumes pequenos. O AI Factory adiciona o pull secret e a API key do NGC.
+
+00:01:09.800 --> 00:01:15.340
+Revise o chart, o cluster de destino e os values, e selecione Install.
+
+00:01:15.340 --> 00:01:22.370
+O Fleet entrega o blueprint ao harvester-ai. Selecione Done.
+
+00:01:23.970 --> 00:01:33.840
+Em Workloads, o blueprint RAG roda no harvester-ai, com o RAG server, a ingestão, o Milvus e a interface web no ar.
+
+00:01:33.840 --> 00:01:42.520
+Abra a interface web do RAG. Dois PDFs de políticas foram enviados pela API do ingestor para a coleção demo_policies.
+
+00:01:42.520 --> 00:01:48.140
+Pergunte quando é a janela de manutenção das GPUs e quem aprova um drain de emergência.
+
+00:01:48.140 --> 00:01:55.060
+O NIM do Llama na Spark responde a partir da política: a janela de terça-feira e quem aprova um drain de emergência.
+
+00:01:55.060 --> 00:01:59.590
+Selecione Sources para ver as citações por trás da resposta.
+
+00:01:59.590 --> 00:02:07.020
+A política de manutenção é a principal fonte, com a pontuação de relevância dela e o trecho que foi usado.
+
+00:02:07.020 --> 00:02:16.698
+A stack RAG de referência da NVIDIA roda sob a mesma gestão dos seus próprios aplicativos. A seguir, você leva a IA para a borda em um Jetson.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.510
+A latência dobrou e os usuários reclamam. É a GPU, o servidor de modelos ou o gateway? As visões de IA do Observability respondem a isso em poucos cliques.
+
+00:00:12.510 --> 00:00:21.740
+O AI StackPack encontra a stack de IA no cluster DGX Spark, o engine vLLM, os modelos dele e o gateway LiteLLM.
+
+00:00:21.740 --> 00:00:26.450
+Clique em Topology para ver como as peças se conectam.
+
+00:00:26.450 --> 00:00:34.230
+O gateway e o servidor vLLM ficam na frente dos três modelos que eles atendem, cada um com seu próprio estado de saúde.
+
+00:00:34.230 --> 00:00:42.840
+A visão GPU Nodes lista os dois nós DGX Spark, com a GPU GB10, driver, temperatura e energia.
+
+00:00:42.840 --> 00:00:51.800
+O componente vLLM adiciona métricas de serving de modelos, latência de ponta a ponta, tempo até o primeiro token e tempo por token de saída.
+
+00:00:51.800 --> 00:01:01.470
+Um dashboard curado coloca tudo em uma única tela: a GPU mais ocupada, tokens por segundo, requisições em andamento e energia da GPU.
+
+00:01:01.470 --> 00:01:07.760
+A utilização salta para mais de noventa por cento enquanto o modelo gera, e a temperatura acompanha.
+
+00:01:07.760 --> 00:01:13.340
+Os tokens por segundo, divididos por modelo, mostram qual modelo está usando a GPU.
+
+00:01:13.340 --> 00:01:16.690
+Role até os painéis de scheduler e latência.
+
+00:01:18.670 --> 00:01:26.930
+Quando a carga chega, as requisições em execução e a cache de key value sobem juntas, e o tempo até o primeiro token acompanha.
+
+00:01:26.930 --> 00:01:34.290
+O gateway LiteLLM mostra as requisições que ele roteia para cada modelo, então você vê de onde vem o tráfego.
+
+00:01:34.290 --> 00:01:44.430
+Monitores integrados transformam esses sinais em estados de saúde, como latência de ponta a ponta alta ou um primeiro token lento para um modelo.
+
+00:01:44.430 --> 00:01:55.928
+As métricas de GPU, servidor de modelos e gateway agora contam uma única história. A seguir, você acompanha tokens, latência e custo por modelo e por aplicativo.

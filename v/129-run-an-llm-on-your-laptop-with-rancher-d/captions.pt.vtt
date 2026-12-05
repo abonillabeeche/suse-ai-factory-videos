@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.980
+Por que esperar um cluster de GPUs para testar uma ideia? Rode um modelo no seu laptop com o Rancher Desktop e, depois, envie o mesmo chart para um cluster de GPUs.
+
+00:00:10.980 --> 00:00:18.210
+O Rancher Desktop roda um cluster Kubernetes de um único nó no laptop, aqui em um Mac Arm64.
+
+00:00:18.210 --> 00:00:24.970
+Os values para o laptop são curtos. Eles citam um pull secret e um modelo Qwen de meio bilhão de parâmetros.
+
+00:00:24.970 --> 00:00:31.860
+O Helm instala o Ollama do Application Collection, o mesmo chart e imagem assinados usados na produção.
+
+00:00:31.860 --> 00:00:35.680
+Instantes depois, o pod do Ollama está em execução.
+
+00:00:35.680 --> 00:00:43.630
+Faça uma pergunta ao modelo. Ele é pequeno e roda na CPU, o que é suficiente para testar prompts e conectar um aplicativo.
+
+00:00:43.630 --> 00:00:52.680
+Para o cluster de GPUs, apenas os values mudam: uma GPU, o modelo de sete bilhões de parâmetros e um volume para os pesos dele.
+
+00:00:52.680 --> 00:00:57.580
+No AI Factory, encontre o mesmo chart do Ollama no catálogo.
+
+00:00:57.580 --> 00:01:01.300
+Clique no tile dele para abrir o assistente de instalação.
+
+00:01:01.300 --> 00:01:04.790
+Mantenha o mesmo nome de release, demo-ollama,
+
+00:01:04.790 --> 00:01:07.130
+e o mesmo namespace.
+
+00:01:09.130 --> 00:01:11.690
+Limpe o cluster pré-selecionado,
+
+00:01:11.690 --> 00:01:15.040
+e clique no demo-ai, o cluster de GPUs.
+
+00:01:17.130 --> 00:01:24.720
+Cole os values de produção. O AI Factory adiciona o pull secret no cluster de destino por conta própria.
+
+00:01:26.760 --> 00:01:31.350
+Clique em Install. O Fleet entrega o chart ao demo-ai.
+
+00:01:34.640 --> 00:01:38.500
+No demo-ai, abra o shell do kubectl.
+
+00:01:38.500 --> 00:01:48.140
+Faça a mesma pergunta ao modelo maior e verifique onde ele roda.
+
+00:01:48.140 --> 00:01:55.500
+O mesmo chart agora serve o modelo de sete bilhões de parâmetros, cem por cento na GPU.
+
+00:01:55.500 --> 00:02:05.828
+Faça o protótipo no laptop e, depois, envie o mesmo chart para o cluster de GPUs. A seguir, você acompanha as métricas de GPU e de modelo no Observability.

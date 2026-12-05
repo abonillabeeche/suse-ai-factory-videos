@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.940
+A equipe de ciência de dados precisa de mais capacidade de GPU. Adicione um segundo worker de GPU ao demo-ai pelo Rancher, sem tocar nos hosts.
+
+00:00:09.940 --> 00:00:16.060
+O demo-ai tem um nó de control plane e um worker de GPU, que possui uma das três A2.
+
+00:00:16.060 --> 00:00:18.990
+Abra o menu de ações do cluster,
+
+00:00:18.990 --> 00:00:23.470
+e selecione Edit Config para alterar os machine pools dele.
+
+00:00:23.470 --> 00:00:31.390
+Adicione um machine pool. Cada pool aqui tem seu próprio endereço fixo, então mais capacidade significa outro pool.
+
+00:00:31.390 --> 00:00:35.980
+Dê a ele o nome gpu2. Ele recebe apenas a função Worker.
+
+00:00:35.980 --> 00:00:40.210
+Dimensione-o como o primeiro worker de GPU, com oito CPUs,
+
+00:00:40.210 --> 00:00:42.880
+trinta e dois gigabytes de memória,
+
+00:00:42.880 --> 00:00:45.710
+e um disco de oitenta gigabytes.
+
+00:00:47.410 --> 00:00:50.900
+Em PCI Devices, adicione uma linha,
+
+00:00:50.900 --> 00:00:57.170
+e selecione a NVIDIA A2. Duas das três ainda estão livres, nos outros hosts Ampere.
+
+00:00:57.170 --> 00:01:05.450
+Dê ao novo worker o endereço dele nos dados de rede.
+
+00:01:05.450 --> 00:01:13.650
+Selecione Save. O Rancher mantém os nós existentes e cria uma nova máquina virtual.
+
+00:01:13.650 --> 00:01:19.810
+A nova máquina aparece Running ao lado das duas primeiras. Nada mais no cluster mudou.
+
+00:01:19.810 --> 00:01:27.010
+No altra-ai, os dois workers de GPU rodam em hosts Ampere diferentes, porque cada host tem apenas uma A2.
+
+00:01:27.010 --> 00:01:31.860
+Abra o shell do kubectl no demo-ai.
+
+00:01:31.860 --> 00:01:40.700
+Liste os nós com as GPUs agendáveis e o modelo de GPU.
+
+00:01:40.700 --> 00:01:51.620
+Sem nenhuma etapa extra, o GPU Operator configurou o novo nó. O demo-ai agora agenda duas A2.
+
+00:01:51.620 --> 00:02:01.520
+Escalar capacidade de GPU é uma edição no Rancher. A seguir, você faz burn-in de todas as GPUs do cluster antes de entregá-lo aos usuários.

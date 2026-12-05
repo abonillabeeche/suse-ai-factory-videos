@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.220
+Duzentas lojas, cada uma com algumas câmeras e sem pessoal de TI. Veja como uma pequena caixa de IA por loja, gerenciada centralmente, transforma esses feeds em ação.
+
+00:00:11.220 --> 00:00:17.110
+As lojas perdem vendas com filas longas e prateleiras vazias, e perdem estoque no autoatendimento.
+
+00:00:17.110 --> 00:00:23.010
+Vídeo é pesado e privado, então a análise roda na loja, não na nuvem.
+
+00:00:23.010 --> 00:00:32.180
+Uma caixa por loja: um AMD Ryzen AI Max rodando SLES, ou um NVIDIA DGX Spark. Jetsons podem ficar ao lado das câmeras.
+
+00:00:32.180 --> 00:00:39.520
+Cada caixa roda K3s com as análises das câmeras, um modelo de visão e um assistente privado para a equipe.
+
+00:00:39.520 --> 00:00:47.110
+O Rancher registra cada caixa. O Fleet entrega aplicativos por label: loja, região e tipo de acelerador.
+
+00:00:47.110 --> 00:00:54.250
+O Observability compara GPUs entre lojas. O Security mantém o vídeo das câmeras dentro da rede da loja.
+
+00:00:54.250 --> 00:01:01.570
+As lojas continuam funcionando offline, recebem atualizações de modelo em ondas e são atualizadas centralmente.
+
+00:01:01.570 --> 00:01:09.620
+Os próximos vídeos constroem isso, desde registrar a primeira caixa até perguntar a uma câmera o que aconteceu.
+
+00:01:09.620 --> 00:01:15.191
+Esse é o design. A seguir, você registra a primeira caixa da loja no Rancher.

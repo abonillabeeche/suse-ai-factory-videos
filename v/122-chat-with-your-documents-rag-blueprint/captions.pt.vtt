@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.710
+Como um modelo responde a perguntas sobre seus próprios runbooks sem enviá-los para lugar nenhum? Faça o deploy do blueprint RAG e descubra.
+
+00:00:09.710 --> 00:00:17.980
+Este blueprint combina vLLM, o banco de dados vetorial Milvus e o Open WebUI, com uma ponte MCP para ferramentas.
+
+00:00:17.980 --> 00:00:21.630
+Selecione Install para iniciar o assistente.
+
+00:00:21.630 --> 00:00:25.590
+Dê o nome demo-rag, e um namespace próprio para ele.
+
+00:00:29.220 --> 00:00:31.790
+Limpe o cluster pré-selecionado,
+
+00:00:31.790 --> 00:00:37.670
+e selecione o demo-ai. A GPU A2 dele roda o modelo Phi-3 mini.
+
+00:00:39.830 --> 00:00:46.590
+O componente vLLM mantém seus padrões, Phi-3 mini em uma GPU, então deixe-o intocado.
+
+00:00:46.590 --> 00:00:49.390
+Abra o componente Open WebUI.
+
+00:00:49.390 --> 00:00:57.000
+Exponha o chat em um endereço com balanceamento de carga vindo do DHCP. Uma réplica não precisa de Redis para as sessões.
+
+00:00:59.050 --> 00:01:05.230
+A revisão lista quatro componentes, todos indo para o namespace demo-rag no demo-ai.
+
+00:01:05.230 --> 00:01:10.620
+Selecione Install. O Fleet entrega os quatro charts ao cluster.
+
+00:01:15.520 --> 00:01:23.220
+Em Workloads, o demo-rag está em execução no demo-ai, com o modelo, o banco de dados vetorial e a interface de chat no ar.
+
+00:01:23.220 --> 00:01:28.150
+Abra o chat no endereço com balanceamento de carga e entre como administrador.
+
+00:01:33.520 --> 00:01:38.200
+Abra o Workspace, onde vivem modelos, prompts e conhecimento.
+
+00:01:38.200 --> 00:01:42.720
+Em Knowledge, uma coleção chamada demo-runbooks está pronta.
+
+00:01:42.720 --> 00:01:45.930
+Abra-a para ver o que ela contém.
+
+00:01:45.930 --> 00:01:53.240
+Três runbooks da equipe foram enviados pela API, depois divididos em blocos, incorporados e armazenados no Milvus.
+
+00:01:53.240 --> 00:01:57.070
+Inicie um novo chat com o modelo Phi-3 mini.
+
+00:01:57.070 --> 00:02:00.730
+Digite o símbolo de cerquilha para anexar conhecimento,
+
+00:02:00.730 --> 00:02:03.830
+e selecione a coleção demo-runbooks.
+
+00:02:03.830 --> 00:02:10.660
+Então pergunte como restaurar uma máquina virtual a partir de um backup sem tocar na original.
+
+00:02:10.660 --> 00:02:17.470
+A resposta segue o procedimento preferido do runbook, restaurar em uma nova máquina virtual, passo a passo.
+
+00:02:17.470 --> 00:02:24.080
+Ela cita o runbook que usou e lista as fontes recuperadas, para que qualquer pessoa possa verificar a resposta.
+
+00:02:24.080 --> 00:02:31.990
+Agora pergunte algo que os runbooks não cobrem, o nome do engenheiro de plantão de armazenamento desta semana.
+
+00:02:31.990 --> 00:02:39.030
+O assistente não chuta um nome. Em vez disso, ele aponta você para a equipe de infraestrutura.
+
+00:02:39.030 --> 00:02:48.506
+Seus runbooks agora respondem a perguntas de forma privada, com fontes. A seguir, você distribui um aplicativo de IA para vários clusters com Fleet.

@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.320
+Dê a uma máquina virtual uma GPU NVIDIA inteira: habilite o passthrough no dispositivo, anexe-o à VM e verifique de dentro do guest.
+
+00:00:09.320 --> 00:00:17.120
+A tela PCI Devices lista todos os dispositivos de cada host. Filtre pela GPU de data center NVIDIA A2.
+
+00:00:17.120 --> 00:00:23.590
+Cada um dos três hosts Ampere Altra tem uma A2. O passthrough já está habilitado em duas delas.
+
+00:00:23.590 --> 00:00:28.120
+Selecione a A2 no host ampere-1, a que ainda está Disabled,
+
+00:00:28.120 --> 00:00:32.420
+depois abra Actions e selecione Enable Passthrough.
+
+00:00:34.480 --> 00:00:43.420
+Confirme com Enable. O resource pooling permanece ativado, então as A2s idênticas em hosts diferentes compartilham um mesmo nome de recurso.
+
+00:00:43.420 --> 00:00:51.660
+A A2 no ampere-1 agora aparece como Enabled. Ela fica reservada para máquinas virtuais e o host não a usa mais.
+
+00:00:51.660 --> 00:01:00.520
+Esta é a demo-gpu-vm, um guest SLES dezesseis ponto um com o driver NVIDIA na imagem dele. Abra o menu de ações
+
+00:01:00.520 --> 00:01:04.680
+e selecione Edit Config para mudar o hardware dela.
+
+00:01:04.680 --> 00:01:12.370
+Selecione a aba PCI Devices. Só os dispositivos com passthrough habilitado são oferecidos aqui.
+
+00:01:12.370 --> 00:01:17.880
+Selecione a A2 no ampere-1, a GPU que você acabou de habilitar.
+
+00:01:19.560 --> 00:01:25.460
+O formulário lista o ampere-1 como host compatível, então a máquina virtual rodará lá.
+
+00:01:25.460 --> 00:01:29.440
+Selecione Save para manter o novo dispositivo.
+
+00:01:29.440 --> 00:01:37.960
+Um dispositivo PCI é anexado na inicialização, então selecione Save and Restart.
+
+00:01:37.960 --> 00:01:44.830
+A máquina virtual reiniciou no ampere-1 e está em execução novamente, agora com a GPU física anexada.
+
+00:01:44.830 --> 00:01:50.060
+Para verificar de dentro do guest, abra o console no WebVNC.
+
+00:01:52.810 --> 00:01:57.500
+Entre como o usuário sles, com a senha que o cloud-init definiu.
+
+00:02:00.100 --> 00:02:05.870
+Execute o nvidia-smi, a ferramenta de gerenciamento da NVIDIA, dentro do guest.
+
+00:02:05.870 --> 00:02:16.450
+O guest enxerga a NVIDIA A2 com todos os quinze gigabytes de memória utilizável. A máquina virtual é dona da GPU inteira.
+
+00:02:16.450 --> 00:02:26.624
+A A2 agora pertence a uma única máquina virtual, sem nada compartilhado. A seguir, o Rancher cria um cluster Kubernetes de GPUs nesses hosts.

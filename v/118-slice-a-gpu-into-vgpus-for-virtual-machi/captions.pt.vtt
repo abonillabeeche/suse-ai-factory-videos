@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.470
+Uma GPU inteira por máquina virtual desperdiça a maior parte dela. Fatie uma NVIDIA A2 em vGPUs e dê a uma máquina virtual uma fatia fixa da memória dela.
+
+00:00:11.470 --> 00:00:22.130
+A tela SR-IOV GPU Devices lista a NVIDIA A2 neste host. O SR-IOV está habilitado, então a placa expõe funções virtuais.
+
+00:00:22.130 --> 00:00:29.530
+A tela vGPU Devices mostra as dezesseis funções virtuais. Cada uma pode se tornar uma vGPU com o próprio perfil.
+
+00:00:29.530 --> 00:00:35.790
+Abra o menu de ações do primeiro dispositivo vGPU e selecione Enable para dar a ele um perfil.
+
+00:00:37.880 --> 00:00:43.170
+Abra a lista Type para ver os perfis de vGPU que o driver da A2 oferece.
+
+00:00:43.170 --> 00:00:51.470
+Cada perfil define a fatia de memória da GPU. O A2-1Q dá um gigabyte, o A2-16Q os dezesseis inteiros.
+
+00:00:51.470 --> 00:00:58.360
+Selecione NVIDIA A2-8Q, uma vGPU com oito gigabytes de memória de GPU, metade da placa.
+
+00:00:58.360 --> 00:01:03.330
+Salve a escolha. O host cria a vGPU naquela função virtual.
+
+00:01:03.330 --> 00:01:11.060
+O dispositivo agora aparece como Enabled com o tipo de vGPU NVIDIA A2-8Q, pronto para uma máquina virtual.
+
+00:01:11.060 --> 00:01:21.220
+Aqui está a demo-vgpu-1, uma pequena máquina virtual SLES 16.1 com o driver guest da NVIDIA. Abra o menu de ações dela
+
+00:01:21.220 --> 00:01:25.380
+e selecione Edit Config para mudar o hardware dela.
+
+00:01:25.380 --> 00:01:33.620
+Selecione a aba PCI Devices. As vGPUs habilitadas são oferecidas aqui junto com os dispositivos de passthrough.
+
+00:01:33.620 --> 00:01:41.150
+Em Available PCI Devices, selecione a vGPU que você acabou de habilitar, o primeiro dispositivo na A2.
+
+00:01:42.750 --> 00:01:49.180
+A vGPU agora faz parte do hardware da máquina virtual, como qualquer outro dispositivo PCI.
+
+00:01:49.180 --> 00:01:52.450
+Selecione Save para manter a mudança.
+
+00:01:52.450 --> 00:01:59.960
+A vGPU é anexada na inicialização, então selecione Save and Restart.
+
+00:01:59.960 --> 00:02:06.030
+A máquina virtual reiniciou e está rodando novamente, agora com a própria fatia da A2.
+
+00:02:06.030 --> 00:02:11.280
+Para verificar de dentro do guest, abra o console no WebVNC.
+
+00:02:14.380 --> 00:02:18.890
+Faça login como o usuário sles, com a senha que o cloud-init definiu.
+
+00:02:21.500 --> 00:02:27.140
+Rode o nvidia-smi, a ferramenta de gerenciamento da NVIDIA, dentro do guest.
+
+00:02:27.140 --> 00:02:37.480
+O guest vê uma NVIDIA A2-8Q com oito gigabytes de memória de GPU, sua fatia fixa da placa física.
+
+00:02:37.480 --> 00:02:45.473
+Uma A2 pode atender até dezesseis máquinas virtuais dessa forma. Escolha perfis maiores ou menores para cada carga de trabalho.

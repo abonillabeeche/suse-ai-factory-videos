@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.440
+O que fazer quando um modelo não cabe na memória de uma máquina? Divida-o em dois DGX Sparks com paralelismo de tensor.
+
+00:00:08.440 --> 00:00:15.550
+Um modelo, dois pods: um head no Spark um e um worker no Spark dois, cada um do seu próprio deployment.
+
+00:00:15.550 --> 00:00:20.650
+Selecione o pod head para ver como o servidor vLLM é iniciado.
+
+00:00:20.650 --> 00:00:25.320
+Selecione Show Configuration para abrir a especificação do pod.
+
+00:00:25.320 --> 00:00:29.870
+Selecione a aba YAML para ler o comando de início do vLLM.
+
+00:00:29.870 --> 00:00:36.680
+O vLLM roda com tensor parallel size dois em dois nós, então cada Spark guarda metade de cada camada.
+
+00:00:36.680 --> 00:00:45.430
+O modelo é GLM-cinco ponto três-Flash, quantizado no formato NVFP4 de quatro bits para que suas metades caibam na memória.
+
+00:00:45.430 --> 00:00:50.190
+Selecione a aba Config para ver o mesmo pod como um formulário.
+
+00:00:50.190 --> 00:00:56.710
+Selecione Resources para verificar o que o contêiner do vLLM solicita.
+
+00:00:56.710 --> 00:01:03.540
+Cada pod solicita uma GPU NVIDIA, então cada Spark entrega seu GB10 inteiro ao modelo.
+
+00:01:03.540 --> 00:01:10.610
+Um service publica o head como um único endpoint compatível com OpenAI. Os clientes nunca veem a divisão.
+
+00:01:10.610 --> 00:01:17.880
+O log do worker mostra o NCCL usando RoCE: as metades conversam pelo link ConnectX-sete entre os Sparks.
+
+00:01:17.880 --> 00:01:23.410
+Faça uma pergunta ao modelo pelo gateway. A resposta vem das duas máquinas trabalhando juntas.
+
+00:01:23.410 --> 00:01:30.950
+As duas GPUs GB10 estão ocupadas ao mesmo tempo, cada uma servindo sua metade do modelo.
+
+00:01:30.950 --> 00:01:40.027
+Um modelo maior do que uma máquina roda em duas, como uma única carga de trabalho. A seguir, você coloca vários modelos atrás de uma única API.

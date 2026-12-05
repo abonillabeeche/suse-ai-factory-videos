@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.030
+Antes de um cluster de GPUs ir para os usuários, carregue todas as GPUs ao mesmo tempo e compare os números. Um único Job do Kubernetes faz isso.
+
+00:00:10.030 --> 00:00:15.690
+No demo-ai, abra o shell do kubectl para verificar o que o cluster oferece.
+
+00:00:15.690 --> 00:00:24.680
+Liste os nós com a arquitetura, as GPUs agendáveis e o modelo de GPU de cada um.
+
+00:00:24.680 --> 00:00:31.060
+Três workers Arm64, cada um com uma NVIDIA A2 em seu próprio host Ampere.
+
+00:00:31.060 --> 00:00:35.680
+Abra Import YAML para criar o Job de burn-in.
+
+00:00:35.680 --> 00:00:43.770
+Três pods executam o gerador de carga DCGM por quatro minutos. A antiafinidade mantém dois pods fora do mesmo nó.
+
+00:00:43.770 --> 00:00:46.790
+Selecione Import para iniciar o Job.
+
+00:00:50.030 --> 00:00:56.920
+O scheduler colocou um pod em cada worker de GPU.
+
+00:00:56.920 --> 00:01:15.800
+Para cada pod, exiba o nó dele, o throughput medido e a utilização, a potência e a temperatura do nvidia-smi.
+
+00:01:15.800 --> 00:01:26.660
+As três A2 entregam praticamente o mesmo throughput em carga máxima e no limite de potência delas. Nenhuma placa se destaca.
+
+00:01:26.660 --> 00:01:33.650
+Quatro minutos depois, o Job relata três de três conclusões. Todas as GPUs passaram sob carga.
+
+00:01:33.650 --> 00:01:41.820
+Execute o mesmo Job após uma manutenção ou uma atualização de driver para detectar uma placa fraca cedo.
+
+00:01:41.820 --> 00:01:49.814
+As três GPUs estão comprovadas sob carga. A seguir, você conecta os nós de GPU com rede RDMA.

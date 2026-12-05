@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.790
+Atualizar um aplicativo em cada loja manualmente não escala. Aponte o Fleet para um repositório Git, e cada loja recebe o build certo para o hardware dela.
+
+00:00:09.790 --> 00:00:17.270
+Cada cluster de loja tem labels com o número da loja, a região e o acelerador. Essas três lojas são apenas com CPU.
+
+00:00:17.270 --> 00:00:23.650
+O repositório Git contém um Helm chart, o simulador de câmera e o detector, além de um arquivo do Fleet.
+
+00:00:23.650 --> 00:00:33.290
+O arquivo do Fleet lê os labels de cada cluster. Uma loja amd recebe o build com GPU Radeon, e todas as outras lojas recebem o build com CPU.
+
+00:00:33.290 --> 00:00:39.190
+No Continuous Delivery, crie um app bundle a partir do Git chamado demo-store-analytics.
+
+00:00:41.280 --> 00:00:45.990
+Informe a URL do repositório, a branch main e o caminho store-analytics.
+
+00:00:52.980 --> 00:00:58.220
+Selecione manually selected clusters e, em seguida, adicione um cluster selector.
+
+00:01:00.280 --> 00:01:07.550
+Faça o label accel corresponder a amd e none, para que o aplicativo chegue a todas as máquinas de loja e a mais nenhuma.
+
+00:01:09.200 --> 00:01:13.950
+A pré-visualização lista exatamente os três clusters de lojas.
+
+00:01:20.020 --> 00:01:26.560
+O repositório é privado, então selecione a secret da deploy key somente leitura para a autenticação no Git.
+
+00:01:26.560 --> 00:01:33.310
+Selecione Enable self-healing, para que o Fleet corrija qualquer mudança feita manualmente em uma loja.
+
+00:01:33.310 --> 00:01:41.020
+Selecione Create. O Fleet gera um bundle por loja, e o agent de cada loja puxa o dele.
+
+00:01:41.020 --> 00:01:45.460
+Alguns minutos depois, as três lojas relatam o aplicativo pronto.
+
+00:01:45.460 --> 00:01:54.750
+Na loja 0201, o aplicativo conta as pessoas na transmissão da câmera do checkout com o build com CPU do detector.
+
+00:01:54.750 --> 00:02:05.180
+Alguém apagou o aplicativo na loja 0201 manualmente. O Fleet o restaurou imediatamente, como mostra a idade do deployment.
+
+00:02:05.180 --> 00:02:14.113
+Um repositório, todas as lojas, o build certo para cada máquina. A seguir, um assistente privado atende a equipe das lojas.

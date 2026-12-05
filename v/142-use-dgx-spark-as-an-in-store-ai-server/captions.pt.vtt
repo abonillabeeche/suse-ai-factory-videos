@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.330
+Um DGX Spark na sala dos fundos se torna o servidor de IA da loja zero um zero sete, gerenciado com as mesmas labels de qualquer outra loja.
+
+00:00:10.330 --> 00:00:16.140
+Este cluster roda em dispositivos DGX Spark e Jetson e já está registrado no Rancher.
+
+00:00:16.140 --> 00:00:24.500
+Os clusters de lojas só com CPU, como demo-store-0202, ficam na mesma lista dos clusters K3s.
+
+00:00:24.500 --> 00:00:30.130
+Abra o cluster Spark. Ele carrega as mesmas labels de loja que as outras lojas.
+
+00:00:30.130 --> 00:00:36.350
+Número da loja zero um zero sete, região east, e acelerador nvidia em vez de none.
+
+00:00:36.350 --> 00:00:43.450
+O Spark um é um nó worker neste cluster, um dos dois DGX Sparks que servem os modelos grandes.
+
+00:00:43.450 --> 00:00:52.070
+O GPU Operator mantém a stack de driver e o device plugin rodando nos dispositivos, gerenciado como qualquer aplicativo.
+
+00:00:52.070 --> 00:01:02.020
+O Fleet vê o Spark com as labels de loja dele, ao lado das lojas só com CPU, pronto para rollouts que selecionam por label.
+
+00:01:02.020 --> 00:01:11.203
+Lojas com NVIDIA e lojas só com CPU, um único modelo de gerenciamento. A seguir, as cargas de trabalho de borda ganham a GPU.
