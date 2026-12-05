@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.800
+Envie um modelo de detecção mais novo primeiro para uma loja piloto, verifique-o e depois faça o roll para todo lugar, tudo pelo Git, com rollback de um comando.
+
+00:00:10.800 --> 00:00:19.000
+Cada cluster de loja tem um label de ring. A loja 0201 é o ring canary, as outras lojas são o ring principal.
+
+00:00:19.000 --> 00:00:27.010
+No repositório do Fleet, a regra do ring canary agora define a versão dois do modelo. Faça commit e push da mudança.
+
+00:00:27.010 --> 00:00:35.220
+O commit chega ao Git. O Fleet o detecta na próxima varredura, sem nenhum comando enviado a qualquer loja.
+
+00:00:35.220 --> 00:00:42.640
+O aplicativo de analytics da loja piloto agora roda a versão dois, o detector RT-DETRv2 mais novo, na mesma câmera.
+
+00:00:42.640 --> 00:00:49.250
+Ela continua contando pessoas na taxa de quadros habitual, então o novo modelo cabe nesta caixa.
+
+00:00:49.250 --> 00:00:54.330
+Uma loja do ring principal ainda roda a versão um. Só o canary mudou.
+
+00:00:54.330 --> 00:01:01.920
+Promova-o. Defina a versão dois como padrão para todas as lojas, depois faça commit e push.
+
+00:01:01.920 --> 00:01:09.290
+O Fleet faz o roll do novo modelo para as lojas restantes. Esta loja do ring principal agora também roda a versão dois.
+
+00:01:09.290 --> 00:01:18.160
+Se algo der errado, reverta os dois commits e faça push. O Fleet aplica o revert como qualquer outro commit.
+
+00:01:18.160 --> 00:01:26.870
+Alguns minutos depois, a loja piloto volta para a versão um, o detector RT-DETR com que começou.
+
+00:01:26.870 --> 00:01:36.496
+As atualizações de modelo se tornam em etapas, verificadas e reversíveis. A seguir, você protege as cargas de trabalho de IA na caixa da loja.

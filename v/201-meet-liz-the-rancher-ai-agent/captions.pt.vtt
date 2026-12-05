@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.310
+Qual cluster está mais perto de ficar sem memória? Pergunte à Liz, a agente de IA integrada ao Rancher, e receba a resposta dos seus clusters em tempo real.
+
+00:00:10.310 --> 00:00:19.170
+A Liz fica no cabeçalho do Rancher, ao lado de todas as páginas. Selecione Ask Liz para abri-la ao lado da lista de clusters.
+
+00:00:19.170 --> 00:00:29.500
+Por trás da Liz, agentes especializados cobrem Rancher, Fleet, provisionamento e virtualização. Você pode escolher um, ou deixar a Liz escolher.
+
+00:00:29.500 --> 00:00:37.640
+Faça uma pergunta de capacidade sobre dois clusters em palavras simples, como faria com um colega.
+
+00:00:37.640 --> 00:00:44.370
+A Liz consulta os dois clusters em tempo real pelas ferramentas do Rancher e responde com os números de memória de cada um.
+
+00:00:44.370 --> 00:00:51.480
+Aprofunde em um cluster. A Liz mantém o contexto e desce até os nós.
+
+00:00:51.480 --> 00:00:56.790
+A resposta lista cada nó do harvester-ai com o uso de CPU e memória dele.
+
+00:00:56.790 --> 00:01:05.620
+Cada resposta indica como a Liz escolheu o agente, aqui por seleção adaptativa, sem roteamento manual.
+
+00:01:05.620 --> 00:01:14.011
+A Liz transforma perguntas do Rancher em respostas em segundos. A seguir, veja como a Liz roda em um modelo hospedado por você mesmo.

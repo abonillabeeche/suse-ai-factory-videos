@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.910
+A Liz pode rodar inteiramente no seu próprio hardware. Aqui ela usa um modelo aberto em duas DGX Sparks, acessado por um gateway LiteLLM no laboratório.
+
+00:00:10.910 --> 00:00:19.120
+Nas configurações do AI Assistant, a Liz suporta provedores de nuvem, Ollama e qualquer endpoint compatível com OpenAI.
+
+00:00:19.120 --> 00:00:25.530
+Este Rancher usa a opção Custom, que funciona com qualquer servidor de modelos que fale a API OpenAI.
+
+00:00:25.530 --> 00:00:32.300
+A URL do endpoint aponta para o gateway LiteLLM, que roda no cluster de GPUs no laboratório.
+
+00:00:32.300 --> 00:00:36.160
+A chave pertence ao gateway, não a uma conta de nuvem.
+
+00:00:36.160 --> 00:00:42.380
+O modelo é GLM, um modelo aberto servido pelo vLLM em duas DGX Sparks.
+
+00:00:42.380 --> 00:00:49.510
+No cluster Spark, o servidor de modelos roda como deployments comuns do Kubernetes, gerenciados no Rancher.
+
+00:00:49.510 --> 00:00:55.560
+Um head e um worker dividem o modelo entre as duas Sparks, para que ele caiba na memória de GPU delas.
+
+00:00:55.560 --> 00:01:01.630
+O router LiteLLM à frente dele é apenas mais um deployment no mesmo cluster.
+
+00:01:01.630 --> 00:01:09.050
+Agora faça uma pergunta à Liz como de costume. A pergunta e os dados do cluster ficam dentro do laboratório.
+
+00:01:09.050 --> 00:01:18.690
+Peça à Liz uma verificação de saúde curta do cluster Spark, aquele que serve o próprio modelo dela.
+
+00:01:18.690 --> 00:01:23.390
+A resposta vem do modelo auto-hospedado, sem nenhum serviço de nuvem no meio.
+
+00:01:23.390 --> 00:01:30.620
+O rodapé confirma. A Liz roda no provedor custom com o GLM.
+
+00:01:30.620 --> 00:01:39.807
+O mesmo agente, suas GPUs, e seus dados ficam no local. A seguir, a Liz diagnostica uma carga de trabalho com falha.

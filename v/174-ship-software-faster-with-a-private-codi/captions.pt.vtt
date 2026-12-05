@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Quarenta e seis segundos: esse foi o tempo que um agente de codificação levou para corrigir um teste que falhava, nas GPUs do próprio laboratório. Veja por que isso importa.
+
+00:00:10.720 --> 00:00:19.500
+Desenvolvedores querem agentes de codificação, mas o código-fonte não pode sair da empresa, e as cobranças por assento ou por token crescem a cada equipe.
+
+00:00:19.500 --> 00:00:28.970
+Segundo a própria história de AI factory da NVIDIA, agentes de engenharia de software fizeram dezoito anos de trabalho de desenvolvimento em pouco mais de um ano.
+
+00:00:28.970 --> 00:00:38.120
+Os desenvolvedores mantêm suas ferramentas. Um único gateway dá uma chave a cada equipe, e o modelo roda em GPUs que você possui.
+
+00:00:38.120 --> 00:00:47.320
+Aqui, o agente encontrou dois bugs, aplicou um patch de duas linhas e fez os dois testes passarem, usando cerca de vinte e nove mil tokens.
+
+00:00:47.320 --> 00:00:57.980
+O Observability conta tokens por aplicativo e por equipe, a base para o chargeback. Este gateway serviu setenta e cinco milhões de tokens em quatro semanas.
+
+00:00:57.980 --> 00:01:06.390
+Pese isso com seus próprios números. O gasto por token cresce a cada requisição, enquanto a capacidade própria é um custo mensal fixo.
+
+00:01:06.390 --> 00:01:16.900
+Os modelos acompanham como construí-lo: um modelo grande em duas DGX Sparks, um gateway, o agente de codificação e o uso por aplicativo.
+
+00:01:16.900 --> 00:01:23.768
+As mesmas ferramentas, seus modelos. A seguir, inspeção de qualidade na linha de produção.

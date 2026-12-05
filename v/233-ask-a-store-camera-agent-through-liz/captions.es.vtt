@@ -1,31 +1,31 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.970
+00:00:00.000 --> 00:00:12.210
 ¿Qué pasó en la tienda cuarenta y dos, en la caja uno, esta tarde? Pregunta en Rancher, y un agente personalizado de Liz consulta el modelo de visión de la propia tienda.
 
-00:00:11.970 --> 00:00:19.890
+00:00:12.210 --> 00:00:20.050
 Un agente personalizado, Store Cameras, conecta Liz con el agente de visión que se ejecuta dentro de la tienda.
 
-00:00:19.890 --> 00:00:25.190
+00:00:20.050 --> 00:00:25.190
 Selecciona Ask Liz en el encabezado para abrir el panel de chat.
 
-00:00:25.190 --> 00:00:29.620
+00:00:25.190 --> 00:00:29.450
 Selecciona el agente Store Cameras para esta pregunta.
 
-00:00:31.260 --> 00:00:38.000
+00:00:31.090 --> 00:00:38.000
 Pregunta por una tienda, una cámara y una ventana de tiempo.
 
-00:00:38.000 --> 00:00:47.510
+00:00:38.000 --> 00:00:47.260
 El modelo de visión de la tienda muestreó la grabación. Liz devuelve su línea de tiempo, con los momentos marcados para revisión.
 
-00:00:47.510 --> 00:00:53.900
+00:00:47.260 --> 00:00:54.430
 Haz una pregunta de seguimiento sobre otra cámara, ahora mismo.
 
-00:00:53.900 --> 00:01:02.190
+00:00:54.430 --> 00:01:03.280
 El agente lee un fotograma de la transmisión en vivo de la cámara en la tienda y lo describe. Solo regresa texto.
 
-00:01:02.190 --> 00:01:15.600
+00:01:03.280 --> 00:01:16.530
 En el clúster de la tienda, las transmisiones de las cámaras, el modelo de visión, el agente y su servidor MCP se ejecutan todos en el equipo de la tienda.
 
-00:01:15.600 --> 00:01:29.974
+00:01:16.530 --> 00:01:30.363
 La central pregunta, la tienda responde, y el video nunca sale de la tienda. Crédito del material: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético.

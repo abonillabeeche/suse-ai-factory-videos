@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.660
+Um banco, um hospital ou uma agência pode usar IA generativa sem que os dados saiam do controle deles? Sim, quando os modelos rodam na própria infraestrutura.
+
+00:00:10.660 --> 00:00:17.780
+Bancos, hospitais e agências guardam os dados que a IA mais precisa, e regras rígidas mantêm esses dados dentro.
+
+00:00:17.780 --> 00:00:26.720
+Segundo histórias de clientes da NVIDIA, um banco global melhorou a precisão da detecção de fraudes em vinte por cento, com modelos nos próprios sistemas.
+
+00:00:26.720 --> 00:00:34.520
+Um assistente de terapia intensiva em hardware local economizou quinhentas e cinquenta horas por leito a cada ano, sem depender da nuvem.
+
+00:00:34.520 --> 00:00:43.620
+Cada camada fica sob seu controle: suas GPUs, um gateway com chaves e guardrails, segurança em runtime e uma trilha de auditoria.
+
+00:00:43.620 --> 00:00:52.320
+Neste laboratório, o gateway bloqueou uma tentativa de prompt injection antes de ela chegar ao modelo, e o Observability emitiu um alerta.
+
+00:00:52.320 --> 00:00:59.540
+Cada requisição é contada por aplicativo e por modelo, então uso, custo e acesso podem ser auditados.
+
+00:00:59.540 --> 00:01:07.490
+Isso transforma a IA de uma questão de conformidade em um serviço aprovado, com dados, chaves e modelos na sua jurisdição.
+
+00:01:07.490 --> 00:01:17.960
+Para construir, siga a trilha de aprendizado: a plataforma, clusters de GPUs, modelos, segurança e agentes que operam tudo isso.
+
+00:01:17.960 --> 00:01:23.929
+Seus dados, suas regras. Comece pelos blocos de construção do AI Factory.

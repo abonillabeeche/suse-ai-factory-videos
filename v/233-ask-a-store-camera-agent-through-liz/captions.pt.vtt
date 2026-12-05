@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.180
+O que aconteceu na loja quarenta e dois, no caixa um, esta tarde? Pergunte no Rancher, e um agente Liz personalizado pergunta ao modelo de visão da própria loja.
+
+00:00:10.180 --> 00:00:16.410
+Um agente personalizado, Store Cameras, conecta a Liz ao agente de visão que roda dentro da loja.
+
+00:00:16.410 --> 00:00:20.720
+Selecione Ask Liz no cabeçalho para abrir o painel de chat.
+
+00:00:20.720 --> 00:00:24.980
+Selecione o agente Store Cameras para esta pergunta.
+
+00:00:26.620 --> 00:00:32.600
+Pergunte sobre uma loja, uma câmera e uma janela de tempo.
+
+00:00:32.600 --> 00:00:40.350
+O modelo de visão da loja amostrou a gravação. A Liz retorna a linha do tempo dele, com os momentos marcados para revisão.
+
+00:00:40.350 --> 00:00:46.750
+Faça uma pergunta de acompanhamento sobre outra câmera, agora mesmo.
+
+00:00:46.750 --> 00:00:52.920
+O agente lê um quadro do stream ao vivo da câmera na loja e o descreve. Apenas texto volta.
+
+00:00:52.920 --> 00:01:03.080
+No cluster da loja, os streams das câmeras, o modelo de visão, o agente e o servidor MCP dele rodam todos na máquina da loja.
+
+00:01:03.080 --> 00:01:14.560
+A matriz pergunta, a loja responde, e o vídeo nunca sai da loja. Crédito da filmagem: NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintética.

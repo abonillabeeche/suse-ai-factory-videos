@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.760
+Uma caixa chega a uma loja nova, alguém a conecta e vai embora. O Elemental a registra, instala o sistema operacional e a adiciona ao Rancher na primeira inicialização.
+
+00:00:11.760 --> 00:00:19.050
+No OS Management, um endpoint de registro define como as novas caixas das lojas se identificam e quais labels recebem.
+
+00:00:19.050 --> 00:00:24.170
+Selecione demo-stores para ver o que uma caixa nova recebe quando chama o servidor.
+
+00:00:24.170 --> 00:00:31.110
+A configuração dele diz a cada caixa para instalar no primeiro disco e reinicializar, sem nenhuma entrada no local.
+
+00:00:31.110 --> 00:00:38.390
+A mídia de instalação criada para esse endpoint é enviada uma única vez. Toda caixa nova inicializa a mesma imagem.
+
+00:00:38.390 --> 00:00:47.100
+Aqui, uma máquina virtual faz o papel da caixa enviada para a loja 0301. O número de série dela é 0301.
+
+00:00:47.100 --> 00:00:52.010
+Conectá-la é tudo o que acontece na loja. Abra o menu de ações.
+
+00:00:52.010 --> 00:00:58.180
+Selecione Start para ligar a caixa.
+
+00:00:58.180 --> 00:01:04.810
+Na primeira inicialização, a caixa contata o Rancher e se registra. Ela aparece no inventário de máquinas.
+
+00:01:04.810 --> 00:01:08.320
+Selecione-a para ver os labels que recebeu.
+
+00:01:08.320 --> 00:01:16.010
+O número da loja veio do número de série da caixa. Region e accelerator vieram do endpoint.
+
+00:01:16.010 --> 00:01:26.780
+Uma definição de cluster para a loja 0301 reivindica a máquina. Ela instala o sistema operacional e o K3s e fica Active.
+
+00:01:26.780 --> 00:01:34.970
+Como ela carrega os labels da loja, o Fleet faz o deploy do aplicativo de analytics da loja nela imediatamente.
+
+00:01:34.970 --> 00:01:44.783
+Conectar, ligar, pronto: a loja 0301 roda seus aplicativos sem um técnico. A seguir, você atualiza todas as caixas das lojas em ondas.

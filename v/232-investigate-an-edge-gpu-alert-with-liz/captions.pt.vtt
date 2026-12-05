@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.930
+A GPU de uma loja ficou ociosa, e a loja não tem pessoal de TI. Peça à Liz para descobrir o que aconteceu a partir da matriz.
+
+00:00:08.930 --> 00:00:14.340
+A GPU da caixa da loja quarenta e dois ficou ociosa, embora o cluster mostre Active.
+
+00:00:14.340 --> 00:00:18.860
+Selecione Ask Liz no cabeçalho para abrir o painel de chat.
+
+00:00:18.860 --> 00:00:25.380
+Selecione o agente do Rancher, que pode ler pods, eventos e logs em qualquer cluster gerenciado.
+
+00:00:27.060 --> 00:00:42.280
+Pergunte à Liz por que a GPU da loja quarenta e dois está ociosa, e para verificar os pods de analytics e o log do detector.
+
+00:00:45.280 --> 00:00:59.690
+A Liz lê os pods do cluster da loja e o log do detector. O stream da câmera sumiu, então o detector não tem frames para a GPU. A Liz sugere verificar o servidor de câmera e o caminho de rede dele.
+
+00:00:59.690 --> 00:01:07.969
+Causa raiz a partir da matriz, sem visita à loja. A seguir, um agente personalizado pergunta diretamente à câmera da loja.

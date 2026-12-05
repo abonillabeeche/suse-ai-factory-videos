@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.790
+Segunda-feira de manhã, uma frota de lojas, uma pergunta: quais estão offline ou atrasadas nas atualizações? Pergunte à Liz em vez de verificar loja por loja.
+
+00:00:10.790 --> 00:00:18.370
+Uma nova versão do aplicativo de analytics das lojas acabou de ser commitada. O repositório não está pronto em todas as lojas.
+
+00:00:18.370 --> 00:00:22.680
+Selecione Ask Liz no cabeçalho para abrir o painel de chat.
+
+00:00:22.680 --> 00:00:28.940
+Selecione o agente Continuous Delivery, que lê clusters, repositórios e bundles do Fleet.
+
+00:00:30.580 --> 00:00:37.850
+Pergunte quais clusters de lojas estão desconectados neste momento.
+
+00:00:37.850 --> 00:00:43.540
+A Liz verifica o status de conexão dos clusters e nomeia o cluster de lojas que está desconectado.
+
+00:00:43.540 --> 00:00:51.520
+Pergunte quais lojas não estão prontas para a versão mais recente do store analytics, e por quê.
+
+00:00:51.520 --> 00:00:57.880
+A Liz lê o status do repositório e lista os clusters de lojas que não estão prontos para a nova versão.
+
+00:00:57.880 --> 00:01:03.340
+A lista de clusters do Fleet mostra as mesmas duas lojas atrás do resto da frota.
+
+00:01:03.340 --> 00:01:07.090
+A loja zero dois zero dois perdeu a conexão.
+
+00:01:07.090 --> 00:01:14.100
+A loja zero dois zero três está conectada, mas a nova versão dela não está pronta.
+
+00:01:14.100 --> 00:01:21.981
+Triagem de toda a frota em uma única conversa. A seguir, a Liz planeja um rollout de modelo para as lojas.

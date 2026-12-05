@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.980
+Duas da manhã, e um aplicativo fica caindo. Em vez de uma sala de guerra, uma única conversa encontra a causa e propõe a correção.
+
+00:00:08.980 --> 00:00:17.980
+Incidentes fazem as pessoas circularem entre dashboards, logs e tickets. A maior parte do tempo vai para encontrar a causa, não para corrigi-la.
+
+00:00:17.980 --> 00:00:26.200
+Segundo histórias de parceiros da NVIDIA, agentes de IA reduzem em cinquenta e cinco por cento o tempo para resumir e revisar casos complexos.
+
+00:00:26.200 --> 00:00:35.150
+A Liz funciona dentro do Rancher. Com o agente do Observability, ela lê topologia, eventos, métricas e logs, e explica o que quebrou.
+
+00:00:35.150 --> 00:00:40.310
+As mudanças sempre vêm como um plano, e nada acontece até uma pessoa confirmar.
+
+00:00:40.310 --> 00:00:49.110
+Neste laboratório, a Liz rastreou um serviço cart reiniciando até o limite de memória dele, usando a saúde e os eventos do Observability.
+
+00:00:49.110 --> 00:00:57.710
+Em outro caso, ela encontrou um endereço de banco de dados errado e propôs a correção. Após a aprovação, o aplicativo voltou a rodar.
+
+00:00:57.710 --> 00:01:05.460
+Meça o tempo até a causa raiz e o tempo até a resolução. Cada passo da Liz é visível, e cada mudança é aprovada.
+
+00:01:05.460 --> 00:01:16.160
+Os vídeos da Liz constroem isso: conheça a Liz, diagnostique um aplicativo que cai, investigue com o Observability e revise os planos primeiro.
+
+00:01:16.160 --> 00:01:22.940
+Menos salas de guerra, correções mais rápidas. A seguir, IA privada para dados regulados.

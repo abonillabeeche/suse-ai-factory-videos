@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.920
+Toda empresa tem a resposta em algum lugar, em uma pasta ou em uma wiki. Um assistente privado a encontra em segundos, sem enviar uma palavra para fora.
+
+00:00:09.920 --> 00:00:18.670
+Os funcionários perdem tempo caçando em manuais e intranets, e chatbots públicos não conseguem ver documentos privados. Nem deveriam.
+
+00:00:18.670 --> 00:00:28.310
+Segundo histórias de clientes da NVIDIA, um assistente de clínica em um pequeno dispositivo local reduziu o tempo de resposta de cinco minutos para dois segundos.
+
+00:00:28.310 --> 00:00:36.120
+A recuperação encontra a passagem certa nos seus documentos, e um modelo aberto na sua própria GPU escreve a resposta.
+
+00:00:36.120 --> 00:00:45.040
+Neste laboratório, um assistente de loja responde a uma pergunta de devolução a partir da política da própria loja e nomeia o documento que usou.
+
+00:00:45.040 --> 00:00:54.870
+Ele roda um modelo aberto de cento e vinte bilhões de parâmetros em uma única caixa AMD da loja e dá os passos do alarme do freezer a partir do procedimento de cadeia de frio.
+
+00:00:54.870 --> 00:01:03.720
+Para a sede, o blueprint de RAG do AI Factory instala o servidor de modelo, o banco de dados vetorial e o chat em um único assistente.
+
+00:01:03.720 --> 00:01:11.690
+Meça o tempo até a resposta, os tickets evitados e o tempo de integração, enquanto documentos e perguntas ficam dentro da sua rede.
+
+00:01:11.690 --> 00:01:21.830
+A trilha de aprendizado constrói isso: um assistente de loja, o blueprint de RAG, um gateway para muitos modelos e o uso por aplicativo.
+
+00:01:21.830 --> 00:01:28.712
+Traga seus documentos e mantenha seus dados. A seguir, um assistente de programação privado.

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.750
+Deixe o AI Assistant integrado do Observability investigar um serviço insalubre e depois verifique a hipótese dele nas métricas para as quais ele aponta.
+
+00:00:09.750 --> 00:00:18.300
+O serviço catalogue do aplicativo sock-shop está insalubre. Os monitors dele sinalizam erros HTTP 5xx e respostas lentas.
+
+00:00:18.300 --> 00:00:25.140
+Selecione o ícone do AI Assistant na barra superior. Ele abre com a visualização atual como contexto.
+
+00:00:25.140 --> 00:00:32.640
+Peça a ele para encontrar a causa raiz deste problema. Não é preciso linguagem de consulta.
+
+00:00:32.640 --> 00:00:39.500
+A pergunta se torna uma investigação. Ele chama tools em rodadas para ler saúde, eventos e métricas.
+
+00:00:39.500 --> 00:00:44.970
+Ele parte de algumas causas possíveis e testa cada uma contra os dados em tempo real.
+
+00:00:44.970 --> 00:00:52.900
+O relatório final abre com a causa raiz em que ele se decidiu, classificada por severidade, para o serviço catalogue.
+
+00:00:52.900 --> 00:00:57.070
+Selecione See more para ler o relatório inteiro, não apenas o resumo.
+
+00:00:57.070 --> 00:01:04.270
+Tabelas apresentam as evidências por trás da hipótese, extraídas dos dados em tempo real que ele consultou.
+
+00:01:04.270 --> 00:01:10.330
+Ele também lista as causas que descartou, e o porquê, para que você possa acompanhar o raciocínio dele.
+
+00:01:10.330 --> 00:01:16.520
+As actions dele apontam direto para as evidências. Selecione o link para o serviço catalogue.
+
+00:01:16.520 --> 00:01:21.850
+A página do serviço abre atrás do chat. Selecione Close para guardar o assistente.
+
+00:01:21.850 --> 00:01:27.860
+Selecione a aba Metrics do serviço catalogue para verificar a hipótese.
+
+00:01:27.860 --> 00:01:35.750
+A taxa de erros HTTP confirma o problema. Os erros ficam em zero por um tempo e depois voltam em rajadas.
+
+00:01:35.750 --> 00:01:44.400
+A latência do nonagésimo quinto percentil sobe nos mesmos períodos, então requisições com falha e lentas andam juntas.
+
+00:01:44.400 --> 00:01:52.332
+Uma investigação com evidências e uma hipótese que você pode verificar. A seguir, construa um dashboard apenas pedindo.

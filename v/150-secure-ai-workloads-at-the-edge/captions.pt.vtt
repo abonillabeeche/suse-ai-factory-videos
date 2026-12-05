@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.230
+Mantenha o vídeo das câmeras dentro da loja. Deixe a camada de segurança aprender o aplicativo de analytics e, depois, bloquear tudo o que ele não precisa.
+
+00:00:10.230 --> 00:00:17.130
+O cluster da loja roda o NeuVector. Abra-o a partir do Rancher, com o single sign-on do Rancher.
+
+00:00:18.780 --> 00:00:23.290
+Abra os grupos. O NeuVector cria um para cada workload que vê.
+
+00:00:24.940 --> 00:00:30.330
+O aplicativo de analytics está em Discover, tanto para rede quanto para processos.
+
+00:00:32.380 --> 00:00:40.590
+Enquanto ele rodou, o NeuVector aprendeu as conexões do aplicativo como regras. Consultas de nomes, e vídeo do servidor de câmeras.
+
+00:00:42.640 --> 00:00:46.420
+Ele também aprendeu quais programas rodam dentro do contêiner.
+
+00:00:46.420 --> 00:00:49.010
+Agora mude o aplicativo para Protect.
+
+00:00:50.650 --> 00:00:54.280
+Protect para as regras de rede e para os processos.
+
+00:00:58.890 --> 00:01:03.140
+O aplicativo de analytics agora roda em modo Protect.
+
+00:01:03.140 --> 00:01:07.940
+Agora aja como um atacante dentro do contêiner de analytics.
+
+00:01:07.940 --> 00:01:25.720
+O próprio Python do aplicativo tenta uma conexão de saída inesperada, para um servidor fora do cluster da loja.
+
+00:01:25.720 --> 00:01:29.380
+A conexão falha, e o comando termina com um erro.
+
+00:01:29.380 --> 00:01:39.450
+Depois, ele tenta iniciar o curl, um programa que o aplicativo nunca executou.
+
+00:01:39.450 --> 00:01:45.230
+O curl não está na lista de processos aprendidos, então não tem permissão para iniciar.
+
+00:01:50.880 --> 00:01:57.790
+Ambas as tentativas são registradas como eventos de segurança. O processo bloqueado, com seu contêiner e grupo,
+
+00:01:57.790 --> 00:02:02.900
+e a conexão de saída negada, com seu destino.
+
+00:02:02.900 --> 00:02:12.581
+O vídeo da loja fica na loja, e os pods de IA rodam apenas o que devem. A seguir, você corta a WAN da loja e vê que ela continua funcionando.

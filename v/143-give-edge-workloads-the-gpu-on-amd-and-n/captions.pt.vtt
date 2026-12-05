@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.560
+Um único modelo de deployment pode cobrir caixas de loja AMD e NVIDIA? Exponha cada GPU como um recurso do Kubernetes e agende contra ela.
+
+00:00:10.560 --> 00:00:18.020
+Na caixa de loja AMD, abra o shell do kubectl para ver o que o scheduler sabe sobre o nó.
+
+00:00:18.020 --> 00:00:39.330
+Liste o nó com o sistema operacional e as GPUs AMD que ele oferece.
+
+00:00:39.330 --> 00:00:49.230
+Um device plugin expõe a GPU integrada Radeon como amd.com/gpu, compartilhada por até quatro cargas de trabalho.
+
+00:00:49.230 --> 00:00:56.130
+O plugin roda como um DaemonSet, então toda caixa de loja AMD o recebe automaticamente.
+
+00:00:56.130 --> 00:01:00.990
+Abra o Import YAML
+
+00:01:00.990 --> 00:01:07.700
+e cole um pod que solicita uma amd.com/gpu e a verifica com PyTorch no ROCm.
+
+00:01:07.700 --> 00:01:11.050
+Selecione Import para criá-lo.
+
+00:01:17.860 --> 00:01:21.270
+Leia o log do pod.
+
+00:01:21.270 --> 00:01:30.590
+O PyTorch no ROCm vê a Radeon 8060S e a memória que ele pode usar, e mede a velocidade de matriz em meia precisão dela.
+
+00:01:30.590 --> 00:01:37.700
+No cluster DGX Spark, abra o shell do kubectl para ver a GPU que cada nó oferece.
+
+00:01:37.700 --> 00:01:50.000
+Liste os nós de GPU com a arquitetura, as GPUs agendáveis e o modelo de GPU.
+
+00:01:50.000 --> 00:02:00.680
+O GPU Operator expõe o GB10 de cada Spark Arm64 como uma nvidia.com/gpu, rotulada com a família Blackwell.
+
+00:02:00.680 --> 00:02:04.620
+Abra o Import YAML para adicionar um pod de teste,
+
+00:02:04.620 --> 00:02:10.470
+o mesmo tipo de pod da caixa AMD, desta vez solicitando uma nvidia.com/gpu.
+
+00:02:10.470 --> 00:02:13.380
+Selecione Import para criá-lo.
+
+00:02:16.620 --> 00:02:32.020
+Mostre onde o pod roda, leia o log do gerador de carga dele e pergunte ao nvidia-smi quão ocupada está a GPU.
+
+00:02:32.020 --> 00:02:43.200
+Ele roda no Spark dois. O gerador de carga relata mais de oitenta teraflops de tensor, com o GB10 próximo da utilização total.
+
+00:02:43.200 --> 00:02:55.990
+As duas caixas de loja oferecem suas GPUs como recurso, amd.com/gpu ou nvidia.com/gpu. Os aplicativos escolhem pelo nome do recurso e pelo label accel.
+
+00:02:55.990 --> 00:03:06.323
+Os dois tipos de caixa de loja oferecem suas GPUs ao Kubernetes. A seguir, o Fleet distribui o aplicativo de análise de lojas para todas as lojas.

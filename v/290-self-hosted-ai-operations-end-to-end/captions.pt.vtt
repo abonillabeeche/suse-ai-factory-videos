@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.450
+Um cluster de GPUs, um modelo privado com seus documentos e um agente que ajuda a operar o cluster, vigiado pelo Observability e cercado pelo Security. Este é o ciclo completo.
+
+00:00:12.450 --> 00:00:20.350
+Tudo começa no Rancher. O cluster demo-ai roda em máquinas virtuais: um nó de control plane e três workers de GPU.
+
+00:00:20.350 --> 00:00:24.730
+Selecione o shell do kubectl no demo-ai.
+
+00:00:24.730 --> 00:00:32.020
+Liste os nós com as GPUs agendáveis.
+
+00:00:32.020 --> 00:00:39.150
+O GPU Operator transformou cada A2 em um recurso agendável, uma GPU por worker.
+
+00:00:39.150 --> 00:00:45.990
+No AI Factory Workloads, filtre as workloads do demo-ai.
+
+00:00:45.990 --> 00:00:53.070
+Ao lado do GPU Operator, há um endpoint de inferência e um chatbot com RAG, os três em execução.
+
+00:00:53.070 --> 00:00:56.440
+Abra o chatbot e faça login.
+
+00:01:00.850 --> 00:01:04.780
+Digite o sinal de cerquilha e selecione os runbooks da equipe.
+
+00:01:06.420 --> 00:01:12.690
+Pergunte como restaurar uma máquina virtual de um backup sem tocar na original.
+
+00:01:12.690 --> 00:01:18.530
+O modelo na A2 responde a partir do runbook, passo a passo, e lista as fontes.
+
+00:01:18.530 --> 00:01:24.820
+A Liz, agente do Rancher, usa o provedor customizado, apontado para o gateway de modelos do laboratório.
+
+00:01:24.820 --> 00:01:32.900
+O modelo dela é o GLM, servido nas próprias GPUs do laboratório, então as perguntas de operações também ficam no local.
+
+00:01:32.900 --> 00:01:38.580
+No harvester-ai, o pod demo-cart não está pronto e fica reiniciando.
+
+00:01:40.630 --> 00:01:46.650
+Abra a Liz e selecione o agente Observability dela.
+
+00:01:48.300 --> 00:01:59.110
+Pergunte por que o demo-cart fica reiniciando. O agente lê a saúde e os eventos do Observability.
+
+00:01:59.110 --> 00:02:05.370
+A causa raiz é memória. O contêiner do cart ultrapassa o limite, é morto e reinicia.
+
+00:02:09.050 --> 00:02:17.970
+Troque para o agente Rancher e peça para ele elevar o limite de memória para 256 megabytes.
+
+00:02:17.970 --> 00:02:21.680
+A Liz mostra a mudança exata e aguarda aprovação.
+
+00:02:21.680 --> 00:02:27.600
+Selecione Confirm para aplicá-la.
+
+00:02:29.550 --> 00:02:35.480
+Um novo pod demo-cart está em execução e se mantém de pé com o limite maior.
+
+00:02:35.480 --> 00:02:42.180
+O Observability monitora as GPUs atrás do modelo, aqui os DGX Sparks que servem o GLM.
+
+00:02:42.180 --> 00:02:47.880
+Tokens por segundo, divididos por modelo, mostram o quanto cada modelo trabalha.
+
+00:02:49.970 --> 00:02:53.880
+No Security, abra Policy e depois Groups.
+
+00:02:55.890 --> 00:03:02.490
+Toda conexão que um agente faz sai do sandbox dele por esse grupo supervisor, que roda em modo Protect.
+
+00:03:04.150 --> 00:03:06.800
+Selecione Network Rules.
+
+00:03:06.800 --> 00:03:14.340
+Somente essas conexões são permitidas, incluindo o gateway de modelos na porta 4000. Todo o resto é bloqueado.
+
+00:03:18.480 --> 00:03:24.850
+Quando um agente tentou enviar um arquivo de registro para um site externo, o Security negou a conexão e a registrou.
+
+00:03:26.910 --> 00:03:35.600
+Provisionar, servir, operar, observar, proteger. Uma plataforma, seu hardware, seus dados.
+
+00:03:35.600 --> 00:03:43.031
+Essas são operações de IA self-hosted, de ponta a ponta. Cada peça tem seu próprio vídeo na trilha de aprendizado.

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.460
+Um defeito detectado na linha custa centavos. Um encontrado por um cliente pode custar um recall. A IA de visão move a detecção para o início do processo.
+
+00:00:10.460 --> 00:00:18.270
+Inspeções manuais e baseadas em regras perdem defeitos sutis, atrasam a linha e cansam os inspetores ao longo de um turno longo.
+
+00:00:18.270 --> 00:00:28.030
+Segundo histórias de clientes da NVIDIA, a inspeção visual aumentou a precisão da detecção de defeitos em até vinte por cento, e a velocidade da linha em vinte por cento.
+
+00:00:28.030 --> 00:00:35.950
+Uma câmera em cada estação alimenta um Jetson ao lado da linha. Ele verifica cada peça e sinaliza falhas com um motivo.
+
+00:00:35.950 --> 00:00:44.500
+Este laboratório não tem uma linha de fábrica, mas roda as mesmas peças. Um modelo no Jetson identifica o único servidor com luz vermelha.
+
+00:00:44.500 --> 00:00:49.610
+Respostas curtas chegam em menos de três segundos, no dispositivo ao lado da câmera.
+
+00:00:49.610 --> 00:00:57.830
+O DeepStream verifica cada quadro de duas transmissões em velocidade máxima em um único Jetson. O Rancher distribui modelos linha por linha.
+
+00:00:57.830 --> 00:01:07.810
+Prove primeiro em uma linha. Acompanhe escapes, rejeições falsas, refugo e velocidade da linha antes e depois, e então escale o que funciona.
+
+00:01:07.810 --> 00:01:18.510
+Os vídeos de borda constroem isso: um modelo de visão no Jetson, DeepStream, rollouts canário e um painel para cada GPU de borda.
+
+00:01:18.510 --> 00:01:24.248
+Comece com uma estação. A seguir, operações de TI com agentes de IA.

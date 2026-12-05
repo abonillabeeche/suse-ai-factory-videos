@@ -1,22 +1,22 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.420
+00:00:00.000 --> 00:00:10.940
 La GPU de una tienda quedó inactiva, y la tienda no tiene personal de TI. Pídele a Liz que averigüe qué pasó desde la sede central.
 
-00:00:11.420 --> 00:00:18.860
+00:00:10.940 --> 00:00:18.140
 La GPU de la caja de la tienda cuarenta y dos quedó inactiva, aunque el clúster muestra Active.
 
-00:00:18.860 --> 00:00:24.370
+00:00:18.140 --> 00:00:23.490
 Selecciona Ask Liz en el encabezado para abrir el panel de chat.
 
-00:00:24.370 --> 00:00:32.390
+00:00:23.490 --> 00:00:31.030
 Selecciona el agente de Rancher, que puede leer pods, eventos y registros en cualquier clúster gestionado.
 
-00:00:34.080 --> 00:00:49.290
+00:00:32.720 --> 00:00:47.930
 Pregúntale a Liz por qué la GPU de la tienda cuarenta y dos está inactiva, y que revise los pods de analytics y el log del detector.
 
-00:00:52.290 --> 00:01:08.370
+00:00:50.930 --> 00:01:08.690
 Liz lee los pods del clúster de la tienda y el log del detector. El stream de la cámara desapareció, así que el detector no tiene fotogramas para la GPU. Liz sugiere revisar el servidor de la cámara y su ruta de red.
 
-00:01:08.370 --> 00:01:19.256
+00:01:08.690 --> 00:01:18.702
 Causa raíz desde la sede central, sin visitar la tienda. A continuación, un agente personalizado pregunta directamente a la cámara de la tienda.

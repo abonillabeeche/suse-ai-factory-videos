@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.400
+Um PostgreSQL pequeno para um teste, a partir de uma imagem assinada do Application Collection: a Liz encontra, explica como executá-lo e faz o deploy após a sua aprovação.
+
+00:00:12.400 --> 00:00:19.800
+Estes são os stateful sets no namespace demo do harvester-ai. Selecione Ask Liz para abrir o chat.
+
+00:00:19.800 --> 00:00:28.730
+Selecione o agente Application Collection. Ele pesquisa os charts e imagens assinados da coleção e lê a documentação deles.
+
+00:00:30.370 --> 00:00:40.520
+Peça a imagem do PostgreSQL 18, a tag mais recente dela, as arquiteturas que ela suporta e um Helm chart compatível.
+
+00:00:40.520 --> 00:00:47.230
+O agente encontra a imagem, a tag atual dela, as arquiteturas suportadas e o Helm chart compatível.
+
+00:00:47.230 --> 00:00:52.810
+Instalar é uma tarefa separada, então abra o menu do chat e inicie um novo chat.
+
+00:00:54.800 --> 00:01:00.850
+Selecione o agente Rancher. Ele redige mudanças em um cluster e aguarda a sua aprovação.
+
+00:01:02.490 --> 00:01:23.830
+Peça à Liz para executar essa imagem no harvester-ai como demo-postgres, com um volume pequeno e os secrets preparados.
+
+00:01:23.830 --> 00:01:31.780
+A Liz redige o StatefulSet e aguarda. Verifique a imagem, o cluster, o namespace, os secrets e o tamanho do volume.
+
+00:01:31.780 --> 00:01:36.160
+Tudo corresponde, então selecione Confirm para aprovar o deployment.
+
+00:01:36.160 --> 00:01:41.590
+Feche o chat e verifique os stateful sets do cluster.
+
+00:01:41.590 --> 00:01:49.900
+O banco de dados demo-postgres está ativo, executando a imagem assinada do Application Collection.
+
+00:01:49.900 --> 00:02:00.403
+Da busca ao banco de dados em execução em uma única conversa, com uma imagem assinada e a sua aprovação. A seguir, a Liz investiga um incidente com o Observability.

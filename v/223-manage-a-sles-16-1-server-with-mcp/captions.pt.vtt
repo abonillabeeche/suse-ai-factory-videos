@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.960
+Um serviço web em um servidor SLES 16.1 está fora do ar. Pergunte ao agente embutido o porquê, e deixe-o corrigir o problema sob as regras do polkit, com um snapshot antes.
+
+00:00:11.960 --> 00:00:21.000
+Este servidor roda SLES 16.1 com kit, um host de agente, e servidores MCP para systemd, snapper e registration.
+
+00:00:21.000 --> 00:00:28.370
+O kit inicia os servidores para cada sessão. O systemd e o snapper rodam como o usuário admin, não como root.
+
+00:00:28.370 --> 00:00:32.830
+O serviço do quadro de preços da loja, demo-web, falhou ao iniciar.
+
+00:00:32.830 --> 00:00:39.360
+Pergunte ao agente por que o demo-web está fora do ar, e diga a ele para não mudar nada ainda.
+
+00:00:39.360 --> 00:00:47.810
+Através do servidor systemd, ele lê o journal. O Nginx não consegue fazer bind na porta 8080, porque o endereço está em uso.
+
+00:00:47.810 --> 00:00:53.880
+Ele lê os unit files e encontra um servidor de teste antigo, o demo-legacy, escutando na mesma porta.
+
+00:00:53.880 --> 00:00:58.500
+O agente explica a causa e propõe um plano, começando com um snapshot.
+
+00:00:58.500 --> 00:01:04.270
+Após a aprovação, o servidor snapper tira um snapshot, para que a mudança possa ser revertida.
+
+00:01:04.270 --> 00:01:12.150
+Então ele para e desativa o demo-legacy, e reinicia o demo-web. O polkit permite essas duas units para este usuário.
+
+00:01:12.150 --> 00:01:16.240
+O resumo lista o número do snapshot e cada mudança que ele fez.
+
+00:01:16.240 --> 00:01:22.350
+Esta regra do polkit limita o que o admin, e portanto o agente, pode mudar no servidor.
+
+00:01:22.350 --> 00:01:29.310
+Quando pedido para reiniciar o sshd também, o agente é recusado pelo polkit, e ele reporta a negação.
+
+00:01:29.310 --> 00:01:37.100
+Uma pergunta de registration vai para o servidor de registration. O sistema está registrado, com o Package Hub ativo.
+
+00:01:37.100 --> 00:01:42.360
+O registro mostra cada decisão do polkit, com o usuário, a ação e a unit.
+
+00:01:42.360 --> 00:01:47.030
+O snapper lista os snapshots que o agente tirou, sob o usuário admin.
+
+00:01:47.030 --> 00:01:53.220
+O demo-web está ativo novamente, e o quadro de preços responde na porta 8080.
+
+00:01:53.220 --> 00:02:03.199
+Administração em linguagem natural, com polkit, snapshots e trilha de auditoria embutidos. A seguir, o agente pesquisa a documentação do produto.

@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.820
+Um modelo de detecção mais novo chega primeiro à loja piloto, depois que você aprova o plano da Liz, e às outras lojas só quando você mandar.
+
+00:00:08.820 --> 00:00:18.630
+Três clusters de lojas recebem o aplicativo de analytics de um único bundle do Fleet. A store 0201 está no anel canary, as outras no main.
+
+00:00:18.630 --> 00:00:22.950
+Selecione Ask Liz no cabeçalho para abrir o painel de chat.
+
+00:00:22.950 --> 00:00:29.820
+Selecione o agente Rancher, que pode ler e alterar recursos do Rancher, incluindo bundles do Fleet.
+
+00:00:31.460 --> 00:00:43.140
+Peça à Liz para distribuir o modelo v2 às lojas canary, mudando a versão do modelo no target canary do bundle.
+
+00:00:43.140 --> 00:00:48.950
+A Liz mostra primeiro a mudança exata, um valor no target canary, e aguarda aprovação.
+
+00:00:48.950 --> 00:00:55.820
+Ela corresponde ao pedido, então selecione Confirm.
+
+00:00:55.820 --> 00:01:06.370
+Pergunte se os pods de analytics da loja piloto estão rodando e prontos após a atualização.
+
+00:01:06.370 --> 00:01:11.480
+A Liz verifica o cluster piloto e informa que o pod de analytics está rodando e pronto.
+
+00:01:11.480 --> 00:01:18.750
+O dashboard da própria loja piloto confirma. O aplicativo de analytics dela agora roda o modelo versão dois.
+
+00:01:18.750 --> 00:01:24.090
+Uma loja do anel main ainda roda a versão um. Só o canary mudou.
+
+00:01:24.090 --> 00:01:29.170
+A piloto parece boa. Abra a Liz novamente para promover o modelo.
+
+00:01:29.170 --> 00:01:44.110
+Peça à Liz para definir a mesma versão no target main, que cobre todas as outras lojas.
+
+00:01:44.110 --> 00:01:49.060
+De novo a Liz mostra o plano primeiro, agora um valor no target main.
+
+00:01:49.060 --> 00:01:55.070
+Selecione Confirm para aprovar a promoção.
+
+00:01:55.070 --> 00:02:02.680
+O Fleet distribui o novo modelo às lojas restantes. Esta loja do anel main agora também roda a versão dois.
+
+00:02:02.680 --> 00:02:10.060
+No Continuous Delivery, o bundle está pronto nos três clusters de lojas com o novo modelo.
+
+00:02:10.060 --> 00:02:19.451
+Um rollout em etapas, aprovado passo a passo, guiado por regras de GitOps. A seguir, a Liz investiga um alerta de GPU de uma loja.

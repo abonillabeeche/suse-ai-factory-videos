@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.900
+Um aplicativo continua travando após um deploy, e o engenheiro de plantão é novo. Pergunte à Liz o porquê e siga o diagnóstico dela até a correção.
+
+00:00:09.900 --> 00:00:16.820
+No harvester-ai, filtre os pods da loja de demonstração. O pod da API continua travando e reiniciando.
+
+00:00:16.820 --> 00:00:25.450
+O demo-shop-api está em CrashLoopBackOff e continua reiniciando, enquanto o pod do banco de dados abaixo dele roda normalmente.
+
+00:00:25.450 --> 00:00:30.760
+Selecione Ask Liz no cabeçalho para abrir o assistente ao lado da página.
+
+00:00:30.760 --> 00:00:47.050
+Pergunte à Liz por que o demo-shop-api está travando, e informe o namespace e o cluster.
+
+00:00:47.050 --> 00:00:54.010
+A Liz inspeciona o pod, lê o log dele e lista os Services. Cada botão abre um recurso que ela examinou.
+
+00:00:54.010 --> 00:01:01.950
+Ela encontra a causa. O DB_HOST aponta para o demo-shop-db, um Service que não existe no namespace.
+
+00:01:01.950 --> 00:01:08.940
+O banco de dados roda atrás do demo-shop-postgres, então a Liz sugere apontar o DB_HOST para esse Service.
+
+00:01:08.940 --> 00:01:16.100
+Aplicar a correção é uma tarefa separada, então abra o menu do chat e inicie um novo chat com um contexto limpo.
+
+00:01:18.140 --> 00:01:31.370
+Peça à Liz para aplicar a correção. Mudanças no cluster sempre vêm como um plano que você aprova.
+
+00:01:31.370 --> 00:01:36.790
+A Liz mostra a mudança que quer fazer no deployment. Nada acontece até você confirmar.
+
+00:01:36.790 --> 00:01:45.820
+A mudança está correta, então selecione Confirm e deixe a Liz atualizar o deployment.
+
+00:01:45.820 --> 00:01:51.370
+Feche a Liz e verifique o resultado onde importa, na lista de pods do cluster.
+
+00:01:51.370 --> 00:02:00.200
+Um novo pod demo-shop-api inicia e permanece Running. O problema foi resolvido em uma única conversa.
+
+00:02:00.200 --> 00:02:10.339
+A Liz leu as evidências, encontrou a causa e corrigiu o problema com a sua aprovação. A seguir, um olhar mais atento sobre como a Liz planeja mudanças.

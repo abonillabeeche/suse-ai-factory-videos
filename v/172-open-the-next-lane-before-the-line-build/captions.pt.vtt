@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.180
+E se um gerente soubesse que uma fila estava crescendo antes do primeiro cliente desistir? As lojas podem recuperar esse minuto.
+
+00:00:08.180 --> 00:00:14.460
+As filas de checkout crescem em minutos. Quando alguém percebe, os clientes já deixaram as cestas e foram embora.
+
+00:00:14.460 --> 00:00:23.920
+Segundo histórias de parceiros da NVIDIA, análises na loja reduzem o tempo de fila em vinte e oito por cento e aumentam a satisfação do cliente em um terço.
+
+00:00:23.920 --> 00:00:31.120
+Uma câmera sobre cada checkout alimenta a store box, que conta as pessoas na zona da fila várias vezes por segundo.
+
+00:00:31.120 --> 00:00:37.520
+Quando a contagem passa o limite, a loja envia um colega para abrir o próximo caixa, antes que a fila cresça.
+
+00:00:37.520 --> 00:00:46.600
+Neste laboratório, uma store box com uma GPU AMD Radeon conta as pessoas em cada zona de fila, ao vivo, a partir de três câmeras.
+
+00:00:46.600 --> 00:00:54.850
+O Observability mostra cada fila em um gráfico contra um limite de três pessoas, e um dashboard cobre todas as lojas.
+
+00:00:54.850 --> 00:01:02.800
+Use seus próprios números. Manter duas cestas por dia a trinta e cinco dólares são cerca de vinte e cinco mil dólares por loja a cada ano.
+
+00:01:02.800 --> 00:01:12.890
+Os vídeos de borda constroem isso passo a passo: contagem de filas, um dashboard para cada loja e lojas que continuam funcionando offline.
+
+00:01:12.890 --> 00:01:19.004
+Comece com uma store box. A seguir, assistentes privados para cada funcionário.

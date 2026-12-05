@@ -30,32 +30,32 @@ Lee el log del pod.
 00:01:29.130 --> 00:01:39.900
 PyTorch en ROCm ve la Radeon 8060S y la memoria que puede usar, y luego mide su velocidad de matrices en media precisión.
 
-00:01:39.900 --> 00:01:48.000
+00:01:39.900 --> 00:01:48.320
 En el clúster DGX Spark, abre la shell de kubectl para ver la GPU que ofrece cada nodo.
 
-00:01:48.000 --> 00:02:00.300
+00:01:48.320 --> 00:02:00.620
 Lista los nodos con GPU con su arquitectura, sus GPU programables y el modelo de GPU.
 
-00:02:00.300 --> 00:02:11.260
+00:02:00.620 --> 00:02:12.860
 El GPU Operator expone el GB10 de cada Spark Arm64 como una nvidia.com/gpu, etiquetada con su familia Blackwell.
 
-00:02:11.260 --> 00:02:15.360
+00:02:12.860 --> 00:02:17.840
 Abre Import YAML para añadir un pod de prueba,
 
-00:02:15.360 --> 00:02:22.420
+00:02:17.840 --> 00:02:24.900
 el mismo tipo de pod que en el equipo AMD, esta vez solicitando una nvidia.com/gpu.
 
-00:02:22.420 --> 00:02:26.050
+00:02:24.900 --> 00:02:28.450
 Selecciona Import para crearlo.
 
-00:02:29.280 --> 00:02:44.680
+00:02:31.680 --> 00:02:47.080
 Muestra dónde se ejecuta el pod, lee su log del generador de carga y luego pregunta con nvidia-smi qué tan ocupada está la GPU.
 
-00:02:44.680 --> 00:02:56.600
+00:02:47.080 --> 00:02:59.400
 Se ejecuta en Spark 2. El generador de carga reporta más de ochenta teraflops de tensor, con el GB10 cerca de la utilización total.
 
-00:02:56.600 --> 00:03:11.230
+00:02:59.400 --> 00:03:14.030
 Ambas cajas de tienda ofrecen su GPU como un recurso, amd.com/gpu o nvidia.com/gpu. Las aplicaciones eligen por nombre de recurso y por la etiqueta accel.
 
-00:03:11.230 --> 00:03:22.532
+00:03:14.030 --> 00:03:25.332
 Ambos tipos de caja de tienda ofrecen su GPU a Kubernetes. A continuación, Fleet despliega la aplicación de análisis de tiendas en cada tienda.

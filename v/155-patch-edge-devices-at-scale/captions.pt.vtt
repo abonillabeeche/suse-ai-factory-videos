@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.070
+Centenas de caixas de loja, cada uma algumas atualizações atrás. Faça o upgrade do Kubernetes pelo Rancher e atualize o sistema operacional pelo Multi-Linux Manager, uma onda por vez.
+
+00:00:12.070 --> 00:00:25.360
+Três clusters de loja rodam K3s. A primeira onda, as lojas 0201 e 0203, já roda a nova release; a loja 0202 está uma versão minor atrás.
+
+00:00:25.360 --> 00:00:33.130
+A loja 0202 é a segunda onda. Abra o menu de ações dela para editar a configuração do cluster.
+
+00:00:33.130 --> 00:00:37.920
+Selecione Edit Config para abrir as configurações da loja no Rancher.
+
+00:00:37.920 --> 00:00:42.870
+Selecione a nova release do K3s, a mesma que a primeira onda já roda.
+
+00:00:42.870 --> 00:00:49.960
+Selecione Save. O Rancher conduz o upgrade na própria caixa, um nó por vez.
+
+00:00:49.960 --> 00:00:55.580
+A loja faz o upgrade no lugar e volta a ficar Active na nova versão do Kubernetes.
+
+00:00:55.580 --> 00:01:01.050
+No Multi-Linux Manager, as mesmas caixas de loja estão agrupadas por onda de rollout.
+
+00:01:01.050 --> 00:01:05.550
+Selecione a segunda onda para ver o que ela precisa.
+
+00:01:05.550 --> 00:01:11.350
+Selecione a aba Patches para listar as atualizações relevantes para esse grupo.
+
+00:01:11.350 --> 00:01:18.260
+Onze atualizações de segurança estão pendentes, incluindo glibc, util-linux e o kernel Linux.
+
+00:01:18.260 --> 00:01:23.910
+Selecione Work With Group para agir em todas as caixas dessa onda de uma vez.
+
+00:01:23.910 --> 00:01:29.060
+Abra a aba Patches do System Set Manager para as caixas selecionadas.
+
+00:01:29.060 --> 00:01:33.730
+Selecione All para incluir todas as atualizações relevantes para a onda.
+
+00:01:33.730 --> 00:01:38.370
+Depois selecione Apply Patches para revisá-las antes de agendar.
+
+00:01:38.370 --> 00:01:45.980
+As atualizações rodam o mais rápido possível. Selecione Confirm para agendá-las para a onda.
+
+00:01:45.980 --> 00:01:52.390
+A ação de atualização aparece como concluída, com o resultado informado de volta pela caixa da loja.
+
+00:01:52.390 --> 00:02:00.110
+A segunda onda agora não tem atualizações relevantes, e a próxima onda segue pelo mesmo caminho.
+
+00:02:00.110 --> 00:02:10.629
+Atualizações do Kubernetes e do sistema operacional, em ondas, a partir de dois consoles que você já usa. A seguir, um Jetson roda análise de vídeo ao lado da câmera.

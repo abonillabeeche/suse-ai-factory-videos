@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.360
+Os dados do Observability não servem apenas para dashboards. Conecte um agente de terminal ao servidor MCP do Observability e pergunte por que um serviço fica reiniciando.
+
+00:00:11.360 --> 00:00:18.930
+A configuração do agente adiciona o servidor MCP do Observability. O token da API vem de uma variável de ambiente.
+
+00:00:18.930 --> 00:00:27.670
+O servidor oferece trinta e nove ferramentas para topologia, saúde, eventos, logs, métricas e traces, além de um prompt de investigação.
+
+00:00:27.670 --> 00:00:33.700
+Pergunte quais componentes no namespace demo no harvester-ai estão com problemas de saúde neste momento.
+
+00:00:33.700 --> 00:00:42.780
+Uma consulta de topologia responde. Dez componentes estão com problemas, e o pod, o replica set e o deployment do demo-cart estão críticos.
+
+00:00:42.780 --> 00:00:49.570
+Pergunte por que o demo-cart fica reiniciando, com os eventos de OOMKilled dele e a memória dele em relação ao limite.
+
+00:00:49.570 --> 00:00:58.330
+O agente lê eventos, o limite de memória e as métricas de working set, logs e histórico de saúde, uma chamada de ferramenta por vez.
+
+00:00:58.330 --> 00:01:05.560
+A causa raiz é um kill por falta de memória. O working set excede o limite de sessenta e quatro mebibytes.
+
+00:01:05.560 --> 00:01:12.210
+Cada contêiner reiniciado deixa a própria série. Os picos chegam a cerca de sessenta e dois mebibytes antes do kill.
+
+00:01:12.210 --> 00:01:19.460
+O pod reporta dezoito reinícios com código de saída 137, e a saúde dele fica alternando.
+
+00:01:19.460 --> 00:01:26.570
+O mesmo componente no Observability. O monitor de réplicas dele está vermelho, e o pod está com problemas de saúde.
+
+00:01:26.570 --> 00:01:33.920
+As réplicas disponíveis sobem e descem a cada reinício, o mesmo padrão que o agente descreveu.
+
+00:01:33.920 --> 00:01:43.772
+Topologia, eventos e métricas, a uma pergunta de distância em qualquer agente. A seguir, corrija sistemas expostos a um CVE.

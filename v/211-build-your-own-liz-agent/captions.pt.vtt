@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.930
+Dê uma nova habilidade à Liz. Escreva um AIAgentConfig que aponta para um servidor MCP, define as aprovações dele e ensina o seu domínio, depois faça uma pergunta a ele.
+
+00:00:11.930 --> 00:00:20.750
+Cada agente da Liz é um AIAgentConfig. Os agentes do Rancher, Continuous Delivery, provisioning e virtualization já estão aqui.
+
+00:00:20.750 --> 00:00:27.110
+Selecione Create from YAML para adicionar um novo agente para migrações de máquinas virtuais.
+
+00:00:27.110 --> 00:00:33.640
+Cole o manifest do novo agente, demo-vm-migration, com o nome e a descrição dele.
+
+00:00:33.640 --> 00:00:39.460
+Ele indica o servidor MCP a usar e se autentica com as permissões do próprio usuário no Rancher.
+
+00:00:39.460 --> 00:00:45.430
+Ferramentas que alteram recursos precisam da aprovação do usuário antes de a Liz executá-las.
+
+00:00:45.430 --> 00:00:52.320
+A description diz à Liz quando rotear para cá, e o system prompt contém o conhecimento de migração.
+
+00:00:52.320 --> 00:00:58.570
+Selecione Create para salvar o agente. A Liz o detecta para novos chats.
+
+00:00:58.570 --> 00:01:03.150
+Abra o novo agente, VM Migration Assistant. Ele informa Ready.
+
+00:01:03.150 --> 00:01:08.120
+Selecione Ask Liz para abrir o chat e experimentar o novo agente.
+
+00:01:08.120 --> 00:01:14.380
+A lista de agentes já inclui o VM Migration Assistant. Selecione-o para esta pergunta.
+
+00:01:16.070 --> 00:01:27.000
+Pergunte como preparar uma VM Windows antes de migrá-la do vSphere, e quais etapas costumam levar mais tempo.
+
+00:01:27.000 --> 00:01:34.270
+O novo agente responde com orientações de migração para esta VM e este cluster, escritas a partir do conhecimento no prompt dele.
+
+00:01:34.270 --> 00:01:43.720
+Ele encerra com uma verificação de capacidade no cluster de destino e próximos passos claros, como um desligamento limpo do guest.
+
+00:01:43.720 --> 00:01:53.667
+Qualquer equipe pode estender a Liz com as próprias ferramentas e o próprio conhecimento dela. Os vídeos de borda usam isso para fazer perguntas às câmeras das lojas.

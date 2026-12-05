@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.420
+Um caminhão espera no portão enquanto uma porta de doca fica vazia. A IA de visão no site vê os dois, e as pessoas do turno podem agir.
+
+00:00:09.420 --> 00:00:15.730
+Um caminhão chega, e a doca já conhece a placa dele. O cronômetro de permanência começa quando ele encosta.
+
+00:00:15.730 --> 00:00:25.460
+Os pátios perdem tempo em quatro lugares: check-in lento no portão, longa permanência na doca, caminhões ociosos e zonas de carga sem vigilância.
+
+00:00:25.460 --> 00:00:36.320
+Relatórios do setor apontam o check-in manual no portão em três a dez minutos por caminhão. Portões automatizados com visão registram isso em menos de vinte segundos.
+
+00:00:36.320 --> 00:00:46.020
+Câmeras que você já tem alimentam uma única caixa de IA no site. Ela lê placas, cronometra cada porta de doca e identifica caminhões ociosos.
+
+00:00:46.020 --> 00:00:53.660
+Quando pessoas entram em uma zona de carga sem carga agendada, o evento é sinalizado para revisão imediatamente.
+
+00:00:53.660 --> 00:01:02.460
+Neste laboratório, um Jetson roda o NVIDIA DeepStream em cada quadro de dois streams de câmera, em velocidade total, ao lado das câmeras.
+
+00:01:02.460 --> 00:01:12.200
+O Rancher e o Fleet distribuem o mesmo aplicativo para cada depósito. O Observability mostra cada site, e os sites continuam funcionando offline.
+
+00:01:12.200 --> 00:01:21.310
+Multiplique caminhões por dia pelos minutos economizados. Duzentos caminhões e cinco minutos são cerca de dezesseis horas de tempo de portão por dia.
+
+00:01:21.310 --> 00:01:32.070
+A seguir vem a demo funcionando: placas lidas na doca, permanência cronometrada em cada porta e zonas de carga sinalizadas para revisão.
+
+00:01:32.070 --> 00:01:37.573
+Essa é a oportunidade. A seguir, veja a demo da doca em ação.

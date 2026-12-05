@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.240
+Cada minuto que um caminhão espera na doca custa dinheiro, e uma área de carga vazia deve permanecer vazia. A caixa de borda observa as duas coisas, ali mesmo no armazém.
+
+00:00:11.240 --> 00:00:18.030
+Um caminhão chegou à doca um. Um detector na caixa encontra o caminhão e lê a placa de demonstração dele.
+
+00:00:18.030 --> 00:00:24.020
+O painel da doca confere a placa com a programação de hoje e inicia o cronômetro de permanência.
+
+00:00:24.020 --> 00:00:32.170
+O caminhão na doca dois está parado há mais tempo que o limite de demonstração de cinco minutos, então é sinalizado como parado por tempo demais.
+
+00:00:32.170 --> 00:00:39.700
+Os caminhões que partiram mantêm a chegada, a saída e o tempo de permanência. Uma placa não estava na programação de hoje.
+
+00:00:39.700 --> 00:00:46.150
+Lá dentro, a câmera observa a área de carga nas portas cinco e seis, onde nenhuma carga está agendada agora.
+
+00:00:46.150 --> 00:00:53.020
+Pessoas na área sem agendamento criam um item de revisão com uma captura de tela para um supervisor verificar.
+
+00:00:53.020 --> 00:00:59.470
+Clique em Shift report, e um modelo de linguagem privado no laboratório resume os eventos.
+
+00:00:59.470 --> 00:01:06.300
+Ele lista os caminhões nas docas, os tempos de permanência, as placas fora da programação e os itens de revisão.
+
+00:01:06.300 --> 00:01:14.120
+Detecção, leitura de placas e as regras rodam na GPU Radeon da caixa, e nada vai para a nuvem além dos números.
+
+00:01:14.120 --> 00:01:22.370
+No Rancher, o Fleet entrega o aplicativo da doca à caixa do armazém, e o bundle dele está ativo em um cluster.
+
+00:01:22.370 --> 00:01:26.930
+No Observability, o dashboard do site mostra os últimos quinze minutos.
+
+00:01:36.710 --> 00:01:41.860
+Este mosaico conta os caminhões acima do limite de tempo ocioso neste momento.
+
+00:01:41.860 --> 00:01:49.510
+O tempo de permanência por doca sobe enquanto um caminhão espera. A linha vermelha marca o limite de demonstração de cinco minutos.
+
+00:01:49.510 --> 00:01:55.540
+E as pessoas na área de carga aparecem quando os itens de revisão chegaram.
+
+00:01:55.540 --> 00:02:11.801
+Placas, tempo de permanência e revisões da área de carga, calculados no próprio local. Créditos das imagens: Pexels, Gustavo Fring, com placas de demonstração; NVIDIA PhysicalAI SmartSpaces, CC BY 4.0, sintético.
