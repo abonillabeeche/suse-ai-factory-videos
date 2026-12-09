@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:25.080
+O que é o treinamento do AI Factory? Ele transforma um cluster do Rancher em um lugar de autoatendimento para treinar modelos. Cientistas de dados trabalham a partir do Jupyter com o SDK do Kubeflow. O Kubeflow Trainer executa os jobs, o scheduler KAI compartilha as GPUs por meio de filas de equipe, os perfis de computação e as políticas de admission definem os guardrails, e cada execução mantém suas saídas.
+
+00:00:25.080 --> 00:00:33.870
+Aqui está o JupyterLab, rodando no namespace de projeto da team A. O notebook ajusta um modelo com LoRA, mantém o adaptador e o serve.
+
+00:00:37.590 --> 00:00:47.430
+As configurações nomeiam o projeto, team-a, o perfil de GPU inteira, e o modelo a ajustar: um modelo Qwen pequeno, treinado no dataset Alpaca.
+
+00:00:49.440 --> 00:00:54.640
+Conecte-se ao projeto com o SDK do Kubeflow e liste os perfis de computação.
+
+00:00:56.800 --> 00:01:05.800
+GPUs inteiras, uma fração de quatro ou oito gigabytes de uma GPU, ou apenas CPUs. E a fila KAI do projeto: team-a.
+
+00:01:05.800 --> 00:01:13.400
+Envie a execução LoRA. O helper coloca os pods de treinamento na fila do projeto, o que a política de admission exige.
+
+00:01:15.360 --> 00:01:21.950
+A execução foi enviada. O SDK a nomeia, e o volume de saídas dela recebe o mesmo nome.
+
+00:01:21.950 --> 00:01:28.410
+Acompanhe-a. A execução instala as bibliotecas, baixa o modelo e treina na NVIDIA A2.
+
+00:01:31.630 --> 00:01:42.170
+Quatro verificações passam: treinou na própria GPU, o adaptador está consistente, a perda em registros que ele nunca viu diminuiu, e o adaptador foi salvo.
+
+00:01:42.170 --> 00:01:46.140
+Agora leia o log da execução, direto do notebook.
+
+00:01:48.150 --> 00:01:57.460
+Ele mostra a perda passo a passo, e o modelo, o dataset e o adaptador exatos, cada um com sua versão ou hash, para rastreabilidade.
+
+00:01:57.460 --> 00:02:01.230
+Depois encontre o volume de saídas da execução pelo nome.
+
+00:02:03.240 --> 00:02:08.360
+O adaptador fica nesse volume, que é mantido quando os pods de treinamento já não existem.
+
+00:02:08.360 --> 00:02:16.540
+Agora sirva-o. Um servidor vLLM para o modelo base, na mesma fila, carrega o adaptador direto desse volume, sem cópia.
+
+00:02:19.760 --> 00:02:26.850
+O servidor está pronto no trainer-3, o nó de GPU, e o notebook o alcança através da API do Kubernetes.
+
+00:02:26.850 --> 00:02:32.450
+Pergunte ao modelo base e ao adaptador a mesma pergunta, com decodificação greedy.
+
+00:02:34.800 --> 00:02:44.120
+As duas respostas diferem, então o adaptador está em uso. Com trinta passos de treinamento, isto é um teste de fumaça, ainda não um modelo melhor.
+
+00:02:44.120 --> 00:02:52.740
+No Rancher, a equipe de plataforma vê a mesma execução como um TrainJob no altra-trainer, um cluster Arm64 com uma NVIDIA A2.
+
+00:02:52.740 --> 00:02:58.960
+Cada equipe trabalha em um projeto do Rancher. A team A treina no namespace team-a.
+
+00:02:58.960 --> 00:03:06.620
+O namespace mapeia para a fila KAI team-a, sob a pai ai-projects, com uma cota e um limite de uma GPU.
+
+00:03:06.620 --> 00:03:21.190
+Os perfis que o notebook listou são ClusterTrainingRuntimes. O perfil de GPU inteira carrega seus limites como annotations: até quatro nós e oito GPUs por nó, vinte e quatro horas por execução, e os registros de imagem em que ele confia.
+
+00:03:21.190 --> 00:03:27.650
+Três políticas de admission aplicam essas regras no momento do envio, qualquer que seja a ferramenta que envia o job.
+
+00:03:27.650 --> 00:03:31.370
+Experimente. Abra o Import YAML,
+
+00:03:31.370 --> 00:03:36.960
+e cole um TrainJob que pula o helper do SDK e esquece a fila da equipe.
+
+00:03:36.960 --> 00:03:40.410
+Selecione Import para enviá-lo.
+
+00:03:40.410 --> 00:03:47.800
+A política o recusa e diz como corrigir: rotule os pods de treinamento com a fila KAI team-a.
+
+00:03:49.800 --> 00:03:58.650
+E o volume de saídas da execução também está aqui, guardando o adaptador que o vLLM serve, para avaliação ou para a próxima rodada.
+
+00:03:58.650 --> 00:04:11.229
+Uma cientista de dados ajustou e serviu um modelo a partir de um notebook, dentro da cota e dos guardrails da equipe. A seguir, você agenda cargas de trabalho de GPU com NVIDIA Run:ai.
