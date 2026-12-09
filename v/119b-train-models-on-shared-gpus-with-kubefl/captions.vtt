@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:21.480
+What is AI Factory training? It turns a Rancher cluster into a self-service place to train models. Data scientists work from Jupyter with the Kubeflow SDK. Kubeflow Trainer runs the jobs, the KAI scheduler shares the GPUs through team queues, compute profiles and admission policies set the guardrails, and every run keeps its outputs.
+
+00:00:21.480 --> 00:00:28.690
+Here is JupyterLab, running in team A's project namespace. The notebook fine-tunes a model with LoRA, keeps the adapter, and serves it.
+
+00:00:32.400 --> 00:00:41.040
+The settings name the project, team-a, the whole-GPU profile, and the model to tune: a small Qwen model, trained on the Alpaca dataset.
+
+00:00:43.050 --> 00:00:47.530
+Connect to the project with the Kubeflow SDK and list the compute profiles.
+
+00:00:49.690 --> 00:00:58.690
+Whole GPUs, a four or eight gigabyte share of one GPU, or CPUs only. And the project's KAI queue: team-a.
+
+00:00:58.690 --> 00:01:04.950
+Submit the LoRA run. The helper puts the trainer pods in the project's queue, which the admission policy requires.
+
+00:01:06.910 --> 00:01:12.230
+The run is submitted. The SDK names it, and its outputs volume gets the same name.
+
+00:01:12.230 --> 00:01:18.700
+Follow it. The run installs its libraries, downloads the model, and trains on the NVIDIA A2.
+
+00:01:21.920 --> 00:01:32.460
+Four checks pass: it trained on its own GPU, the adapter is consistent, the loss on records it never saw came down, and the adapter was saved.
+
+00:01:32.460 --> 00:01:35.410
+Now read the run's log, straight from the notebook.
+
+00:01:37.420 --> 00:01:46.370
+It shows the loss step by step, and the exact model, dataset and adapter, each with its version or hash, for traceability.
+
+00:01:46.370 --> 00:01:49.750
+Then find the run's outputs volume by name.
+
+00:01:51.760 --> 00:01:55.640
+The adapter stays on that volume, which is kept when the training pods are gone.
+
+00:01:55.640 --> 00:02:03.820
+Now serve it. A vLLM server for the base model, in the same queue, loads the adapter straight from that volume, with no copy.
+
+00:02:07.040 --> 00:02:13.140
+The server is ready on trainer-3, the GPU node, and the notebook reaches it through the Kubernetes API.
+
+00:02:13.140 --> 00:02:17.740
+Ask the base model and the adapter the same question, with greedy decoding.
+
+00:02:20.090 --> 00:02:28.450
+The two answers differ, so the adapter is in use. With thirty training steps this is a smoke test, not a better model yet.
+
+00:02:28.450 --> 00:02:36.950
+In Rancher, the platform team sees the same run as a TrainJob on altra-trainer, an Arm64 cluster with one NVIDIA A2.
+
+00:02:36.950 --> 00:02:42.480
+Each team works in a Rancher project. Team A trains in namespace team-a.
+
+00:02:42.480 --> 00:02:50.140
+The namespace maps to KAI queue team-a, under the ai-projects parent, with a quota and a limit of one GPU.
+
+00:02:50.140 --> 00:03:04.710
+The profiles the notebook listed are ClusterTrainingRuntimes. The whole-GPU profile carries its limits as annotations: up to four nodes and eight GPUs per node, twenty-four hours per run, and the image registries it trusts.
+
+00:03:04.710 --> 00:03:10.450
+Three admission policies enforce those rules at submit time, whatever tool submits the job.
+
+00:03:10.450 --> 00:03:14.160
+Try it. Open Import YAML,
+
+00:03:14.160 --> 00:03:19.550
+and paste a TrainJob that skips the SDK helper and forgets the team's queue.
+
+00:03:19.550 --> 00:03:22.540
+Select Import to submit it.
+
+00:03:22.540 --> 00:03:29.930
+The policy refuses it and says how to fix it: label the trainer pods with KAI queue team-a.
+
+00:03:31.930 --> 00:03:40.780
+And the run's outputs volume is here too, holding the adapter that vLLM serves, for evaluation or the next round.
+
+00:03:40.780 --> 00:03:51.627
+A data scientist fine-tuned and served a model from a notebook, inside the team's quota and guardrails. Next, you schedule GPU workloads with NVIDIA Run:ai.

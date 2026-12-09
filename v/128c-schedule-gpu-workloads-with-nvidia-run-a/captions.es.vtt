@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:28.490
+NVIDIA Run:ai es una plataforma de orquestación de GPU. Agrupa las GPU de un clúster y las comparte entre equipos, con proyectos, cuotas garantizadas, préstamo por encima de la cuota y programación de equidad, para que los aceleradores costosos se mantengan ocupados en lugar de estar inactivos. NVIDIA lo publicó como código abierto bajo la licencia Apache, y AI Factory lo ofrece como blueprint en su biblioteca.
+
+00:00:28.490 --> 00:00:40.750
+En AI Factory, la página Blueprints lista stacks de IA completos. Cada uno instala varias aplicaciones juntas, ya conectadas, en un clúster que elijas.
+
+00:00:40.750 --> 00:00:46.580
+Los blueprints provienen de varios catálogos. Cambia al catálogo de la comunidad.
+
+00:00:48.600 --> 00:01:02.680
+Aquí está NVIDIA Run:ai OSS, versión 1.0.0. Un solo blueprint trae siete aplicaciones, desde almacenamiento y certificados hasta el GPU Operator y Run:ai mismo.
+
+00:01:02.680 --> 00:01:06.060
+Selecciónalo para leer qué instala.
+
+00:01:06.060 --> 00:01:19.280
+Instala el plano de control de Run:ai y el clúster de Run:ai en un solo destino, con todos los prerrequisitos. Primero verifica CPU, memoria, almacenamiento y GPU.
+
+00:01:21.260 --> 00:01:33.530
+La página Workloads rastrea qué está instalado y dónde. Este Run:ai se ejecuta en altra-runai, un clúster Arm64 con una GPU NVIDIA A2.
+
+00:01:33.530 --> 00:01:38.260
+Abre la carga de trabajo para ver de dónde proviene.
+
+00:01:38.260 --> 00:01:47.850
+Su fuente es el blueprint nvidia-runai-oss, versión 1.0.0, con un clúster de destino, altra-runai.
+
+00:01:47.850 --> 00:01:57.440
+Cada aplicación es su propio HelmOp de Fleet, así que Fleet mantiene cada parte del stack en su estado deseado, y la actualiza desde aquí.
+
+00:01:59.430 --> 00:02:13.000
+Ahora abre Run:ai mismo. Su vista general muestra los nodos y dispositivos de GPU listos, cuántos están asignados, y las cargas de trabajo en ejecución y pendientes.
+
+00:02:13.000 --> 00:02:22.570
+En Resources, la lista de nodos muestra runai-1 con su NVIDIA A2, listo y en el pool de nodos predeterminado.
+
+00:02:22.570 --> 00:02:29.870
+Los equipos obtienen GPU mediante proyectos. Selecciona New project para crear uno.
+
+00:02:29.870 --> 00:02:35.610
+Nómbralo demo-team. Cada proyecto obtiene su propio namespace en el clúster.
+
+00:02:35.610 --> 00:02:40.040
+Crea el proyecto y continúa a su cuota.
+
+00:02:40.040 --> 00:02:51.220
+Dale a demo-team una cuota de una GPU. La cuota está garantizada, y la vista general del departamento abajo muestra lo que aún está sin asignar.
+
+00:02:53.330 --> 00:03:04.430
+Por encima de la cuota, un proyecto puede tomar prestadas GPU que otros no estén usando. Cuando sus dueños las necesiten de vuelta, el programador las reclama por rango.
+
+00:03:06.850 --> 00:03:17.830
+Ahora ejecuta un trabajo en ese proyecto. Selecciona New workload: workspaces para notebooks, trainings, y servicios de inferencia.
+
+00:03:17.830 --> 00:03:23.220
+Elige Training, para un trabajo que se ejecuta hasta completarse.
+
+00:03:23.220 --> 00:03:28.480
+El clúster y el proyecto demo-team ya están seleccionados.
+
+00:03:28.480 --> 00:03:35.940
+Las plantillas de NeMo y PyTorch completan todo. Aquí, empieza desde cero en su lugar.
+
+00:03:35.940 --> 00:03:41.130
+Nombra el entrenamiento demo-vectoradd, y luego continúa.
+
+00:03:43.220 --> 00:03:52.680
+Usa la imagen de ejemplo vector add de CUDA de NVIDIA. Está construida para nodos Arm64 y x86.
+
+00:03:56.880 --> 00:03:59.600
+Establece el comando en una shell,
+
+00:03:59.600 --> 00:04:08.900
+y los argumentos. Lista la GPU, ejecuta la suma de vectores de CUDA, y luego espera dos minutos para que puedas observarla.
+
+00:04:08.900 --> 00:04:14.520
+En compute resources, solicita un dispositivo de GPU.
+
+00:04:14.520 --> 00:04:20.060
+Selecciona Create training para enviarlo.
+
+00:04:20.060 --> 00:04:29.570
+El programador de Run:ai lo ubica dentro de la cuota de demo-team, y el entrenamiento comienza a ejecutarse en el nodo de GPU.
+
+00:04:31.210 --> 00:04:35.630
+Selecciona la carga de trabajo y muestra sus detalles.
+
+00:04:37.750 --> 00:04:44.430
+Sus registros muestran la NVIDIA A2, y la suma de vectores de CUDA pasó.
+
+00:04:44.430 --> 00:04:54.610
+De vuelta en la vista general, la carga de trabajo en ejecución y el proyecto demo-team ahora aparecen para todo el clúster.
+
+00:04:54.610 --> 00:05:10.996
+Run:ai vino de la biblioteca de AI Factory, y un equipo ahora ejecuta trabajos de GPU dentro de su propia cuota. A continuación, entrenas modelos con Kubeflow Trainer y colas KAI.
