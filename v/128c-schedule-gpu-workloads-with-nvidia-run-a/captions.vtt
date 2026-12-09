@@ -1,97 +1,97 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:23.010
-NVIDIA Run:ai is a GPU orchestration platform. It pools a cluster's GPUs and shares them between teams, with projects, guaranteed quotas, over-quota borrowing and fair-share scheduling, so expensive accelerators stay busy instead of sitting idle. NVIDIA open-sourced it under the Apache license, and AI Factory offers it as a blueprint in its library.
+00:00:00.000 --> 00:00:23.930
+GPU orchestration is what the NVIDIA Run:ai platform does. It pools a cluster's GPUs and shares them between teams, with projects, guaranteed quotas, over-quota borrowing and fair-share scheduling, so expensive accelerators stay busy instead of sitting idle. NVIDIA open-sourced it under the Apache license, and AI Factory offers it as a blueprint in its library.
 
-00:00:23.010 --> 00:00:32.350
+00:00:23.930 --> 00:00:33.270
 In AI Factory, the Blueprints page lists complete AI stacks. Each one installs several apps together, already wired up, onto a cluster you choose.
 
-00:00:32.350 --> 00:00:36.710
+00:00:33.270 --> 00:00:37.630
 Blueprints come from several catalogs. Switch to the community catalog.
 
-00:00:38.730 --> 00:00:50.690
+00:00:39.650 --> 00:00:51.610
 Here is NVIDIA Run:ai OSS, version 1.0.0. One blueprint brings seven apps, from storage and certificates to the GPU Operator and Run:ai itself.
 
-00:00:50.690 --> 00:00:54.080
+00:00:51.610 --> 00:00:55.000
 Select it to read what it installs.
 
-00:00:54.080 --> 00:01:04.990
+00:00:55.000 --> 00:01:05.910
 It installs the Run:ai control plane and the Run:ai cluster on one target, with every prerequisite. It checks CPU, memory, storage and GPUs first.
 
-00:01:06.980 --> 00:01:17.690
+00:01:07.900 --> 00:01:18.610
 The Workloads page tracks what is installed where. This Run:ai runs on altra-runai, an Arm64 cluster with an NVIDIA A2 GPU.
 
-00:01:17.690 --> 00:01:20.940
+00:01:18.610 --> 00:01:21.860
 Open the workload to see where it came from.
 
-00:01:20.940 --> 00:01:29.370
+00:01:21.860 --> 00:01:30.290
 Its source is the nvidia-runai-oss blueprint, version 1.0.0, with one target cluster, altra-runai.
 
-00:01:29.370 --> 00:01:36.690
+00:01:30.290 --> 00:01:37.610
 Each app is its own Fleet HelmOp, so Fleet keeps every part of the stack in its desired state, and upgrades it from here.
 
-00:01:38.680 --> 00:01:48.090
+00:01:39.600 --> 00:01:49.010
 Now open Run:ai itself. Its overview shows ready GPU nodes and devices, how many are allocated, and the running and pending workloads.
 
-00:01:48.090 --> 00:01:55.950
+00:01:49.010 --> 00:01:56.870
 Under Resources, the node list shows runai-1 with its NVIDIA A2, ready and in the default node pool.
 
-00:01:55.950 --> 00:02:00.840
+00:01:56.870 --> 00:02:01.760
 Teams get GPUs through projects. Select New project to create one.
 
-00:02:00.840 --> 00:02:05.230
+00:02:01.760 --> 00:02:06.150
 Name it demo-team. Each project gets its own namespace on the cluster.
 
-00:02:05.230 --> 00:02:09.650
+00:02:06.150 --> 00:02:10.570
 Create the project and continue to its quota.
 
-00:02:09.650 --> 00:02:17.230
+00:02:10.570 --> 00:02:18.150
 Give demo-team a quota of one GPU. The quota is guaranteed, and the department overview below shows what is still unassigned.
 
-00:02:19.350 --> 00:02:26.450
+00:02:20.270 --> 00:02:27.370
 Over quota, a project may borrow GPUs that others are not using. When their owners need them back, the scheduler reclaims them by rank.
 
-00:02:28.870 --> 00:02:36.180
+00:02:29.790 --> 00:02:37.100
 Now run a job in that project. Select New workload: workspaces for notebooks, trainings, and inference services.
 
-00:02:36.180 --> 00:02:39.970
+00:02:37.100 --> 00:02:40.890
 Choose Training, for a job that runs to completion.
 
-00:02:39.970 --> 00:02:43.440
+00:02:40.890 --> 00:02:44.360
 The cluster and the demo-team project are already selected.
 
-00:02:43.440 --> 00:02:48.550
+00:02:44.360 --> 00:02:49.470
 Templates for NeMo and PyTorch fill in everything. Here, start from scratch instead.
 
-00:02:48.550 --> 00:02:51.660
+00:02:49.470 --> 00:02:52.580
 Name the training demo-vectoradd, then continue.
 
-00:02:53.750 --> 00:03:00.410
+00:02:54.670 --> 00:03:01.330
 Use NVIDIA's CUDA vector add sample image. It is built for both Arm64 and x86 nodes.
 
-00:03:04.610 --> 00:03:06.810
+00:03:05.530 --> 00:03:07.730
 Set the command to a shell,
 
-00:03:06.810 --> 00:03:13.880
+00:03:07.730 --> 00:03:14.800
 and the arguments. It lists the GPU, runs the CUDA vector addition, then waits two minutes so you can watch it.
 
-00:03:13.880 --> 00:03:17.900
+00:03:14.800 --> 00:03:18.820
 Under compute resources, request one GPU device.
 
-00:03:17.900 --> 00:03:22.720
+00:03:18.820 --> 00:03:23.640
 Select Create training to submit it.
 
-00:03:22.720 --> 00:03:28.560
+00:03:23.640 --> 00:03:29.480
 The Run:ai scheduler places it within demo-team's quota, and the training starts running on the GPU node.
 
-00:03:30.190 --> 00:03:33.910
+00:03:31.110 --> 00:03:34.830
 Select the workload and show its details.
 
-00:03:36.030 --> 00:03:42.180
+00:03:36.950 --> 00:03:43.100
 Its logs show the NVIDIA A2, and the CUDA vector addition passed.
 
-00:03:42.180 --> 00:03:50.740
+00:03:43.100 --> 00:03:51.660
 Back on the overview, the running workload and the demo-team project now show up for the whole cluster.
 
-00:03:50.740 --> 00:04:02.129
-Run:ai came from the AI Factory library, and a team now runs GPU jobs within its own quota. Next, you train models with Kubeflow Trainer and KAI queues.
+00:03:51.660 --> 00:04:02.815
+The team's GPU jobs now run within its own quota, on the Run:ai platform from the AI Factory library. Next, you train models with Kubeflow Trainer and KAI queues.

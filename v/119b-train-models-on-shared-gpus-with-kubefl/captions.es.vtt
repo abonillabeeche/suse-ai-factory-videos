@@ -1,85 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:28.520
+00:00:00.000 --> 00:00:29.520
 ¿Qué es el entrenamiento de AI Factory? Convierte un clúster de Rancher en un lugar de autoservicio para entrenar modelos. Los científicos de datos trabajan desde Jupyter con el SDK de Kubeflow. Kubeflow Trainer ejecuta los trabajos, el programador de KAI comparte las GPU mediante colas de equipo, los perfiles de cómputo y las políticas de admisión establecen las reglas de control, y cada ejecución conserva sus resultados.
 
-00:00:28.520 --> 00:00:39.880
+00:00:29.520 --> 00:00:40.880
 Aquí está JupyterLab, ejecutándose en el namespace de proyecto del equipo A. El notebook ajusta un modelo con LoRA, guarda el adaptador y lo sirve.
 
-00:00:43.600 --> 00:00:55.610
+00:00:44.600 --> 00:00:56.290
 La configuración nombra el proyecto, team-a, el perfil de GPU completa y el modelo a ajustar: un modelo Qwen pequeño, entrenado con el dataset Alpaca.
 
-00:00:57.620 --> 00:01:03.250
+00:00:58.300 --> 00:01:03.930
 Conéctate al proyecto con el SDK de Kubeflow y lista los perfiles de cómputo.
 
-00:01:05.410 --> 00:01:15.000
+00:01:06.090 --> 00:01:15.680
 GPU completas, una porción de cuatro u ocho gigabytes de una GPU, o solo CPU. Y la cola de KAI del proyecto: team-a.
 
-00:01:15.000 --> 00:01:24.930
+00:01:15.680 --> 00:01:25.610
 Envía la ejecución de LoRA. El helper coloca los pods de entrenamiento en la cola del proyecto, lo que exige la política de admisión.
 
-00:01:26.900 --> 00:01:34.570
+00:01:27.580 --> 00:01:35.250
 La ejecución fue enviada. El SDK le pone nombre, y su volumen de resultados recibe el mismo nombre.
 
-00:01:34.570 --> 00:01:42.260
+00:01:35.250 --> 00:01:42.940
 Síguela. La ejecución instala sus librerías, descarga el modelo y entrena en la NVIDIA A2.
 
-00:01:45.480 --> 00:01:57.000
+00:01:46.160 --> 00:01:57.680
 Cuatro comprobaciones pasan: entrenó en su propia GPU, el adaptador es consistente, la pérdida en registros que nunca vio bajó, y el adaptador fue guardado.
 
-00:01:57.000 --> 00:02:02.210
+00:01:57.680 --> 00:02:02.890
 Ahora lee el log de la ejecución, directamente desde el notebook.
 
-00:02:04.220 --> 00:02:14.450
+00:02:04.900 --> 00:02:15.130
 Muestra la pérdida paso a paso, y el modelo, el dataset y el adaptador exactos, cada uno con su versión o hash, para trazabilidad.
 
-00:02:14.450 --> 00:02:19.420
+00:02:15.130 --> 00:02:20.100
 Luego encuentra el volumen de resultados de la ejecución por su nombre.
 
-00:02:21.430 --> 00:02:28.150
+00:02:22.110 --> 00:02:28.830
 El adaptador permanece en ese volumen, que se conserva cuando los pods de entrenamiento ya no están.
 
-00:02:28.150 --> 00:02:39.280
+00:02:28.830 --> 00:02:39.960
 Ahora sírvelo. Un servidor vLLM para el modelo base, en la misma cola, carga el adaptador directamente desde ese volumen, sin copia.
 
-00:02:42.500 --> 00:02:50.760
+00:02:43.180 --> 00:02:51.440
 El servidor está listo en trainer-3, el nodo de GPU, y el notebook lo alcanza a través de la API de Kubernetes.
 
-00:02:50.760 --> 00:02:56.150
+00:02:51.440 --> 00:02:56.830
 Pregunta al modelo base y al adaptador lo mismo, con decodificación greedy.
 
-00:02:58.500 --> 00:03:09.190
+00:02:59.180 --> 00:03:09.870
 Las dos respuestas difieren, así que el adaptador está en uso. Con treinta pasos de entrenamiento esto es una prueba de humo, aún no un modelo mejor.
 
-00:03:09.190 --> 00:03:19.880
+00:03:09.870 --> 00:03:20.560
 En Rancher, el equipo de plataforma ve la misma ejecución como un TrainJob en altra-trainer, un clúster Arm64 con una NVIDIA A2.
 
-00:03:19.880 --> 00:03:27.450
+00:03:20.560 --> 00:03:28.130
 Cada equipo trabaja en un proyecto de Rancher. El equipo A entrena en el namespace team-a.
 
-00:03:27.450 --> 00:03:36.460
+00:03:28.130 --> 00:03:37.140
 El namespace se mapea a la cola de KAI team-a, bajo el padre ai-projects, con una cuota y un límite de una GPU.
 
-00:03:36.460 --> 00:03:54.030
+00:03:37.140 --> 00:03:54.710
 Los perfiles que listó el notebook son ClusterTrainingRuntimes. El perfil de GPU completa lleva sus límites como anotaciones: hasta cuatro nodos y ocho GPU por nodo, veinticuatro horas por ejecución, y los registros de imágenes en los que confía.
 
-00:03:54.030 --> 00:04:02.880
+00:03:54.710 --> 00:04:03.560
 Tres políticas de admisión hacen cumplir esas reglas al momento de enviar, sin importar qué herramienta envíe el trabajo.
 
-00:04:02.880 --> 00:04:06.600
+00:04:03.560 --> 00:04:07.280
 Pruébalo. Abre Import YAML,
 
-00:04:06.600 --> 00:04:13.780
+00:04:07.280 --> 00:04:14.460
 y pega un TrainJob que se salta el helper del SDK y olvida la cola del equipo.
 
-00:04:13.780 --> 00:04:17.700
+00:04:14.460 --> 00:04:18.380
 Selecciona Import para enviarlo.
 
-00:04:17.700 --> 00:04:25.760
+00:04:18.380 --> 00:04:26.440
 La política lo rechaza y dice cómo corregirlo: etiqueta los pods de entrenamiento con la cola de KAI team-a.
 
-00:04:27.760 --> 00:04:38.010
+00:04:28.440 --> 00:04:38.690
 Y el volumen de resultados de la ejecución también está aquí, con el adaptador que sirve vLLM, para evaluación o la siguiente ronda.
 
-00:04:38.010 --> 00:04:52.731
+00:04:38.690 --> 00:04:53.424
 Un científico de datos ajustó y sirvió un modelo desde un notebook, dentro de la cuota y las reglas de control del equipo. A continuación, programas cargas de GPU con NVIDIA Run:ai.
