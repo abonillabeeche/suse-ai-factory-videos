@@ -93,5 +93,5 @@ Its logs show the NVIDIA A2, and the CUDA vector addition passed.
 00:03:43.100 --> 00:03:51.660
 Back on the overview, the running workload and the demo-team project now show up for the whole cluster.
 
-00:03:51.660 --> 00:04:02.815
+00:03:51.660 --> 00:04:03.329
 The team's GPU jobs now run within its own quota, on the Run:ai platform from the AI Factory library. Next, you train models with Kubeflow Trainer and KAI queues.
