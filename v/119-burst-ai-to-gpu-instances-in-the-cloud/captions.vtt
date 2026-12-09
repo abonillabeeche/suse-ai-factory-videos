@@ -1,145 +1,145 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.320
+00:00:00.000 --> 00:00:12.920
 GPUs are scarce and expensive, and on-prem racks fill up. Rent cloud GPUs through Rancher instead, run the same AI stack there, and send overflow requests to it.
 
-00:00:10.320 --> 00:00:17.700
+00:00:12.920 --> 00:00:20.330
 In Cluster Management, select Create. Rancher provisions clusters on public clouds as well as on your own hosts.
 
-00:00:17.700 --> 00:00:23.110
+00:00:20.330 --> 00:00:25.750
 Select Amazon EC2, so Rancher launches the cluster nodes as cloud instances.
 
-00:00:23.110 --> 00:00:30.030
+00:00:25.750 --> 00:00:32.660
 Pick the cloud credential. Its IAM user may only manage EC2 instances in one region,
 
-00:00:32.180 --> 00:00:36.340
+00:00:34.810 --> 00:00:38.970
 and name the new cluster demo-gpu-burst.
 
-00:00:36.340 --> 00:00:41.440
+00:00:38.970 --> 00:00:44.070
 The first pool runs etcd and the control plane on a small CPU instance.
 
-00:00:41.440 --> 00:00:45.770
+00:00:44.070 --> 00:00:48.410
 Keep the region from the credential and choose zone c,
 
-00:00:45.770 --> 00:00:52.340
+00:00:48.410 --> 00:00:54.970
 then a t3a.large with two vCPUs and eight gigabytes of memory.
 
-00:00:53.940 --> 00:00:58.080
+00:00:56.570 --> 00:01:00.710
 Place it in the subnet for zone c of the demo VPC.
 
-00:01:00.120 --> 00:01:05.550
+00:01:02.760 --> 00:01:08.030
 In the advanced settings, use the official SLES 16.1 image for EC2,
 
-00:01:05.550 --> 00:01:08.780
+00:01:08.030 --> 00:01:11.660
 whose default user is ec2-user.
 
-00:01:08.780 --> 00:01:12.170
+00:01:11.660 --> 00:01:15.040
 Instead of the default security group, choose an existing one.
 
-00:01:13.820 --> 00:01:19.880
+00:01:16.690 --> 00:01:23.190
 It allows traffic between the nodes and SSH from Rancher, and nothing else from the internet.
 
-00:01:23.120 --> 00:01:27.160
+00:01:26.440 --> 00:01:30.710
 An owner tag on every instance makes the cloud bill easy to trace.
 
-00:01:28.760 --> 00:01:33.310
+00:01:32.310 --> 00:01:36.460
 Now add a second machine pool for the GPU worker.
 
-00:01:33.310 --> 00:01:37.890
+00:01:36.460 --> 00:01:41.040
 Name it gpu. A new pool has only the worker role.
 
-00:01:40.330 --> 00:01:48.570
+00:01:43.470 --> 00:01:52.010
 Pick g5.xlarge, one NVIDIA A10G with twenty-four gigabytes, enough for a seven billion parameter model.
 
-00:01:48.570 --> 00:01:53.120
+00:01:52.010 --> 00:01:56.560
 Give it a hundred gigabytes of disk for container images and model weights.
 
-00:01:57.550 --> 00:02:04.100
+00:02:00.990 --> 00:02:07.530
 This pool uses a SLES 16.1 image built with the NVIDIA open GPU driver and container toolkit.
 
-00:02:09.060 --> 00:02:14.110
+00:02:12.500 --> 00:02:17.550
 Same security group, volume type and owner tag as the first pool.
 
-00:02:20.650 --> 00:02:29.390
+00:02:24.090 --> 00:02:32.830
 Select Create. Rancher launches both instances, installs RKE2 on them and registers the cluster.
 
-00:02:29.390 --> 00:02:33.010
+00:02:32.830 --> 00:02:36.560
 Minutes later, demo-gpu-burst is Active.
 
-00:02:33.010 --> 00:02:40.300
+00:02:36.560 --> 00:02:43.730
 Both machines are running, the control node and the GPU worker, each an EC2 instance that Rancher manages.
 
-00:02:40.300 --> 00:02:47.560
+00:02:43.730 --> 00:02:50.680
 Next, the GPU stack. In AI Factory, search the app catalog for the NVIDIA GPU Operator.
 
-00:02:47.560 --> 00:02:50.900
+00:02:50.680 --> 00:02:54.050
 Select its tile to open the install wizard.
 
-00:02:50.900 --> 00:02:55.170
+00:02:54.050 --> 00:02:58.870
 Keep the latest version and install it into the gpu-operator namespace.
 
-00:02:57.160 --> 00:03:01.840
+00:03:00.860 --> 00:03:05.540
 AI Factory deploys with Fleet. Clear the preselected cluster,
 
-00:03:01.840 --> 00:03:06.800
+00:03:05.540 --> 00:03:11.800
 and select demo-gpu-burst. Its GPU column is still empty.
 
-00:03:08.860 --> 00:03:15.720
+00:03:13.860 --> 00:03:20.720
 The driver ships in the node image, so the driver container stays off. The toolkit settings target the RKE2 runtime.
 
-00:03:17.770 --> 00:03:22.300
+00:03:22.770 --> 00:03:27.700
 Review the chart, the target and the values, then select Install.
 
-00:03:23.950 --> 00:03:29.270
+00:03:29.350 --> 00:03:34.970
 Now the model server. Search for vLLM, packaged in the Application Collection.
 
-00:03:29.270 --> 00:03:33.600
+00:03:34.970 --> 00:03:39.310
 Select the vLLM tile to open its wizard.
 
-00:03:33.600 --> 00:03:36.670
+00:03:39.310 --> 00:03:42.380
 Install it into a vllm namespace,
 
-00:03:40.360 --> 00:03:42.580
+00:03:46.070 --> 00:03:48.490
 and target the cloud cluster again.
 
-00:03:44.630 --> 00:03:54.370
+00:03:50.540 --> 00:03:59.880
 Serve Qwen 2.5 7B Instruct with the Application Collection's vLLM image, one GPU, and tool calling for agents.
 
-00:03:56.420 --> 00:04:04.270
+00:04:01.920 --> 00:04:09.290
 Select Install. Fleet pulls the image onto the GPU worker, and vLLM loads the model.
 
-00:04:07.510 --> 00:04:15.040
+00:04:12.530 --> 00:04:20.660
 AI Factory Workloads shows both installs running on demo-gpu-burst, next to the AI apps on other clusters.
 
-00:04:15.040 --> 00:04:19.600
+00:04:20.660 --> 00:04:25.370
 Back in Cluster Management, select Explore on demo-gpu-burst,
 
-00:04:19.600 --> 00:04:23.400
+00:04:25.370 --> 00:04:29.170
 and open its kubectl shell from the header.
 
-00:04:23.400 --> 00:04:30.460
+00:04:29.170 --> 00:04:36.230
 Ask nvidia-smi inside the vLLM pod which GPU it holds.
 
-00:04:30.460 --> 00:04:38.440
+00:04:36.230 --> 00:04:44.210
 An NVIDIA A10G, with the model and its cache loaded into most of its memory.
 
-00:04:38.440 --> 00:04:47.060
+00:04:44.210 --> 00:04:53.390
 An on-prem LiteLLM gateway serves one model name from two places, a Jetson Orin first, then the cloud GPU.
 
-00:04:47.060 --> 00:04:53.300
+00:04:53.390 --> 00:04:59.940
 The cloud route runs through Rancher's authenticated cluster proxy, so the model port is never exposed to the internet.
 
-00:04:53.300 --> 00:04:57.950
+00:04:59.940 --> 00:05:04.590
 The Jetson alone needs over twenty seconds to answer a burst of eight requests.
 
-00:04:57.950 --> 00:05:03.100
+00:05:04.590 --> 00:05:09.890
 Through the shared name, the Jetson takes four requests a minute and the rest burst to the cloud.
 
-00:05:03.100 --> 00:05:08.910
+00:05:09.890 --> 00:05:15.710
 The same burst now finishes in about half the time, at roughly twice the throughput.
 
-00:05:08.910 --> 00:05:18.390
+00:05:15.710 --> 00:05:25.190
 Agents can use it too. This operations agent runs on the cloud model, calls two tools, and summarizes the cluster.
 
-00:05:18.390 --> 00:05:27.364
+00:05:25.190 --> 00:05:34.041
 Cloud GPUs now add capacity behind the same gateway. When demand drops, delete the cluster in Rancher, and its instances go with it.

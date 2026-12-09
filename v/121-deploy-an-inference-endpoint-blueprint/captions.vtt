@@ -1,64 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:09.830
+00:00:00.000 --> 00:00:10.390
 An OpenAI-compatible endpoint, with keys and usage tracking, on your own GPU. One blueprint install from AI Factory gets you there.
 
-00:00:09.830 --> 00:00:18.310
+00:00:10.390 --> 00:00:19.070
 The Inference Endpoint blueprint bundles vLLM, the model server, with LiteLLM, an OpenAI-compatible API gateway.
 
-00:00:18.310 --> 00:00:21.550
+00:00:19.070 --> 00:00:22.450
 Select Install to open the blueprint wizard.
 
-00:00:21.550 --> 00:00:28.110
+00:00:22.450 --> 00:00:29.010
 Name the instance demo-endpoint. AI Factory uses it as the prefix for the Fleet bundles.
 
-00:00:28.110 --> 00:00:31.310
+00:00:29.010 --> 00:00:32.210
 Both components go into the demo namespace.
 
-00:00:33.320 --> 00:00:35.910
+00:00:34.220 --> 00:00:36.830
 Clear the preselected cluster,
 
-00:00:35.910 --> 00:00:40.450
+00:00:36.830 --> 00:00:41.380
 and select demo-ai, the GPU cluster, as the target.
 
-00:00:42.560 --> 00:00:50.550
+00:00:43.490 --> 00:00:52.390
 Override only what differs from the blueprint. vLLM serves Qwen 2.5 with three billion parameters on one GPU.
 
-00:00:50.550 --> 00:00:55.530
+00:00:52.390 --> 00:00:57.460
 The weights are cached on a ten gigabyte volume, and the component is marked as customized.
 
-00:00:55.530 --> 00:00:58.210
+00:00:57.460 --> 00:01:00.560
 Open the LiteLLM component.
 
-00:00:58.210 --> 00:01:03.480
+00:01:00.560 --> 00:01:06.220
 Give the gateway a load-balanced address from DHCP, and register the Qwen model behind it.
 
-00:01:05.540 --> 00:01:11.690
+00:01:08.280 --> 00:01:14.590
 The review lists both components, their chart versions, the target namespace and the customized values.
 
-00:01:11.690 --> 00:01:19.830
+00:01:14.590 --> 00:01:22.730
 Select Install. AI Factory creates an AI workload, and Fleet delivers both charts to demo-ai.
 
-00:01:24.680 --> 00:01:31.660
+00:01:27.580 --> 00:01:34.950
 In Workloads, demo-endpoint is running on demo-ai. vLLM has loaded the model onto the A2.
 
-00:01:31.660 --> 00:01:37.960
+00:01:34.950 --> 00:01:41.260
 The LiteLLM service has one load-balanced address on port 4000 for every client.
 
-00:01:37.960 --> 00:01:44.200
+00:01:41.260 --> 00:01:47.970
 Open the kubectl shell to call the API like any developer would.
 
-00:01:44.200 --> 00:01:57.940
+00:01:47.970 --> 00:02:01.710
 Read the gateway key from its secret, without printing it, and list the models the endpoint serves.
 
-00:01:57.940 --> 00:02:03.760
+00:02:01.710 --> 00:02:09.010
 The endpoint answers in the OpenAI format and lists one model, qwen2.5-3b.
 
-00:02:03.760 --> 00:02:18.580
+00:02:09.010 --> 00:02:23.830
 Now send a chat completion request, exactly as an OpenAI client would.
 
-00:02:18.580 --> 00:02:29.000
+00:02:23.830 --> 00:02:34.250
 The model answers, and every response reports its token usage, which LiteLLM can track per key.
 
-00:02:29.000 --> 00:02:37.551
+00:02:34.250 --> 00:02:43.591
 Your developers now have a private OpenAI-compatible API. Next, you connect a model to your own documents with the RAG blueprint.
